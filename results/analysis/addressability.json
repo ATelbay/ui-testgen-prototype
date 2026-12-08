@@ -1,0 +1,321 @@
+{
+  "screens": [
+    {
+      "screen": "accessibility",
+      "nodes": 80,
+      "actionable": 9,
+      "addressable_by": {
+        "own": 1,
+        "label": 8,
+        "none": 0
+      },
+      "own_locator_attributes": {
+        "content_desc": 1
+      },
+      "own_unique_single_attribute": {
+        "resource_id": 0,
+        "text": 0,
+        "content_desc": 1,
+        "resource_id_and_content_desc": 0
+      },
+      "attributes_all_nodes": {
+        "resource_id": {
+          "filled": 45,
+          "unique_nodes": 10,
+          "most_repeated": 11
+        },
+        "text": {
+          "filled": 19,
+          "unique_nodes": 19,
+          "most_repeated": 1
+        },
+        "content_desc": {
+          "filled": 2,
+          "unique_nodes": 2,
+          "most_repeated": 1
+        }
+      }
+    },
+    {
+      "screen": "bluetooth",
+      "nodes": 40,
+      "actionable": 4,
+      "addressable_by": {
+        "own": 1,
+        "label": 3,
+        "none": 0
+      },
+      "own_locator_attributes": {
+        "content_desc": 1
+      },
+      "own_unique_single_attribute": {
+        "resource_id": 0,
+        "text": 0,
+        "content_desc": 1,
+        "resource_id_and_content_desc": 0
+      },
+      "attributes_all_nodes": {
+        "resource_id": {
+          "filled": 22,
+          "unique_nodes": 11,
+          "most_repeated": 5
+        },
+        "text": {
+          "filled": 6,
+          "unique_nodes": 6,
+          "most_repeated": 1
+        },
+        "content_desc": {
+          "filled": 2,
+          "unique_nodes": 2,
+          "most_repeated": 1
+        }
+      }
+    },
+    {
+      "screen": "date_time",
+      "nodes": 71,
+      "actionable": 7,
+      "addressable_by": {
+        "own": 1,
+        "label": 5,
+        "none": 1
+      },
+      "own_locator_attributes": {
+        "content_desc": 1
+      },
+      "own_unique_single_attribute": {
+        "resource_id": 0,
+        "text": 0,
+        "content_desc": 1,
+        "resource_id_and_content_desc": 0
+      },
+      "attributes_all_nodes": {
+        "resource_id": {
+          "filled": 35,
+          "unique_nodes": 10,
+          "most_repeated": 11
+        },
+        "text": {
+          "filled": 19,
+          "unique_nodes": 17,
+          "most_repeated": 2
+        },
+        "content_desc": {
+          "filled": 2,
+          "unique_nodes": 2,
+          "most_repeated": 1
+        }
+      }
+    },
+    {
+      "screen": "display",
+      "nodes": 71,
+      "actionable": 10,
+      "addressable_by": {
+        "own": 2,
+        "label": 8,
+        "none": 0
+      },
+      "own_locator_attributes": {
+        "content_desc": 1,
+        "resource_id": 1
+      },
+      "own_unique_single_attribute": {
+        "resource_id": 1,
+        "text": 0,
+        "content_desc": 2,
+        "resource_id_and_content_desc": 1
+      },
+      "attributes_all_nodes": {
+        "resource_id": {
+          "filled": 32,
+          "unique_nodes": 13,
+          "most_repeated": 12
+        },
+        "text": {
+          "filled": 19,
+          "unique_nodes": 19,
+          "most_repeated": 1
+        },
+        "content_desc": {
+          "filled": 3,
+          "unique_nodes": 3,
+          "most_repeated": 1
+        }
+      }
+    },
+    {
+      "screen": "security",
+      "nodes": 80,
+      "actionable": 9,
+      "addressable_by": {
+        "own": 4,
+        "label": 5,
+        "none": 0
+      },
+      "own_locator_attributes": {
+        "content_desc": 1,
+        "resource_id": 3
+      },
+      "own_unique_single_attribute": {
+        "resource_id": 3,
+        "text": 1,
+        "content_desc": 2,
+        "resource_id_and_content_desc": 1
+      },
+      "attributes_all_nodes": {
+        "resource_id": {
+          "filled": 51,
+          "unique_nodes": 27,
+          "most_repeated": 7
+        },
+        "text": {
+          "filled": 19,
+          "unique_nodes": 14,
+          "most_repeated": 3
+        },
+        "content_desc": {
+          "filled": 3,
+          "unique_nodes": 3,
+          "most_repeated": 1
+        }
+      }
+    },
+    {
+      "screen": "settings_main",
+      "nodes": 76,
+      "actionable": 11,
+      "addressable_by": {
+        "own": 1,
+        "label": 10,
+        "none": 0
+      },
+      "own_locator_attributes": {
+        "resource_id": 1
+      },
+      "own_unique_single_attribute": {
+        "resource_id": 1,
+        "text": 0,
+        "content_desc": 0,
+        "resource_id_and_content_desc": 0
+      },
+      "attributes_all_nodes": {
+        "resource_id": {
+          "filled": 63,
+          "unique_nodes": 13,
+          "most_repeated": 10
+        },
+        "text": {
+          "filled": 21,
+          "unique_nodes": 21,
+          "most_repeated": 1
+        },
+        "content_desc": {
+          "filled": 0,
+          "unique_nodes": 0,
+          "most_repeated": 0
+        }
+      }
+    },
+    {
+      "screen": "sound",
+      "nodes": 61,
+      "actionable": 3,
+      "addressable_by": {
+        "own": 1,
+        "label": 2,
+        "none": 0
+      },
+      "own_locator_attributes": {
+        "content_desc": 1
+      },
+      "own_unique_single_attribute": {
+        "resource_id": 0,
+        "text": 0,
+        "content_desc": 1,
+        "resource_id_and_content_desc": 0
+      },
+      "attributes_all_nodes": {
+        "resource_id": {
+          "filled": 38,
+          "unique_nodes": 10,
+          "most_repeated": 8
+        },
+        "text": {
+          "filled": 10,
+          "unique_nodes": 10,
+          "most_repeated": 1
+        },
+        "content_desc": {
+          "filled": 5,
+          "unique_nodes": 5,
+          "most_repeated": 1
+        }
+      }
+    },
+    {
+      "screen": "wifi",
+      "nodes": 82,
+      "actionable": 11,
+      "addressable_by": {
+        "own": 3,
+        "label": 6,
+        "none": 2
+      },
+      "own_locator_attributes": {
+        "content_desc": 3
+      },
+      "own_unique_single_attribute": {
+        "resource_id": 0,
+        "text": 0,
+        "content_desc": 3,
+        "resource_id_and_content_desc": 0
+      },
+      "attributes_all_nodes": {
+        "resource_id": {
+          "filled": 42,
+          "unique_nodes": 15,
+          "most_repeated": 10
+        },
+        "text": {
+          "filled": 16,
+          "unique_nodes": 16,
+          "most_repeated": 1
+        },
+        "content_desc": {
+          "filled": 6,
+          "unique_nodes": 4,
+          "most_repeated": 2
+        }
+      }
+    }
+  ],
+  "total": {
+    "nodes": 561,
+    "actionable": 64,
+    "own": 14,
+    "label": 47,
+    "none": 3
+  },
+  "attributes_total": {
+    "resource_id": {
+      "filled": 328,
+      "unique_nodes": 109
+    },
+    "text": {
+      "filled": 129,
+      "unique_nodes": 122
+    },
+    "content_desc": {
+      "filled": 23,
+      "unique_nodes": 21
+    }
+  },
+  "own_unique_single_attribute_total": {
+    "resource_id": 5,
+    "text": 1,
+    "content_desc": 11,
+    "resource_id_and_content_desc": 2
+  }
+}

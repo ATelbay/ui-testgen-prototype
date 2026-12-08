@@ -28,7 +28,7 @@ tests/                модульные, регрессионный и smoke-т
 benchmarks/           снятие дампов (adb), микробенчмарк, профилирование
 data/snapshots/       8 реальных дампов экранов Settings (Android 17, эмулятор)
 results/              результаты экспериментов практики 8 и их анализ (analysis/)
-analysis/             статистический анализ и рисунки (практика 10)
+analysis/             статистический анализ и рисунки (практика 10, статья IHCAIS 2026)
 docs/                 план бенчмаркинга
 scripts/reproduce.sh  повтор проверок и измерений
 .github/workflows/    конфигурация CI (GitHub Actions)
@@ -115,6 +115,22 @@ python analysis/analyze_results.py               # статистики и ри�
 python analysis/analyze_results.py --no-figures  # без matplotlib
 ```
 
+## Материалы статьи IHCAIS 2026
+
+Статья для воркшопа IHCAIS 2026 опирается на те же сохранённые данные.
+`analysis/addressability.py` проверяет на восьми дампах, какие точные
+локаторы существуют для кликабельных элементов (кликабельный, включённый,
+с непустыми границами): по собственным атрибутам, только через уникальную
+подпись-потомка или никакие (таблица 3 статьи). Результат записывается
+в `results/analysis/addressability.json`; нужна только стандартная
+библиотека. `analysis/paper_figures.py` строит английский рисунок 2
+(`results/analysis/fig_results_en.png` и `.pdf`), для него нужен matplotlib.
+
+```bash
+python analysis/addressability.py
+python analysis/paper_figures.py
+```
+
 ## Тесты и CI
 
 | Файл | Что проверяет |
@@ -123,6 +139,7 @@ python analysis/analyze_results.py --no-figures  # без matplotlib
 | `tests/test_validator.py` | контракт валидатора для обеих реализаций; регрессию `naive` = `indexed` на реальных дампах, включая все сочетания атрибутов каждого элемента |
 | `tests/test_workload.py` | детерминированность и пропорции нагрузки, сохранение исходов при масштабировании |
 | `tests/test_benchmark_smoke.py` | полный запуск бенчмарка в режиме `--quick` |
+| `tests/test_addressability.py` | числа таблицы 3 статьи IHCAIS 2026 по сохранённым дампам |
 
 Workflow `.github/workflows/ci.yml` запускается при push в `main`,
 pull request и вручную. На Python 3.9 и 3.12 он компилирует исходники,
