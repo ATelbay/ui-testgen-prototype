@@ -6,3 +6,10 @@ __pycache__/
 results/ci-smoke/
 results/local/
 .DS_Store
+# Android harness build outputs and generated test classes
+harness/.gradle/
+harness/.kotlin/
+harness/build/
+harness/app/build/
+harness/local.properties
+harness/app/src/androidTest/java/org/uitestgen/harness/generated/*.kt
