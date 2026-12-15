@@ -1,0 +1,11 @@
+{
+  "scenario_id": "jetchat_channel",
+  "app": "Jetchat (android/compose-samples)",
+  "package": "com.example.compose.jetchat",
+  "scenario": "Open the navigation drawer and switch to the channel 'droidcon-nyc'.",
+  "expected_results": ["The chat header shows the channel name 'droidcon-nyc'."],
+  "checkpoints": [{"id": "CP1", "expected": "Header 'droidcon-nyc'", "screen": "conversation after switching",
+                   "evidence": "assertion on text 'droidcon-nyc' after the drawer is closed"}],
+  "forbidden": [],
+  "notes": "Debug scenario for checkpoint KT2; excluded from the pilot."
+}

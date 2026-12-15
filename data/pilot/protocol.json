@@ -1,0 +1,55 @@
+{
+  "protocol_version": 1,
+  "registered_on": "2026-12-15",
+  "purpose": "Pilot of NIRM 3: exploratory comparison of a coding agent (A), the framework without locator validation (B) and the full framework (C). Descriptive only; hypothesis H1 is not tested.",
+  "research_questions": {
+    "RQ1": "How often does a coding agent produce a test that passes and checks what the scenario requires?",
+    "RQ2": "How does the full framework (C) compare with the agent in SPR, cost, stability and test quality?",
+    "RQ3": "What does locator validation with repair add (C vs B)?"
+  },
+  "scenarios": ["jetchat_send", "jetchat_profile", "reply_search"],
+  "debug_scenarios_excluded": ["jetchat_channel", "reply_debug"],
+  "apps": {
+    "com.example.compose.jetchat": {"source": "https://github.com/android/compose-samples (Jetchat)", "commit": "924e1b5", "build": "./gradlew :app:assembleDebug, JDK 17 (Android Studio JBR)"},
+    "com.example.reply": {"source": "https://github.com/android/compose-samples (Reply)", "commit": "924e1b5", "build": "./gradlew :app:assembleDebug, JDK 17 (Android Studio JBR)", "apk_sha256": "62d6ff488cb7a55431017504ea2e3709c8f2d25563294a0897391cc5f5648157"}
+  },
+  "methods": {
+    "A": "Coding agent (headless CLI, full tool access) in a fresh copy of the harness project with adb access to the emulator; writes one UIAutomator class; may build and run it; time limit 20 min. Only its test class is evaluated.",
+    "B": "Step-wise planner, same prompt and screen access as C; the model's locator is not validated and no diagnostics are returned; an action whose locator does not identify exactly one element stops the generation (unresolved).",
+    "C": "Step-wise planner with snapshot-based locator validation; an invalid locator returns to the model with a deterministic diagnostic; initial attempt + at most 3 repairs per step; otherwise unresolved."
+  },
+  "providers": {
+    "claude": {"cli": "claude (Claude Code)", "model": "claude-opus-5-5"},
+    "codex": {"cli": "codex exec (Codex CLI)", "model": "gpt-6.2-sol"},
+    "agy": {"cli": "agy", "model": "gemini-4-neon-medium"}
+  },
+  "limits": {
+    "agent_minutes": 20,
+    "planner_max_steps": 15,
+    "planner_max_repairs_per_step": 3,
+    "planner_max_llm_calls": 45,
+    "planner_time_limit_s": 1200,
+    "tokens": "measured, not capped"
+  },
+  "design": {
+    "generations_per_cell": 1,
+    "runs_per_test": 3,
+    "order": "cells shuffled with random.Random(42)",
+    "state_reset_before_each_run": "am force-stop + pm clear of the app under test; the test launches the app via AppLauncher",
+    "device": "AVD Pixel_9_coach, system-images;android-37.1;google_apis_playstore_ps16k;arm64-v8a, -read-only -no-snapshot, animations disabled, no accounts",
+    "harness": "harness/ (AGP 9.5.3, androidx.test.uiautomator 2.4.1, runner 1.7.0)"
+  },
+  "metrics": {
+    "SPR_raw": "JUnit passes / planned runs; a generation that is not completed or whose test does not build contributes 3 failed planned runs; timeouts and crashes are failures",
+    "SPR_audited": "as SPR_raw, but a pass counts only if the audit verdict of the generation is ok",
+    "CVR": "generations with a compiling test / all generations",
+    "cost": "wall time and tokens per generation (input incl. cached, cached, output incl. reasoning), LLM calls, repair iterations",
+    "infrastructure_failures": "recorded in the run outcome (crash/error) and counted as failures; reported separately"
+  },
+  "audit": {
+    "procedure": "Each generated test is compared with the checkpoints and forbidden simplifications of its scenario file. Manual tests are not edited.",
+    "verdict_ok_requires": ["every checkpoint asserted on the intended element and screen", "no forbidden simplification", "no tap by screen coordinates"],
+    "recorded": ["checkpoints covered", "coordinate taps", "fixed sleeps", "weakened or dropped assertions", "notes"]
+  },
+  "analysis": "analysis/pilot_metrics.py; descriptive statistics per scenario and pooled per method and provider; no significance tests (3 scenarios)."
+}

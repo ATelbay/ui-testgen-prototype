@@ -13,3 +13,6 @@ harness/build/
 harness/app/build/
 harness/local.properties
 harness/app/src/androidTest/java/org/uitestgen/harness/generated/*.kt
+# Pilot: agent workspaces and raw agent transcripts stay in the private archive
+results/pilot/**/workspace/
+results/pilot/**/agent_transcript.txt
