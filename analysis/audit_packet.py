@@ -13,6 +13,7 @@ import argparse
 import json
 from pathlib import Path
 import random
+import re
 
 ROOT = Path(__file__).resolve().parents[1]
 SCENARIOS = ROOT / "data" / "pilot" / "scenarios"
@@ -23,6 +24,8 @@ def main(argv=None):
     parser.add_argument("--runs", type=Path, default=ROOT / "results" / "pilot" / "runs.jsonl")
     parser.add_argument("--out", type=Path, default=ROOT / "results" / "pilot" / "audit_packet.md")
     parser.add_argument("--seed", type=int, default=7)
+    parser.add_argument("--blind", action="store_true",
+                        help="neutral class name, no generator header comment, no generation status or run outcomes")
     args = parser.parse_args(argv)
     runs = [json.loads(l) for l in args.runs.read_text(encoding="utf-8").splitlines() if l.strip()]
     random.Random(args.seed).shuffle(runs)
@@ -44,11 +47,16 @@ def main(argv=None):
                   "Scenario: " + sc["scenario"], "", "Checkpoints:"]
         lines += ["- {}: {} (screen: {}; evidence: {})".format(c["id"], c["expected"], c["screen"], c["evidence"])
                   for c in sc["checkpoints"]]
-        lines += ["", "Forbidden: " + "; ".join(sc["forbidden"]), "",
-                  "Generation status: {}; build ok: {}; runs: {}".format(
-                      run["generation_status"], run["build_ok"], [r["outcome"] for r in run["runs"]]), ""]
+        lines += ["", "Forbidden: " + "; ".join(sc["forbidden"]), ""]
+        if not args.blind:
+            lines += ["Generation status: {}; build ok: {}; runs: {}".format(
+                run["generation_status"], run["build_ok"], [r["outcome"] for r in run["runs"]]), ""]
         if sources:
-            lines += ["```kotlin", sources[0].read_text(encoding="utf-8").rstrip(), "```", ""]
+            code = sources[0].read_text(encoding="utf-8").rstrip()
+            if args.blind:
+                code = re.sub(r"\bclass\s+\w+", "class GeneratedTest", code)
+                code = re.sub(r"/\*\* Generated from Test IR.*?\*/\n", "", code)
+            lines += ["```kotlin", code, "```", ""]
         else:
             lines += ["(no test produced)", ""]
     args.out.write_text("\n".join(lines), encoding="utf-8")
