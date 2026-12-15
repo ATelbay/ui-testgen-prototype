@@ -23,6 +23,7 @@ from uitestgen.device import Device  # noqa: E402
 from uitestgen.emit_uiautomator import class_name_for, emit  # noqa: E402
 from uitestgen.ir import TestIR  # noqa: E402
 from uitestgen.planner import Scenario, generate  # noqa: E402
+from uitestgen.planner2 import Scenario2, generate2  # noqa: E402
 
 SCENARIOS = ROOT / "data" / "pilot" / "scenarios"
 OUT = ROOT / "results" / "pilot"
@@ -41,7 +42,9 @@ def load_scenarios(names, directory=SCENARIOS):
         data = json.loads(path.read_text(encoding="utf-8"))
         if "scenario" not in data:  # e.g. a hand-written IR stored next to the scenarios
             continue
-        found[data["scenario_id"]] = Scenario.from_dict(data)
+        scenario = Scenario.from_dict(data)
+        scenario.raw = data  # for IR v2 methods (checkpoints)
+        found[data["scenario_id"]] = scenario
     return [found[n] for n in names] if names else list(found.values())
 
 
@@ -56,6 +59,14 @@ def run_cell(device: Device, scenario: Scenario, method: str, provider: str, run
         source, gen_status = gen.test_source, gen.status
         gen_info = {"seconds": gen.seconds, "llm_calls": 1, "repairs": None,
                     "usage": [gen.call.get("usage", {})], "error": gen.call.get("error", "")}
+        (cell_dir / "generation.json").write_text(json.dumps(gen.to_dict(), ensure_ascii=False, indent=1))
+    elif method in ("B2", "C2"):
+        gen = generate2(device, Scenario2.from_dict(scenario.raw), provider, method)
+        gen_status = gen.status
+        source = emit(TestIR.from_dict(gen.ir), class_name) if gen.status == "completed" else None
+        usage = [a.call.get("usage", {}) for s in gen.steps for a in s.attempts]
+        gen_info = {"seconds": gen.seconds, "llm_calls": gen.llm_calls, "repairs": gen.repairs,
+                    "usage": usage, "error": "", "rejected": gen.rejected}
         (cell_dir / "generation.json").write_text(json.dumps(gen.to_dict(), ensure_ascii=False, indent=1))
     else:
         gen = generate(device, scenario, provider, method)

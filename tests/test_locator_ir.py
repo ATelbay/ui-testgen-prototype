@@ -60,7 +60,8 @@ class LocatorTest(unittest.TestCase):
 
     def test_malformed_locators_are_rejected(self):
         for bad in ({}, {"txt": "a"}, {"text": ""}, {"clickable": "yes"},
-                    {"has_descendant": {"has_descendant": {"text": "a"}}}):
+                    {"has_descendant": {"has_descendant": {"has_descendant": {"text": "a"}}}},
+                    {"has_descendants": []}, {"text_contains": ""}):
             with self.subTest(bad=bad), self.assertRaises(LocatorError):
                 Locator.from_dict(bad)
 
@@ -103,7 +104,7 @@ class EmitterTest(unittest.TestCase):
             Step("tap", "Open it", Locator(text="Go")),
             Step("replace_text", "Type", Locator(class_name="android.widget.EditText"), "hi"),
             Step("assert_text", "Check", Locator(text="hi"), "hi"),
-            Step("back", "Back")])
+            Step("back", "Back")], version=1)
         source = emit(ir, class_name_for("C-opus 1"))
         self.assertIn("class C_opus_1 {", source)
         for fragment in ("// Open it", 'one(device, By.text("Go")).click()',

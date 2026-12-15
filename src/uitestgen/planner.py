@@ -260,7 +260,7 @@ def generate(device: Device, scenario: Scenario, provider: str, method: str,
     else:
         status = "budget_exceeded"
 
-    ir = TestIR(scenario.scenario_id, scenario.package, done_steps)
+    ir = TestIR(scenario.scenario_id, scenario.package, done_steps, version=1)
     has_assert = any(s.type.startswith("assert") for s in done_steps)
     if status == "completed" and not has_assert:
         status = "unresolved"
