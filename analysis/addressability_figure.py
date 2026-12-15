@@ -50,11 +50,11 @@ def main():
                 ax.text(101, row, "{:.0f} %".format(share), ha="left", va="center", color=color,
                         fontsize=12, fontweight="bold")
             left += share
-        ax.text(110, row, "{} эл.".format(total), va="center", fontsize=11, color="#526071")
+        ax.text(113, row, "{} эл.".format(total), va="center", fontsize=11, color="#526071")
     ax.set_yticks(range(len(groups)))
     ax.set_yticklabels([g[0] for g in groups])
     ax.invert_yaxis()
-    ax.set_xlim(0, 122)
+    ax.set_xlim(0, 125)
     ax.set_xticks([])
     for side in ("top", "right", "bottom", "left"):
         ax.spines[side].set_visible(False)
