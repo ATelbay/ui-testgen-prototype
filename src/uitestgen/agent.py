@@ -91,6 +91,7 @@ def agent_env() -> Dict[str, str]:
 
 def run(scenario: Scenario, provider: str, class_name: str, workspace: Path,
         minutes: int = 20) -> AgentResult:
+    workspace = Path(workspace).resolve()
     prepare_workspace(workspace)
     prompt = TASK.format(package=scenario.package, cls=class_name, gen_package=GENERATED_PACKAGE,
                          minutes=minutes, scenario=scenario.prompt_block())

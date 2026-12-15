@@ -103,6 +103,7 @@ def main(argv=None):
     parser.add_argument("--out", type=Path, default=OUT)
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args(argv)
+    args.out = args.out.resolve()
 
     scenarios = load_scenarios([s for s in args.scenarios.split(",") if s], args.scenario_dir)
     cells = [(sc, m, p, g) for sc in scenarios for m in args.methods.split(",")
