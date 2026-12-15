@@ -130,6 +130,13 @@ def main(argv=None):
         done = {json.loads(l)["run_id"] for l in (args.out / "runs.jsonl").read_text().splitlines() if l.strip()}
     device = Device(serial=args.serial)
     device.disable_animations()
+    if any(m in ("B2", "C2") for m in args.methods.split(",")):
+        # IR v2 methods snapshot all windows through the harness (DumpTest), so install it first.
+        build = runner.build()
+        if not build.ok:
+            raise SystemExit("harness build failed:\n" + build.log_tail)
+        runner.install(device)
+        device.snapshot_mode = "instrumentation"
     for scenario, method, provider, g in cells:
         run_id = "{}__{}__{}__g{}".format(scenario.scenario_id, method, provider, g)
         if run_id in done:

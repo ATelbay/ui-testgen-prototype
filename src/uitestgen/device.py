@@ -1,6 +1,8 @@
 """Thin adb wrapper: snapshots, input events and app state for the executor."""
+import base64
 from dataclasses import dataclass
 import os
+import re
 from pathlib import Path
 import shutil
 import subprocess
@@ -79,9 +81,29 @@ class Device:
 
     # --- snapshot -----------------------------------------------------------------
     def snapshot(self) -> Snapshot:
+        """Snapshot of the current screen; ``snapshot_mode`` selects the source."""
+        if getattr(self, "snapshot_mode", "uiautomator") == "instrumentation":
+            return self.snapshot_all_windows()
         start = time.perf_counter()
         self.shell("uiautomator", "dump", REMOTE_DUMP, timeout=30)
         xml = self.run("exec-out", "cat", REMOTE_DUMP, timeout=30).stdout
+        elapsed = (time.perf_counter() - start) * 1000.0
+        return Snapshot(xml=xml, nodes=parse_hierarchy(xml), captured_ms=elapsed)
+
+    def snapshot_all_windows(self) -> Snapshot:
+        """All interactive windows via UiDevice.dumpWindowHierarchy (harness DumpTest).
+
+        Requires the harness and its test APK to be installed (``runner.install``).
+        """
+        start = time.perf_counter()
+        out = self.run("shell", "am", "instrument", "-w", "-r", "-e", "class",
+                       "org.uitestgen.harness.DumpTest",
+                       "org.uitestgen.harness.test/androidx.test.runner.AndroidJUnitRunner",
+                       timeout=60, check=False).stdout
+        match = re.search(r"dump_xml=(\S+)", out)
+        if not match:
+            raise DeviceError("DumpTest failed: " + out[-800:])
+        xml = base64.b64decode(match.group(1)).decode("utf-8")
         elapsed = (time.perf_counter() - start) * 1000.0
         return Snapshot(xml=xml, nodes=parse_hierarchy(xml), captured_ms=elapsed)
 
