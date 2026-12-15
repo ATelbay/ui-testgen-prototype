@@ -1,0 +1,283 @@
+{
+ "method": "C",
+ "provider": "agy",
+ "scenario_id": "jetchat_send",
+ "status": "completed",
+ "ir": {
+  "ir_version": 1,
+  "scenario_id": "jetchat_send",
+  "app": "com.example.compose.jetchat",
+  "steps": [
+   {
+    "say": "The chat 'composers' is open before the message is sent.",
+    "type": "assert_visible",
+    "target": {
+     "text": "composers"
+    }
+   },
+   {
+    "say": "Type the message 'Hello from the pilot' into the message field.",
+    "type": "replace_text",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Text input"
+     }
+    },
+    "value": "Hello from the pilot"
+   },
+   {
+    "say": "Send the message.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Send"
+     }
+    }
+   },
+   {
+    "say": "After sending, the conversation shows the message 'Hello from the pilot'.",
+    "type": "assert_visible",
+    "target": {
+     "text": "Hello from the pilot"
+    }
+   }
+  ]
+ },
+ "steps": [
+  {
+   "step_no": 1,
+   "snapshot_ms": 2058.390541000108,
+   "screen_nodes": 75,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"The chat 'composers' is open before the message is sent.\", \"type\": \"assert_visible\", \"target\": {\"text\": \"composers\"}}}\n",
+      "seconds": 8.471976124999856,
+      "usage": {
+       "usage": {
+        "input_tokens": 10310,
+        "output_tokens": 597,
+        "thinking_tokens": 556,
+        "cache_read_tokens": 0,
+        "total_tokens": 10907
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "The chat 'composers' is open before the message is sent.",
+      "type": "assert_visible",
+      "target": {
+       "text": "composers"
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "The chat 'composers' is open before the message is sent.",
+    "type": "assert_visible",
+    "target": {
+     "text": "composers"
+    }
+   }
+  },
+  {
+   "step_no": 2,
+   "snapshot_ms": 2057.7301250000346,
+   "screen_nodes": 75,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Type the message 'Hello from the pilot' into the message field.\", \"type\": \"replace_text\", \"target\": {\"clickable\": true, \"has_descendant\": {\"content_desc\": \"Text input\"}}, \"value\": \"Hello from the pilot\"}}\n",
+      "seconds": 9.78428204099987,
+      "usage": {
+       "usage": {
+        "input_tokens": 10341,
+        "output_tokens": 770,
+        "thinking_tokens": 708,
+        "cache_read_tokens": 0,
+        "total_tokens": 11111
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Type the message 'Hello from the pilot' into the message field.",
+      "type": "replace_text",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "content_desc": "Text input"
+       }
+      },
+      "value": "Hello from the pilot"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Type the message 'Hello from the pilot' into the message field.",
+    "type": "replace_text",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Text input"
+     }
+    },
+    "value": "Hello from the pilot"
+   }
+  },
+  {
+   "step_no": 3,
+   "snapshot_ms": 2043.577292000009,
+   "screen_nodes": 69,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Send the message.\", \"type\": \"tap\", \"target\": {\"clickable\": true, \"has_descendant\": {\"content_desc\": \"Send\"}}}}\n",
+      "seconds": 9.591387250000025,
+      "usage": {
+       "usage": {
+        "input_tokens": 10366,
+        "output_tokens": 535,
+        "thinking_tokens": 494,
+        "cache_read_tokens": 0,
+        "total_tokens": 10901
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Send the message.",
+      "type": "tap",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "content_desc": "Send"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Send the message.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Send"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 4,
+   "snapshot_ms": 2035.5004999998982,
+   "screen_nodes": 67,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"After sending, the conversation shows the message 'Hello from the pilot'.\", \"type\": \"assert_visible\", \"target\": {\"text\": \"Hello from the pilot\"}}}\n",
+      "seconds": 7.31611933399995,
+      "usage": {
+       "usage": {
+        "input_tokens": 10381,
+        "output_tokens": 492,
+        "thinking_tokens": 448,
+        "cache_read_tokens": 0,
+        "total_tokens": 10873
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "After sending, the conversation shows the message 'Hello from the pilot'.",
+      "type": "assert_visible",
+      "target": {
+       "text": "Hello from the pilot"
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "After sending, the conversation shows the message 'Hello from the pilot'.",
+    "type": "assert_visible",
+    "target": {
+     "text": "Hello from the pilot"
+    }
+   }
+  },
+  {
+   "step_no": 5,
+   "snapshot_ms": 2055.0993329998164,
+   "screen_nodes": 67,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"done\": true}\n",
+      "seconds": 5.611368041999867,
+      "usage": {
+       "usage": {
+        "input_tokens": 10428,
+        "output_tokens": 208,
+        "thinking_tokens": 202,
+        "cache_read_tokens": 0,
+        "total_tokens": 10636
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": null,
+     "verdict": "done",
+     "diagnostic": null
+    }
+   ],
+   "accepted": null
+  }
+ ],
+ "seconds": 61.47087729200007,
+ "llm_calls": 5,
+ "repairs": 0
+}

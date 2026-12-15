@@ -1,0 +1,338 @@
+{
+ "method": "B",
+ "provider": "agy",
+ "scenario_id": "jetchat_profile",
+ "status": "completed",
+ "ir": {
+  "ir_version": 1,
+  "scenario_id": "jetchat_profile",
+  "app": "com.example.compose.jetchat",
+  "steps": [
+   {
+    "say": "Open the navigation drawer.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Open navigation drawer"
+     }
+    }
+   },
+   {
+    "say": "Open the profile of Taylor Brooks from the 'Recent Profiles' section.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "text": "Taylor Brooks"
+     }
+    }
+   },
+   {
+    "say": "The profile shows the display name 'taylor'.",
+    "type": "assert_visible",
+    "target": {
+     "text": "taylor"
+    }
+   },
+   {
+    "say": "The profile shows the status 'Away'.",
+    "type": "assert_visible",
+    "target": {
+     "text": "Away"
+    }
+   },
+   {
+    "say": "The profile shows the position 'Senior Android Dev at Openlane'.",
+    "type": "assert_visible",
+    "target": {
+     "text": "Senior Android Dev at Openlane"
+    }
+   }
+  ]
+ },
+ "steps": [
+  {
+   "step_no": 1,
+   "snapshot_ms": 2074.459250000018,
+   "screen_nodes": 75,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Open the navigation drawer.\", \"type\": \"tap\", \"target\": {\"clickable\": true, \"has_descendant\": {\"content_desc\": \"Open navigation drawer\"}}}}\n",
+      "seconds": 17.22469883299999,
+      "usage": {
+       "usage": {
+        "input_tokens": 10306,
+        "output_tokens": 1751,
+        "thinking_tokens": 1707,
+        "cache_read_tokens": 0,
+        "total_tokens": 12057
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Open the navigation drawer.",
+      "type": "tap",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "content_desc": "Open navigation drawer"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found",
+      "matches": 1
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Open the navigation drawer.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Open navigation drawer"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 2,
+   "snapshot_ms": 2028.592666999998,
+   "screen_nodes": 24,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Open the profile of Taylor Brooks from the 'Recent Profiles' section.\", \"type\": \"tap\", \"target\": {\"clickable\": true, \"has_descendant\": {\"text\": \"Taylor Brooks\"}}}}\n",
+      "seconds": 8.941676542000039,
+      "usage": {
+       "usage": {
+        "input_tokens": 10011,
+        "output_tokens": 680,
+        "thinking_tokens": 630,
+        "cache_read_tokens": 0,
+        "total_tokens": 10691
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Open the profile of Taylor Brooks from the 'Recent Profiles' section.",
+      "type": "tap",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "text": "Taylor Brooks"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found",
+      "matches": 1
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Open the profile of Taylor Brooks from the 'Recent Profiles' section.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "text": "Taylor Brooks"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 3,
+   "snapshot_ms": 2043.1105420000222,
+   "screen_nodes": 19,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"The profile shows the display name 'taylor'.\", \"type\": \"assert_visible\", \"target\": {\"text\": \"taylor\"}}}\n",
+      "seconds": 9.53920037499995,
+      "usage": {
+       "usage": {
+        "input_tokens": 10043,
+        "output_tokens": 700,
+        "thinking_tokens": 664,
+        "cache_read_tokens": 0,
+        "total_tokens": 10743
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "The profile shows the display name 'taylor'.",
+      "type": "assert_visible",
+      "target": {
+       "text": "taylor"
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found",
+      "matches": 1
+     }
+    }
+   ],
+   "accepted": {
+    "say": "The profile shows the display name 'taylor'.",
+    "type": "assert_visible",
+    "target": {
+     "text": "taylor"
+    }
+   }
+  },
+  {
+   "step_no": 4,
+   "snapshot_ms": 2023.668458999964,
+   "screen_nodes": 19,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"The profile shows the status 'Away'.\", \"type\": \"assert_visible\", \"target\": {\"text\": \"Away\"}}}\n",
+      "seconds": 7.122614791000046,
+      "usage": {
+       "usage": {
+        "input_tokens": 10074,
+        "output_tokens": 433,
+        "thinking_tokens": 398,
+        "cache_read_tokens": 0,
+        "total_tokens": 10507
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "The profile shows the status 'Away'.",
+      "type": "assert_visible",
+      "target": {
+       "text": "Away"
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found",
+      "matches": 1
+     }
+    }
+   ],
+   "accepted": {
+    "say": "The profile shows the status 'Away'.",
+    "type": "assert_visible",
+    "target": {
+     "text": "Away"
+    }
+   }
+  },
+  {
+   "step_no": 5,
+   "snapshot_ms": 2001.5646250000145,
+   "screen_nodes": 19,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"The profile shows the position 'Senior Android Dev at Openlane'.\", \"type\": \"assert_visible\", \"target\": {\"text\": \"Senior Android Dev at Openlane\"}}}\n",
+      "seconds": 5.829261625000072,
+      "usage": {
+       "usage": {
+        "input_tokens": 10117,
+        "output_tokens": 252,
+        "thinking_tokens": 207,
+        "cache_read_tokens": 0,
+        "total_tokens": 10369
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "The profile shows the position 'Senior Android Dev at Openlane'.",
+      "type": "assert_visible",
+      "target": {
+       "text": "Senior Android Dev at Openlane"
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found",
+      "matches": 1
+     }
+    }
+   ],
+   "accepted": {
+    "say": "The profile shows the position 'Senior Android Dev at Openlane'.",
+    "type": "assert_visible",
+    "target": {
+     "text": "Senior Android Dev at Openlane"
+    }
+   }
+  },
+  {
+   "step_no": 6,
+   "snapshot_ms": 2057.8576670000075,
+   "screen_nodes": 19,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"done\": true}\n",
+      "seconds": 5.968062540999995,
+      "usage": {
+       "usage": {
+        "input_tokens": 10159,
+        "output_tokens": 335,
+        "thinking_tokens": 329,
+        "cache_read_tokens": 0,
+        "total_tokens": 10494
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": null,
+     "verdict": "done",
+     "diagnostic": null
+    }
+   ],
+   "accepted": null
+  }
+ ],
+ "seconds": 76.977161083,
+ "llm_calls": 6,
+ "repairs": 0
+}

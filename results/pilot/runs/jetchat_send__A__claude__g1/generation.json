@@ -1,0 +1,90 @@
+{
+ "provider": "claude",
+ "scenario_id": "jetchat_send",
+ "class_name": "Jetchat_send_A_claude_g1",
+ "status": "completed",
+ "test_source": "package org.uitestgen.harness.generated\n\nimport androidx.test.ext.junit.runners.AndroidJUnit4\nimport androidx.test.uiautomator.By\nimport androidx.test.uiautomator.UiDevice\nimport androidx.test.uiautomator.Until\nimport org.junit.Assert.assertNotNull\nimport org.junit.Assert.assertTrue\nimport org.junit.Test\nimport org.junit.runner.RunWith\nimport org.uitestgen.harness.AppLauncher\n\n@RunWith(AndroidJUnit4::class)\nclass Jetchat_send_A_claude_g1 {\n\n    private val pkg = \"com.example.compose.jetchat\"\n    private val timeout = 10_000L\n    private val message = \"Hello from the pilot\"\n\n    @Test\n    fun sendMessageInComposers() {\n        val device: UiDevice = AppLauncher.launch(pkg)\n\n        // Expected 1: the 'composers' chat is open (title in the top app bar).\n        val title = device.wait(Until.findObject(By.pkg(pkg).text(\"composers\")), timeout)\n        assertNotNull(\"Chat 'composers' is not open\", title)\n        val input = device.wait(Until.findObject(By.pkg(pkg).clazz(\"android.widget.EditText\")), timeout)\n        assertNotNull(\"Message field not found\", input)\n\n        // Type the message.\n        input.click()\n        input.text = message\n        assertTrue(\n            \"Typed text not in message field\",\n            device.wait(Until.hasObject(By.pkg(pkg).clazz(\"android.widget.EditText\").text(message)), timeout)\n        )\n        // Still in 'composers' right before sending.\n        assertTrue(\"Chat 'composers' not open before sending\",\n            device.hasObject(By.pkg(pkg).text(\"composers\")))\n\n        // Send.\n        val send = device.wait(Until.findObject(By.pkg(pkg).desc(\"Send\")), timeout)\n        assertNotNull(\"Send button not found\", send)\n        send.click()\n\n        // Expected 2: message is shown in the conversation (and field is cleared).\n        assertTrue(\n            \"Message field was not cleared after sending\",\n            device.wait(Until.gone(By.pkg(pkg).clazz(\"android.widget.EditText\").text(message)), timeout)\n        )\n        val shown = device.wait(\n            Until.findObject(By.pkg(pkg).clazz(\"android.widget.TextView\").text(message)), timeout\n        )\n        assertNotNull(\"Sent message not shown in conversation\", shown)\n    }\n}\n",
+ "call": {
+  "provider": "claude",
+  "model": "claude-opus-5-5",
+  "ok": true,
+  "text": "The test `Jetchat_send_A_claude_g1.kt` passed 3 out of 3 runs, with app data cleared before each. It launches Jetchat, checks that the 'composers' chat is open, types and sends 'Hello from the pilot', and checks that the message shows in the conversation.",
+  "seconds": 44.40088358300001,
+  "usage": {
+   "usage": {
+    "input_tokens": 10,
+    "cache_creation_input_tokens": 13515,
+    "cache_read_input_tokens": 161619,
+    "output_tokens": 2064,
+    "output_tokens_details": {
+     "thinking_tokens": 194
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 13515,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 160,
+      "cache_read_input_tokens": 36674,
+      "cache_creation_input_tokens": 1373,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 1373
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "modelUsage": {
+    "claude-haiku-5-5": {
+     "inputTokens": 1870,
+     "outputTokens": 332,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 0,
+     "webSearchRequests": 0,
+     "costUSD": 0.000353,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 300,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 0,
+     "canonicalModel": "claude-haiku-5-5",
+     "provider": "firstParty",
+     "costBasis": "list"
+    },
+    "claude-opus-5-5": {
+     "inputTokens": 10,
+     "outputTokens": 2064,
+     "cacheReadInputTokens": 161619,
+     "cacheCreationInputTokens": 13515,
+     "webSearchRequests": 0,
+     "costUSD": 0.18176379999999998,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 194,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 13515,
+     "canonicalModel": "claude-opus-5-5",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "num_turns": 5,
+   "total_cost_usd": 0.18211680000000002
+  },
+  "error": "success",
+  "raw_tail": ""
+ },
+ "seconds": 44.40167625000001,
+ "workspace": "/Users/arystantelbay/Documents/maga/3semester/research_project/ui-testgen-prototype/results/pilot/runs/jetchat_send__A__claude__g1/workspace"
+}

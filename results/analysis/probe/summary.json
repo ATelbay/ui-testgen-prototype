@@ -1,0 +1,86 @@
+{
+ "matrix_validator_vs_uiautomator": {
+  "found": {
+   "found": 135,
+   "ambiguous": 2,
+   "absent": 0
+  },
+  "ambiguous": {
+   "found": 0,
+   "ambiguous": 6,
+   "absent": 0
+  },
+  "absent": {
+   "found": 0,
+   "ambiguous": 0,
+   "absent": 30
+  }
+ },
+ "screens": [
+  {
+   "screen": "reply_inbox",
+   "package": "com.example.reply",
+   "nodes": 80,
+   "locators": 62,
+   "stable": true,
+   "disagreements": []
+  },
+  {
+   "screen": "reply_search",
+   "package": "com.example.reply",
+   "nodes": 14,
+   "locators": 16,
+   "stable": true,
+   "disagreements": [
+    {
+     "locator": {
+      "content_desc": "Search"
+     },
+     "validator": "found",
+     "validator_matches": 1,
+     "uiautomator_count": 2
+    },
+    {
+     "locator": {
+      "content_desc": "Back"
+     },
+     "validator": "found",
+     "validator_matches": 1,
+     "uiautomator_count": 2
+    }
+   ]
+  },
+  {
+   "screen": "reply_articles",
+   "package": "com.example.reply",
+   "nodes": 28,
+   "locators": 14,
+   "stable": true,
+   "disagreements": []
+  },
+  {
+   "screen": "jetchat_conversation",
+   "package": "com.example.compose.jetchat",
+   "nodes": 75,
+   "locators": 47,
+   "stable": true,
+   "disagreements": []
+  },
+  {
+   "screen": "jetchat_drawer",
+   "package": "com.example.compose.jetchat",
+   "nodes": 24,
+   "locators": 19,
+   "stable": true,
+   "disagreements": []
+  },
+  {
+   "screen": "jetchat_profile",
+   "package": "com.example.compose.jetchat",
+   "nodes": 19,
+   "locators": 15,
+   "stable": true,
+   "disagreements": []
+  }
+ ]
+}

@@ -1,0 +1,413 @@
+{
+ "method": "B",
+ "provider": "codex",
+ "scenario_id": "reply_search",
+ "status": "completed",
+ "ir": {
+  "ir_version": 1,
+  "scenario_id": "reply_search",
+  "app": "com.example.reply",
+  "steps": [
+   {
+    "say": "Tap the Search emails field.",
+    "type": "tap",
+    "target": {
+     "class_name": "android.widget.EditText",
+     "clickable": true,
+     "has_descendant": {
+      "text": "Search emails"
+     }
+    }
+   },
+   {
+    "say": "Enter 'Bonjour' in the Search emails field.",
+    "type": "replace_text",
+    "target": {
+     "class_name": "android.widget.EditText",
+     "clickable": true,
+     "has_descendant": {
+      "text": "Search emails"
+     }
+    },
+    "value": "Bonjour"
+   },
+   {
+    "say": "Verify that the search results show 'Bonjour from Paris'.",
+    "type": "assert_visible",
+    "target": {
+     "text": "Bonjour from Paris"
+    }
+   },
+   {
+    "say": "Verify that the search result is from Allison Trabucco.",
+    "type": "assert_visible",
+    "target": {
+     "text": "Allison Trabucco"
+    }
+   },
+   {
+    "say": "Open the 'Bonjour from Paris' email.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "text": "Bonjour from Paris"
+     }
+    }
+   },
+   {
+    "say": "Verify that the opened email thread has the title 'Bonjour from Paris'.",
+    "type": "assert_text",
+    "target": {
+     "text": "Bonjour from Paris"
+    },
+    "value": "Bonjour from Paris"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "step_no": 1,
+   "snapshot_ms": 2113.8902499999404,
+   "screen_nodes": 80,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Tap the Search emails field.\",\"type\":\"tap\",\"target\":{\"class_name\":\"android.widget.EditText\",\"clickable\":true,\"has_descendant\":{\"text\":\"Search emails\"}}}}",
+      "seconds": 8.253621874999908,
+      "usage": {
+       "usage": {
+        "input_tokens": 21602,
+        "cached_input_tokens": 13696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 44,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Tap the Search emails field.",
+      "type": "tap",
+      "target": {
+       "class_name": "android.widget.EditText",
+       "clickable": true,
+       "has_descendant": {
+        "text": "Search emails"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found",
+      "matches": 1
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Tap the Search emails field.",
+    "type": "tap",
+    "target": {
+     "class_name": "android.widget.EditText",
+     "clickable": true,
+     "has_descendant": {
+      "text": "Search emails"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 2,
+   "snapshot_ms": 2047.0659999999725,
+   "screen_nodes": 11,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Enter 'Bonjour' in the Search emails field.\",\"type\":\"replace_text\",\"target\":{\"class_name\":\"android.widget.EditText\",\"clickable\":true,\"has_descendant\":{\"text\":\"Search emails\"}},\"value\":\"Bonjour\"}}",
+      "seconds": 8.219553332999908,
+      "usage": {
+       "usage": {
+        "input_tokens": 21176,
+        "cached_input_tokens": 13696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 53,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Enter 'Bonjour' in the Search emails field.",
+      "type": "replace_text",
+      "target": {
+       "class_name": "android.widget.EditText",
+       "clickable": true,
+       "has_descendant": {
+        "text": "Search emails"
+       }
+      },
+      "value": "Bonjour"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found",
+      "matches": 1
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Enter 'Bonjour' in the Search emails field.",
+    "type": "replace_text",
+    "target": {
+     "class_name": "android.widget.EditText",
+     "clickable": true,
+     "has_descendant": {
+      "text": "Search emails"
+     }
+    },
+    "value": "Bonjour"
+   }
+  },
+  {
+   "step_no": 3,
+   "snapshot_ms": 2008.6333330000343,
+   "screen_nodes": 14,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Verify that the search results show 'Bonjour from Paris'.\",\"type\":\"assert_visible\",\"target\":{\"text\":\"Bonjour from Paris\"}}}",
+      "seconds": 9.272387707999997,
+      "usage": {
+       "usage": {
+        "input_tokens": 21263,
+        "cached_input_tokens": 13696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 78,
+        "reasoning_output_tokens": 41
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify that the search results show 'Bonjour from Paris'.",
+      "type": "assert_visible",
+      "target": {
+       "text": "Bonjour from Paris"
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found",
+      "matches": 1
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Verify that the search results show 'Bonjour from Paris'.",
+    "type": "assert_visible",
+    "target": {
+     "text": "Bonjour from Paris"
+    }
+   }
+  },
+  {
+   "step_no": 4,
+   "snapshot_ms": 2019.747499999994,
+   "screen_nodes": 14,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Verify that the search result is from Allison Trabucco.\",\"type\":\"assert_visible\",\"target\":{\"text\":\"Allison Trabucco\"}}}",
+      "seconds": 7.813633917000061,
+      "usage": {
+       "usage": {
+        "input_tokens": 21304,
+        "cached_input_tokens": 13696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 37,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify that the search result is from Allison Trabucco.",
+      "type": "assert_visible",
+      "target": {
+       "text": "Allison Trabucco"
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found",
+      "matches": 1
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Verify that the search result is from Allison Trabucco.",
+    "type": "assert_visible",
+    "target": {
+     "text": "Allison Trabucco"
+    }
+   }
+  },
+  {
+   "step_no": 5,
+   "snapshot_ms": 1999.8874999999998,
+   "screen_nodes": 14,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Open the 'Bonjour from Paris' email.\",\"type\":\"tap\",\"target\":{\"clickable\":true,\"has_descendant\":{\"text\":\"Bonjour from Paris\"}}}}",
+      "seconds": 7.892791999999986,
+      "usage": {
+       "usage": {
+        "input_tokens": 21345,
+        "cached_input_tokens": 19584,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 40,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Open the 'Bonjour from Paris' email.",
+      "type": "tap",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "text": "Bonjour from Paris"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found",
+      "matches": 1
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Open the 'Bonjour from Paris' email.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "text": "Bonjour from Paris"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 6,
+   "snapshot_ms": 2062.6690420000386,
+   "screen_nodes": 78,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Verify that the opened email thread has the title 'Bonjour from Paris'.\",\"type\":\"assert_text\",\"target\":{\"text\":\"Bonjour from Paris\"},\"value\":\"Bonjour from Paris\"}}",
+      "seconds": 7.598605375000034,
+      "usage": {
+       "usage": {
+        "input_tokens": 21730,
+        "cached_input_tokens": 13696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 44,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify that the opened email thread has the title 'Bonjour from Paris'.",
+      "type": "assert_text",
+      "target": {
+       "text": "Bonjour from Paris"
+      },
+      "value": "Bonjour from Paris"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found",
+      "matches": 1
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Verify that the opened email thread has the title 'Bonjour from Paris'.",
+    "type": "assert_text",
+    "target": {
+     "text": "Bonjour from Paris"
+    },
+    "value": "Bonjour from Paris"
+   }
+  },
+  {
+   "step_no": 7,
+   "snapshot_ms": 2063.785959000029,
+   "screen_nodes": 78,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"done\":true}",
+      "seconds": 8.011732209000002,
+      "usage": {
+       "usage": {
+        "input_tokens": 21777,
+        "cached_input_tokens": 13696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": null,
+     "verdict": "done",
+     "diagnostic": null
+    }
+   ],
+   "accepted": null
+  }
+ ],
+ "seconds": 84.59613095899999,
+ "llm_calls": 7,
+ "repairs": 0
+}

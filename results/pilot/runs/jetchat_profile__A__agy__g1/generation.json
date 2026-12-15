@@ -1,0 +1,28 @@
+{
+ "provider": "agy",
+ "scenario_id": "jetchat_profile",
+ "class_name": "Jetchat_profile_A_agy_g1",
+ "status": "completed",
+ "test_source": "package org.uitestgen.harness.generated\n\nimport androidx.test.ext.junit.runners.AndroidJUnit4\nimport androidx.test.uiautomator.By\nimport org.junit.Test\nimport org.junit.runner.RunWith\nimport org.uitestgen.harness.AppLauncher\nimport org.uitestgen.harness.UiChecks\n\n@RunWith(AndroidJUnit4::class)\nclass Jetchat_profile_A_agy_g1 {\n\n    @Test\n    fun openTaylorBrooksProfileFromNavigationDrawer() {\n        val device = AppLauncher.launch(PACKAGE_NAME)\n\n        // Open the navigation drawer\n        UiChecks.one(device, By.desc(\"Open navigation drawer\"), TIMEOUT_MS).click()\n        UiChecks.assertVisible(device, By.text(\"Recent Profiles\"), TIMEOUT_MS)\n\n        // Open Taylor Brooks's profile from the 'Recent Profiles' section\n        UiChecks.one(\n            device,\n            By.clickable(true).hasDescendant(By.text(\"Taylor Brooks\")),\n            TIMEOUT_MS\n        ).click()\n\n        // Verify expected profile details\n        UiChecks.assertVisible(device, By.text(\"Display name\"), TIMEOUT_MS)\n        UiChecks.assertVisible(device, By.text(\"taylor\"), TIMEOUT_MS)\n        UiChecks.assertVisible(device, By.text(\"Status\"), TIMEOUT_MS)\n        UiChecks.assertVisible(device, By.text(\"Away\"), TIMEOUT_MS)\n        UiChecks.assertVisible(device, By.text(\"Senior Android Dev at Openlane\"), TIMEOUT_MS)\n    }\n\n    companion object {\n        private const val PACKAGE_NAME = \"com.example.compose.jetchat\"\n        private const val TIMEOUT_MS = 10_000L\n    }\n}\n",
+ "call": {
+  "provider": "agy",
+  "model": "gemini-4-neon-medium",
+  "ok": true,
+  "text": "Implemented [Jetchat_profile_A_agy_g1.kt](file:///Users/arystantelbay/Documents/maga/3semester/research_project/ui-testgen-prototype/results/pilot/runs/jetchat_profile__A__agy__g1/workspace/app/src/androidTest/java/org/uitestgen/harness/generated/Jetchat_profile_A_agy_g1.kt) to open the navigation drawer, select Taylor Brooks under \"Recent Profiles\", and verify the display name (`taylor`), status (`Away`), and position (`Senior Android Dev at Openlane`); verified passing across 3 consecutive clean runs.\n",
+  "seconds": 106.77369191700018,
+  "usage": {
+   "usage": {
+    "input_tokens": 31013,
+    "output_tokens": 4325,
+    "thinking_tokens": 1901,
+    "cache_read_tokens": 135419,
+    "total_tokens": 35338
+   },
+   "num_turns": 1
+  },
+  "error": "",
+  "raw_tail": ""
+ },
+ "seconds": 106.77486120799995,
+ "workspace": "/Users/arystantelbay/Documents/maga/3semester/research_project/ui-testgen-prototype/results/pilot/runs/jetchat_profile__A__agy__g1/workspace"
+}

@@ -1,0 +1,90 @@
+{
+ "run_id": "jetchat_send__B__codex__g1",
+ "scenario_id": "jetchat_send",
+ "package": "com.example.compose.jetchat",
+ "method": "B",
+ "provider": "codex",
+ "model": "gpt-6.2-sol",
+ "generation_status": "completed",
+ "generation": {
+  "seconds": 63.78832320800001,
+  "llm_calls": 5,
+  "repairs": 0,
+  "usage": [
+   {
+    "usage": {
+     "input_tokens": 21746,
+     "cached_input_tokens": 13696,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 68,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 21789,
+     "cached_input_tokens": 13696,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 73,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 21809,
+     "cached_input_tokens": 19584,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 56,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 21845,
+     "cached_input_tokens": 19584,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 47,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 21900,
+     "cached_input_tokens": 19584,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 9,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   }
+  ],
+  "error": ""
+ },
+ "build_ok": true,
+ "build_seconds": 0.7964316669999789,
+ "runs": [
+  {
+   "outcome": "pass",
+   "seconds": 3.9377211670000065,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 3.9160720829999605,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 3.74797862500003,
+   "message": ""
+  }
+ ],
+ "repeats_planned": 3,
+ "started_utc": "2026-12-15T08:43:15+00:00",
+ "finished_utc": "2026-12-15T08:44:32+00:00",
+ "code_commit": "f802c0e"
+}

@@ -1,0 +1,432 @@
+[
+ {
+  "locator": {
+   "text": "Check it out!"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "text": "Taylor Brooks"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "text": "8:06 PM"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "text": "Here's a demo of the new blur regions feature in action! 🎥"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "content_desc": "Play video"
+  },
+  "validator": "ambiguous",
+  "validator_matches": 2,
+  "uiautomator_count": 2
+ },
+ {
+  "locator": {
+   "text": "Today"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "text": "Thank you!🩷"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "content_desc": "Attached image"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "content_desc": "Open navigation drawer"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "text": "composers"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "content_desc": "Ali Conors"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "content_desc": "Taylor Brooks"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "content_desc": "John Glenn"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "content_desc": "Search"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "content_desc": "Information"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "content_desc": "Text input"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "text": "Send a message"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "content_desc": "Show Emoji selector"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "content_desc": "Attach Photo"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "content_desc": "Start videochat"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "content_desc": "Record voice message"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "content_desc": "Format text"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "content_desc": "Add attachment"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "content_desc": "Send"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "text": "Taylor Brooks"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "text": "8:06 PM"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "content_desc": "Play video"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "content_desc": "Open navigation drawer"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "text": "composers"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "content_desc": "Ali Conors"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "content_desc": "Taylor Brooks"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "content_desc": "John Glenn"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "content_desc": "Search"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "content_desc": "Information"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "content_desc": "Text input"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "content_desc": "Show Emoji selector"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "content_desc": "Attach Photo"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "content_desc": "Start videochat"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "content_desc": "Record voice message"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "content_desc": "Format text"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "content_desc": "Add attachment"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "content_desc": "Send"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "text": "Check it out! (absent)"
+  },
+  "validator": "absent",
+  "validator_matches": 0,
+  "uiautomator_count": 0
+ },
+ {
+  "locator": {
+   "text": "Taylor Brooks (absent)"
+  },
+  "validator": "absent",
+  "validator_matches": 0,
+  "uiautomator_count": 0
+ },
+ {
+  "locator": {
+   "text": "8:06 PM (absent)"
+  },
+  "validator": "absent",
+  "validator_matches": 0,
+  "uiautomator_count": 0
+ },
+ {
+  "locator": {
+   "text": "Here's a demo of the new blur regions feature in action! 🎥 (absent)"
+  },
+  "validator": "absent",
+  "validator_matches": 0,
+  "uiautomator_count": 0
+ },
+ {
+  "locator": {
+   "content_desc": "Play video (absent)"
+  },
+  "validator": "absent",
+  "validator_matches": 0,
+  "uiautomator_count": 0
+ }
+]

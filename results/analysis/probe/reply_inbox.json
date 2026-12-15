@@ -1,0 +1,582 @@
+[
+ {
+  "locator": {
+   "content_desc": "Search"
+  },
+  "validator": "ambiguous",
+  "validator_matches": 2,
+  "uiautomator_count": 2
+ },
+ {
+  "locator": {
+   "text": "Search emails"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "content_desc": "Profile"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "content_desc": "Google Express"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "text": "Google"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "text": "20 mins ago"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "content_desc": "Favorite"
+  },
+  "validator": "ambiguous",
+  "validator_matches": 4,
+  "uiautomator_count": 4
+ },
+ {
+  "locator": {
+   "text": "Package shipped!"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "text": "Cucumber Mask Facial has shipped.\n\nKeep an eye out for a package to arrive between this Thursday and next Tuesday. If for any reason you don't receive your package before the end of next week, please reach out to us for details on your shipment.\n\nAs always, thank you for shopping with us and we hope you love our specially formulated Cucumber Mask!"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "content_desc": "Ali Connors"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "text": "Ali"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "text": "40 mins ago"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "text": "Brunch this weekend?"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "text": "I'll be in your neighborhood doing errands and was hoping to catch you for a coffee this Saturday. If you don't have anything scheduled, it would be great to see you! It feels like its been forever.\n\nIf we do get a chance to get together, remind me to tell you about Kim. She stopped over at the house to say hey to the kids and told me all about her trip to Mexico.\n\nTalk to you soon,\n\nAli"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "content_desc": "Allison Trabucco"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "text": "Allison"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "text": "1 hour ago"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "text": "Bonjour from Paris"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "text": "Here are some great shots from my trip..."
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "content_desc": "Kim Alen"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "text": "Kim"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "text": "2 hours ago"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "text": "High school reunion?"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "text": "Hi friends,\n\nI was at the grocery store on Sunday night.. when I ran into Genie Williams! I almost didn't recognize her afer 20 years!\n\nAnyway, it turns out she is on the organizing committee for the high school reunion this fall. I don't know if you were planning on going or not, but she could definitely use our help in trying to track down lots of missing alums. If you can make it, we're doing a little phone-tree party at her place next Saturday, hoping that if we can find one person, thee more will..."
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "content_desc": "Compose"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "content_desc": "Inbox"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "content_desc": "Articles"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "content_desc": "Direct Messages"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "content_desc": "Groups"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "content_desc": "Search"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "text": "Search emails"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "content_desc": "Profile"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "content_desc": "Google Express"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "text": "Google"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "text": "20 mins ago"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "content_desc": "Favorite"
+   }
+  },
+  "validator": "ambiguous",
+  "validator_matches": 8,
+  "uiautomator_count": 8
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "text": "Package shipped!"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "text": "Cucumber Mask Facial has shipped.\n\nKeep an eye out for a package to arrive between this Thursday and next Tuesday. If for any reason you don't receive your package before the end of next week, please reach out to us for details on your shipment.\n\nAs always, thank you for shopping with us and we hope you love our specially formulated Cucumber Mask!"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "content_desc": "Ali Connors"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "text": "Ali"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "text": "40 mins ago"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "text": "Brunch this weekend?"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "text": "I'll be in your neighborhood doing errands and was hoping to catch you for a coffee this Saturday. If you don't have anything scheduled, it would be great to see you! It feels like its been forever.\n\nIf we do get a chance to get together, remind me to tell you about Kim. She stopped over at the house to say hey to the kids and told me all about her trip to Mexico.\n\nTalk to you soon,\n\nAli"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "content_desc": "Allison Trabucco"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "text": "Allison"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "text": "1 hour ago"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "text": "Bonjour from Paris"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "text": "Here are some great shots from my trip..."
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "content_desc": "Kim Alen"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "text": "Kim"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "text": "2 hours ago"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "text": "High school reunion?"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "text": "Hi friends,\n\nI was at the grocery store on Sunday night.. when I ran into Genie Williams! I almost didn't recognize her afer 20 years!\n\nAnyway, it turns out she is on the organizing committee for the high school reunion this fall. I don't know if you were planning on going or not, but she could definitely use our help in trying to track down lots of missing alums. If you can make it, we're doing a little phone-tree party at her place next Saturday, hoping that if we can find one person, thee more will..."
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "content_desc": "Compose"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "content_desc": "Articles"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "content_desc": "Direct Messages"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "content_desc": "Groups"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "content_desc": "Search (absent)"
+  },
+  "validator": "absent",
+  "validator_matches": 0,
+  "uiautomator_count": 0
+ },
+ {
+  "locator": {
+   "text": "Search emails (absent)"
+  },
+  "validator": "absent",
+  "validator_matches": 0,
+  "uiautomator_count": 0
+ },
+ {
+  "locator": {
+   "content_desc": "Profile (absent)"
+  },
+  "validator": "absent",
+  "validator_matches": 0,
+  "uiautomator_count": 0
+ },
+ {
+  "locator": {
+   "content_desc": "Google Express (absent)"
+  },
+  "validator": "absent",
+  "validator_matches": 0,
+  "uiautomator_count": 0
+ },
+ {
+  "locator": {
+   "text": "Google (absent)"
+  },
+  "validator": "absent",
+  "validator_matches": 0,
+  "uiautomator_count": 0
+ }
+]

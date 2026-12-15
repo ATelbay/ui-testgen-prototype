@@ -1,0 +1,453 @@
+{
+ "method": "C",
+ "provider": "claude",
+ "scenario_id": "jetchat_channel",
+ "status": "completed",
+ "ir": {
+  "ir_version": 1,
+  "scenario_id": "jetchat_channel",
+  "app": "com.example.compose.jetchat",
+  "steps": [
+   {
+    "say": "Open the navigation drawer",
+    "type": "tap",
+    "target": {
+     "content_desc": "Open navigation drawer"
+    }
+   },
+   {
+    "say": "switch to the channel 'droidcon-nyc'",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "text": "droidcon-nyc"
+     }
+    }
+   },
+   {
+    "say": "The chat header shows the channel name 'droidcon-nyc'.",
+    "type": "assert_text",
+    "target": {
+     "text": "droidcon-nyc"
+    },
+    "value": "droidcon-nyc"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "step_no": 1,
+   "snapshot_ms": 2112.531084,
+   "screen_nodes": 75,
+   "attempts": [
+    {
+     "call": {
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "ok": true,
+      "text": "Tap the drawer icon. [38] is not clickable itself; the clickable parent [37] contains other things too. Using has_descendant on content_desc \"Open navigation drawer\" with clickable true would match [37] (and maybe [2]? [2] is not clickable). Better to target [38] directly by content_desc.\n\n{\"step\": {\"say\": \"Open the navigation drawer\", \"type\": \"tap\", \"target\": {\"content_desc\": \"Open navigation drawer\"}}}",
+      "seconds": 4.9994629999999995,
+      "usage": {
+       "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 4066,
+        "cache_read_input_tokens": 649,
+        "output_tokens": 153,
+        "output_tokens_details": {
+         "thinking_tokens": 0
+        },
+        "server_tool_use": {
+         "web_search_requests": 0,
+         "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+         "ephemeral_1h_input_tokens": 4066,
+         "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+         {
+          "input_tokens": 2,
+          "output_tokens": 153,
+          "cache_read_input_tokens": 649,
+          "cache_creation_input_tokens": 4066,
+          "cache_creation": {
+           "ephemeral_5m_input_tokens": 0,
+           "ephemeral_1h_input_tokens": 4066
+          },
+          "type": "message"
+         }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+       },
+       "modelUsage": {
+        "claude-haiku-5-5": {
+         "inputTokens": 2448,
+         "outputTokens": 21,
+         "cacheReadInputTokens": 0,
+         "cacheCreationInputTokens": 0,
+         "webSearchRequests": 0,
+         "costUSD": 0.0002553,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 0,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 0,
+         "canonicalModel": "claude-haiku-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        },
+        "claude-opus-5-5": {
+         "inputTokens": 2,
+         "outputTokens": 153,
+         "cacheReadInputTokens": 649,
+         "cacheCreationInputTokens": 4066,
+         "webSearchRequests": 0,
+         "costUSD": 0.0357258,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 0,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 4066,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "num_turns": 1,
+       "total_cost_usd": 0.0359811
+      },
+      "error": "success",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Open the navigation drawer",
+      "type": "tap",
+      "target": {
+       "content_desc": "Open navigation drawer"
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Open the navigation drawer",
+    "type": "tap",
+    "target": {
+     "content_desc": "Open navigation drawer"
+    }
+   }
+  },
+  {
+   "step_no": 2,
+   "snapshot_ms": 2046.7611250000016,
+   "screen_nodes": 24,
+   "attempts": [
+    {
+     "call": {
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"switch to the channel 'droidcon-nyc'\", \"type\": \"tap\", \"target\": {\"clickable\": true, \"has_descendant\": {\"text\": \"droidcon-nyc\"}}}}",
+      "seconds": 2.441181957999998,
+      "usage": {
+       "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 3733,
+        "cache_read_input_tokens": 649,
+        "output_tokens": 72,
+        "output_tokens_details": {
+         "thinking_tokens": 0
+        },
+        "server_tool_use": {
+         "web_search_requests": 0,
+         "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+         "ephemeral_1h_input_tokens": 3733,
+         "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+         {
+          "input_tokens": 2,
+          "output_tokens": 72,
+          "cache_read_input_tokens": 649,
+          "cache_creation_input_tokens": 3733,
+          "cache_creation": {
+           "ephemeral_5m_input_tokens": 0,
+           "ephemeral_1h_input_tokens": 3733
+          },
+          "type": "message"
+         }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+       },
+       "modelUsage": {
+        "claude-haiku-5-5": {
+         "inputTokens": 2115,
+         "outputTokens": 27,
+         "cacheReadInputTokens": 0,
+         "cacheCreationInputTokens": 0,
+         "webSearchRequests": 0,
+         "costUSD": 0.00022500000000000002,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 0,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 0,
+         "canonicalModel": "claude-haiku-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        },
+        "claude-opus-5-5": {
+         "inputTokens": 2,
+         "outputTokens": 72,
+         "cacheReadInputTokens": 649,
+         "cacheCreationInputTokens": 3733,
+         "webSearchRequests": 0,
+         "costUSD": 0.0314418,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 0,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 3733,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "num_turns": 1,
+       "total_cost_usd": 0.0316668
+      },
+      "error": "success",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "switch to the channel 'droidcon-nyc'",
+      "type": "tap",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "text": "droidcon-nyc"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "switch to the channel 'droidcon-nyc'",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "text": "droidcon-nyc"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 3,
+   "snapshot_ms": 2022.8133330000019,
+   "screen_nodes": 75,
+   "attempts": [
+    {
+     "call": {
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"The chat header shows the channel name 'droidcon-nyc'.\", \"type\": \"assert_text\", \"target\": {\"text\": \"droidcon-nyc\"}, \"value\": \"droidcon-nyc\"}}",
+      "seconds": 2.719528833000002,
+      "usage": {
+       "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 4184,
+        "cache_read_input_tokens": 649,
+        "output_tokens": 77,
+        "output_tokens_details": {
+         "thinking_tokens": 0
+        },
+        "server_tool_use": {
+         "web_search_requests": 0,
+         "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+         "ephemeral_1h_input_tokens": 4184,
+         "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+         {
+          "input_tokens": 2,
+          "output_tokens": 77,
+          "cache_read_input_tokens": 649,
+          "cache_creation_input_tokens": 4184,
+          "cache_creation": {
+           "ephemeral_5m_input_tokens": 0,
+           "ephemeral_1h_input_tokens": 4184
+          },
+          "type": "message"
+         }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+       },
+       "modelUsage": {
+        "claude-haiku-5-5": {
+         "inputTokens": 2564,
+         "outputTokens": 20,
+         "cacheReadInputTokens": 0,
+         "cacheCreationInputTokens": 0,
+         "webSearchRequests": 0,
+         "costUSD": 0.0002664,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 0,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 0,
+         "canonicalModel": "claude-haiku-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        },
+        "claude-opus-5-5": {
+         "inputTokens": 2,
+         "outputTokens": 77,
+         "cacheReadInputTokens": 649,
+         "cacheCreationInputTokens": 4184,
+         "webSearchRequests": 0,
+         "costUSD": 0.0351498,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 0,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 4184,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "num_turns": 1,
+       "total_cost_usd": 0.0354162
+      },
+      "error": "success",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "The chat header shows the channel name 'droidcon-nyc'.",
+      "type": "assert_text",
+      "target": {
+       "text": "droidcon-nyc"
+      },
+      "value": "droidcon-nyc"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "The chat header shows the channel name 'droidcon-nyc'.",
+    "type": "assert_text",
+    "target": {
+     "text": "droidcon-nyc"
+    },
+    "value": "droidcon-nyc"
+   }
+  },
+  {
+   "step_no": 4,
+   "snapshot_ms": 2086.325542000001,
+   "screen_nodes": 75,
+   "attempts": [
+    {
+     "call": {
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "ok": true,
+      "text": "{\"done\": true}",
+      "seconds": 2.2681271669999994,
+      "usage": {
+       "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 4261,
+        "cache_read_input_tokens": 649,
+        "output_tokens": 8,
+        "output_tokens_details": {
+         "thinking_tokens": 0
+        },
+        "server_tool_use": {
+         "web_search_requests": 0,
+         "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+         "ephemeral_1h_input_tokens": 4261,
+         "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+         {
+          "input_tokens": 2,
+          "output_tokens": 8,
+          "cache_read_input_tokens": 649,
+          "cache_creation_input_tokens": 4261,
+          "cache_creation": {
+           "ephemeral_5m_input_tokens": 0,
+           "ephemeral_1h_input_tokens": 4261
+          },
+          "type": "message"
+         }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+       },
+       "modelUsage": {
+        "claude-opus-5-5": {
+         "inputTokens": 2,
+         "outputTokens": 8,
+         "cacheReadInputTokens": 649,
+         "cacheCreationInputTokens": 4261,
+         "webSearchRequests": 0,
+         "costUSD": 0.0343858,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 0,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 4261,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "num_turns": 1,
+       "total_cost_usd": 0.0343858
+      },
+      "error": "success",
+      "raw_tail": ""
+     },
+     "step": null,
+     "verdict": "done",
+     "diagnostic": null
+    }
+   ],
+   "accepted": null
+  }
+ ],
+ "seconds": 28.783560791,
+ "llm_calls": 4,
+ "repairs": 0
+}

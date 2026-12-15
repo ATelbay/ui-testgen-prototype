@@ -1,0 +1,292 @@
+{
+ "method": "C",
+ "provider": "codex",
+ "scenario_id": "jetchat_send",
+ "status": "completed",
+ "ir": {
+  "ir_version": 1,
+  "scenario_id": "jetchat_send",
+  "app": "com.example.compose.jetchat",
+  "steps": [
+   {
+    "say": "The chat 'composers' is open before the message is sent.",
+    "type": "assert_visible",
+    "target": {
+     "text": "composers",
+     "class_name": "android.widget.TextView"
+    }
+   },
+   {
+    "say": "Type 'Hello from the pilot' into the message field.",
+    "type": "replace_text",
+    "target": {
+     "class_name": "android.widget.EditText",
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Text input"
+     }
+    },
+    "value": "Hello from the pilot"
+   },
+   {
+    "say": "Send the message 'Hello from the pilot'.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Send"
+     }
+    }
+   },
+   {
+    "say": "After sending, the conversation shows the message 'Hello from the pilot'.",
+    "type": "assert_visible",
+    "target": {
+     "text": "Hello from the pilot",
+     "class_name": "android.widget.TextView"
+    }
+   }
+  ]
+ },
+ "steps": [
+  {
+   "step_no": 1,
+   "snapshot_ms": 2079.0243330000067,
+   "screen_nodes": 75,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"The chat 'composers' is open before the message is sent.\",\"type\":\"assert_visible\",\"target\":{\"text\":\"composers\",\"class_name\":\"android.widget.TextView\"}}}",
+      "seconds": 8.263344541999913,
+      "usage": {
+       "usage": {
+        "input_tokens": 21742,
+        "cached_input_tokens": 19584,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 46,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "The chat 'composers' is open before the message is sent.",
+      "type": "assert_visible",
+      "target": {
+       "text": "composers",
+       "class_name": "android.widget.TextView"
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "The chat 'composers' is open before the message is sent.",
+    "type": "assert_visible",
+    "target": {
+     "text": "composers",
+     "class_name": "android.widget.TextView"
+    }
+   }
+  },
+  {
+   "step_no": 2,
+   "snapshot_ms": 2056.908708999913,
+   "screen_nodes": 75,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Type 'Hello from the pilot' into the message field.\",\"type\":\"replace_text\",\"target\":{\"class_name\":\"android.widget.EditText\",\"clickable\":true,\"has_descendant\":{\"content_desc\":\"Text input\"}},\"value\":\"Hello from the pilot\"}}",
+      "seconds": 8.238304792000008,
+      "usage": {
+       "usage": {
+        "input_tokens": 21791,
+        "cached_input_tokens": 19584,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 59,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Type 'Hello from the pilot' into the message field.",
+      "type": "replace_text",
+      "target": {
+       "class_name": "android.widget.EditText",
+       "clickable": true,
+       "has_descendant": {
+        "content_desc": "Text input"
+       }
+      },
+      "value": "Hello from the pilot"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Type 'Hello from the pilot' into the message field.",
+    "type": "replace_text",
+    "target": {
+     "class_name": "android.widget.EditText",
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Text input"
+     }
+    },
+    "value": "Hello from the pilot"
+   }
+  },
+  {
+   "step_no": 3,
+   "snapshot_ms": 2034.8695000000134,
+   "screen_nodes": 69,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Send the message 'Hello from the pilot'.\",\"type\":\"tap\",\"target\":{\"clickable\":true,\"has_descendant\":{\"content_desc\":\"Send\"}}}}",
+      "seconds": 8.130562334000047,
+      "usage": {
+       "usage": {
+        "input_tokens": 21795,
+        "cached_input_tokens": 7296,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 40,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Send the message 'Hello from the pilot'.",
+      "type": "tap",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "content_desc": "Send"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Send the message 'Hello from the pilot'.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Send"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 4,
+   "snapshot_ms": 2047.9992499999753,
+   "screen_nodes": 67,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"After sending, the conversation shows the message 'Hello from the pilot'.\",\"type\":\"assert_visible\",\"target\":{\"text\":\"Hello from the pilot\",\"class_name\":\"android.widget.TextView\"}}}",
+      "seconds": 8.153899249999995,
+      "usage": {
+       "usage": {
+        "input_tokens": 21817,
+        "cached_input_tokens": 19584,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 47,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "After sending, the conversation shows the message 'Hello from the pilot'.",
+      "type": "assert_visible",
+      "target": {
+       "text": "Hello from the pilot",
+       "class_name": "android.widget.TextView"
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "After sending, the conversation shows the message 'Hello from the pilot'.",
+    "type": "assert_visible",
+    "target": {
+     "text": "Hello from the pilot",
+     "class_name": "android.widget.TextView"
+    }
+   }
+  },
+  {
+   "step_no": 5,
+   "snapshot_ms": 1984.7713340000155,
+   "screen_nodes": 67,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"done\":true}",
+      "seconds": 7.324648334000017,
+      "usage": {
+       "usage": {
+        "input_tokens": 21868,
+        "cached_input_tokens": 13696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": null,
+     "verdict": "done",
+     "diagnostic": null
+    }
+   ],
+   "accepted": null
+  }
+ ],
+ "seconds": 60.840073167000014,
+ "llm_calls": 5,
+ "repairs": 0
+}

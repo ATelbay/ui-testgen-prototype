@@ -1,0 +1,28 @@
+{
+ "provider": "agy",
+ "scenario_id": "reply_search",
+ "class_name": "Reply_search_A_agy_g1",
+ "status": "completed",
+ "test_source": "package org.uitestgen.harness.generated\n\nimport androidx.test.ext.junit.runners.AndroidJUnit4\nimport androidx.test.uiautomator.By\nimport androidx.test.uiautomator.Until\nimport org.junit.Assert.assertNotNull\nimport org.junit.Assert.assertTrue\nimport org.junit.Test\nimport org.junit.runner.RunWith\nimport org.uitestgen.harness.AppLauncher\nimport org.uitestgen.harness.UiChecks\nimport java.util.regex.Pattern\n\n@RunWith(AndroidJUnit4::class)\nclass Reply_search_A_agy_g1 {\n\n    companion object {\n        private const val APP_PACKAGE = \"com.example.reply\"\n        private const val TIMEOUT_MS = 10_000L\n    }\n\n    @Test\n    fun searchBonjourAndOpenEmail() {\n        val device = AppLauncher.launch(APP_PACKAGE)\n\n        // Open search bar and wait for the expanded search input (with Back button)\n        val searchBarSelector = By.pkg(APP_PACKAGE)\n            .clazz(\"android.widget.EditText\")\n            .hasDescendant(By.text(\"Search emails\"))\n        val searchBar = UiChecks.one(device, searchBarSelector, TIMEOUT_MS)\n        searchBar.click()\n\n        val expandedSearchSelector = By.pkg(APP_PACKAGE)\n            .clazz(\"android.widget.EditText\")\n            .hasDescendant(By.desc(\"Back\"))\n        val activeSearchInput = UiChecks.one(device, expandedSearchSelector, TIMEOUT_MS)\n        device.waitForIdle()\n        activeSearchInput.text = \"Bonjour\"\n\n        // Expected result 1: The search results contain the email 'Bonjour from Paris' from Allison Trabucco.\n        val resultItemSelector = By.pkg(APP_PACKAGE)\n            .clickable(true)\n            .hasDescendant(By.text(\"Bonjour from Paris\"))\n            .hasDescendant(By.text(\"Allison Trabucco\"))\n        val resultItem = UiChecks.one(device, resultItemSelector, TIMEOUT_MS)\n        assertTrue(\n            \"Search result item should have non-empty visible bounds\",\n            resultItem.visibleBounds.width() > 0 && resultItem.visibleBounds.height() > 0\n        )\n        assertNotNull(\n            \"Search result should display subject 'Bonjour from Paris'\",\n            resultItem.findObject(By.text(\"Bonjour from Paris\"))\n        )\n        assertNotNull(\n            \"Search result should display sender 'Allison Trabucco'\",\n            resultItem.findObject(By.text(\"Allison Trabucco\"))\n        )\n\n        // Open the email that is found\n        resultItem.click()\n\n        // Wait until navigation leaves the search overlay to the opened email thread\n        assertTrue(\n            \"Search input should disappear after opening the email thread\",\n            device.wait(Until.gone(By.pkg(APP_PACKAGE).clazz(\"android.widget.EditText\")), TIMEOUT_MS)\n        )\n\n        // Expected result 2: The opened email thread has the title 'Bonjour from Paris'.\n        UiChecks.assertVisible(device, By.pkg(APP_PACKAGE).desc(\"More options\"), TIMEOUT_MS)\n        val threadHeaderSelector = By.pkg(APP_PACKAGE)\n            .hasChild(By.text(\"Bonjour from Paris\"))\n            .hasChild(By.text(Pattern.compile(\"\\\\d+ Messages?\")))\n        val threadHeader = UiChecks.one(device, threadHeaderSelector, TIMEOUT_MS)\n        val threadTitle = threadHeader.findObject(By.text(\"Bonjour from Paris\"))\n        assertNotNull(\"Opened email thread should have title 'Bonjour from Paris'\", threadTitle)\n        assertTrue(\n            \"Thread title 'Bonjour from Paris' should have non-empty visible bounds\",\n            threadTitle.visibleBounds.width() > 0 && threadTitle.visibleBounds.height() > 0\n        )\n    }\n}\n",
+ "call": {
+  "provider": "agy",
+  "model": "gemini-4-neon-medium",
+  "ok": true,
+  "text": "Running 3 consecutive clean-state test passes to verify reliability.\nAdded [Reply_search_A_agy_g1.kt](file:///Users/arystantelbay/Documents/maga/3semester/research_project/ui-testgen-prototype/results/pilot/runs/reply_search__A__agy__g1/workspace/app/src/androidTest/java/org/uitestgen/harness/generated/Reply_search_A_agy_g1.kt) to search for \"Bonjour\" in `com.example.reply`, verify the \"Bonjour from Paris\" result from Allison Trabucco, open the email, and verify the thread title \"Bonjour from Paris\" (3/3 clean runs passed).\n",
+  "seconds": 163.00077079099992,
+  "usage": {
+   "usage": {
+    "input_tokens": 59169,
+    "output_tokens": 7733,
+    "thinking_tokens": 3775,
+    "cache_read_tokens": 386085,
+    "total_tokens": 66902
+   },
+   "num_turns": 1
+  },
+  "error": "",
+  "raw_tail": ""
+ },
+ "seconds": 163.001581042,
+ "workspace": "/Users/arystantelbay/Documents/maga/3semester/research_project/ui-testgen-prototype/results/pilot/runs/reply_search__A__agy__g1/workspace"
+}

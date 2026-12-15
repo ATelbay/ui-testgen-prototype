@@ -1,0 +1,28 @@
+{
+ "provider": "codex",
+ "scenario_id": "jetchat_channel",
+ "class_name": "Jetchat_channel_A_codex_g1",
+ "status": "completed",
+ "test_source": "package org.uitestgen.harness.generated\n\nimport androidx.test.ext.junit.runners.AndroidJUnit4\nimport androidx.test.uiautomator.By\nimport org.junit.Test\nimport org.junit.runner.RunWith\nimport org.uitestgen.harness.AppLauncher\nimport org.uitestgen.harness.UiChecks\n\n@RunWith(AndroidJUnit4::class)\nclass Jetchat_channel_A_codex_g1 {\n    @Test\n    fun opensDroidconNycFromNavigationDrawer() {\n        val packageName = \"com.example.compose.jetchat\"\n        val channelName = \"droidcon-nyc\"\n        val device = AppLauncher.launch(packageName)\n\n        val chatHeader = By.pkg(packageName).clickable(true)\n            .hasChild(By.desc(\"Open navigation drawer\"))\n        UiChecks.one(device, chatHeader).click()\n\n        val channelRow = By.pkg(packageName).clickable(true)\n            .hasChild(By.text(channelName))\n        UiChecks.one(device, channelRow).click()\n\n        UiChecks.assertVisible(device, By.text(channelName).hasParent(chatHeader))\n    }\n}\n",
+ "call": {
+  "provider": "codex",
+  "model": "gpt-6.2-sol",
+  "ok": true,
+  "text": "`Jetchat_channel_A_codex_g1` launches Jetchat, selects `droidcon-nyc` from the navigation drawer, and verifies the chat header. It passed three consecutive emulator runs with app data cleared before each run.",
+  "seconds": 94.768325667,
+  "usage": {
+   "usage": {
+    "input_tokens": 400539,
+    "cached_input_tokens": 376803,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 2507,
+    "reasoning_output_tokens": 351
+   },
+   "turns": 1
+  },
+  "error": "",
+  "raw_tail": ""
+ },
+ "seconds": 94.77001725000001,
+ "workspace": "/Users/arystantelbay/Documents/maga/3semester/research_project/ui-testgen-prototype/results/pilot/debug_runs/runs/jetchat_channel__A__codex__g1/workspace"
+}

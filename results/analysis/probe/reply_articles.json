@@ -1,0 +1,123 @@
+[
+ {
+  "locator": {
+   "text": "Screen under construction"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "text": "This screen is still under construction. This sample will help you learn about adaptive layouts in Jetpack Compose"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "content_desc": "Inbox"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "content_desc": "Articles"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "content_desc": "Direct Messages"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "content_desc": "Groups"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "content_desc": "Inbox"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "content_desc": "Direct Messages"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "content_desc": "Groups"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "text": "Screen under construction (absent)"
+  },
+  "validator": "absent",
+  "validator_matches": 0,
+  "uiautomator_count": 0
+ },
+ {
+  "locator": {
+   "text": "This screen is still under construction. This sample will help you learn about adaptive layouts in Jetpack Compose (absent)"
+  },
+  "validator": "absent",
+  "validator_matches": 0,
+  "uiautomator_count": 0
+ },
+ {
+  "locator": {
+   "content_desc": "Inbox (absent)"
+  },
+  "validator": "absent",
+  "validator_matches": 0,
+  "uiautomator_count": 0
+ },
+ {
+  "locator": {
+   "content_desc": "Articles (absent)"
+  },
+  "validator": "absent",
+  "validator_matches": 0,
+  "uiautomator_count": 0
+ },
+ {
+  "locator": {
+   "content_desc": "Direct Messages (absent)"
+  },
+  "validator": "absent",
+  "validator_matches": 0,
+  "uiautomator_count": 0
+ }
+]

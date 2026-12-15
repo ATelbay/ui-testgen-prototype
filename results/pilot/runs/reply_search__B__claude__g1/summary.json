@@ -1,0 +1,80 @@
+{
+ "run_id": "reply_search__B__claude__g1",
+ "scenario_id": "reply_search",
+ "package": "com.example.reply",
+ "method": "B",
+ "provider": "claude",
+ "model": "claude-opus-5-5",
+ "generation_status": "unresolved",
+ "generation": {
+  "seconds": 8.049081249999972,
+  "llm_calls": 1,
+  "repairs": 0,
+  "usage": [
+   {
+    "usage": {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 4300,
+     "cache_read_input_tokens": 649,
+     "output_tokens": 66,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+     },
+     "service_tier": "standard",
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 4300,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "inference_geo": "global",
+     "iterations": [
+      {
+       "input_tokens": 2,
+       "output_tokens": 66,
+       "cache_read_input_tokens": 649,
+       "cache_creation_input_tokens": 4300,
+       "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 4300
+       },
+       "type": "message"
+      }
+     ],
+     "speed": "standard",
+     "fallback_credit": null
+    },
+    "modelUsage": {
+     "claude-opus-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 66,
+      "cacheReadInputTokens": 649,
+      "cacheCreationInputTokens": 4300,
+      "webSearchRequests": 0,
+      "costUSD": 0.0358578,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 0,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 4300,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+     }
+    },
+    "num_turns": 1,
+    "total_cost_usd": 0.0358578
+   }
+  ],
+  "error": ""
+ },
+ "build_ok": false,
+ "build_seconds": null,
+ "runs": [],
+ "repeats_planned": 3,
+ "started_utc": "2026-12-15T08:26:38+00:00",
+ "finished_utc": "2026-12-15T08:26:46+00:00",
+ "code_commit": "163c1d5-dirty"
+}

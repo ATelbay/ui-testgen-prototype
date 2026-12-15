@@ -1,0 +1,84 @@
+{
+ "run_id": "reply_search__B__codex__g1",
+ "scenario_id": "reply_search",
+ "package": "com.example.reply",
+ "method": "B",
+ "provider": "codex",
+ "model": "gpt-6.2-sol",
+ "generation_status": "unresolved",
+ "generation": {
+  "seconds": 80.203185083,
+  "llm_calls": 6,
+  "repairs": 0,
+  "usage": [
+   {
+    "usage": {
+     "input_tokens": 21890,
+     "cached_input_tokens": 19584,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 49,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 21223,
+     "cached_input_tokens": 19584,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 53,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 21322,
+     "cached_input_tokens": 19584,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 76,
+     "reasoning_output_tokens": 38
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 21364,
+     "cached_input_tokens": 7296,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 74,
+     "reasoning_output_tokens": 22
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 19421,
+     "cached_input_tokens": 13696,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 45,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 22047,
+     "cached_input_tokens": 13696,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 254,
+     "reasoning_output_tokens": 215
+    },
+    "turns": 1
+   }
+  ],
+  "error": ""
+ },
+ "build_ok": false,
+ "build_seconds": null,
+ "runs": [],
+ "repeats_planned": 3,
+ "started_utc": "2026-12-15T08:37:13+00:00",
+ "finished_utc": "2026-12-15T08:38:33+00:00",
+ "code_commit": "f802c0e"
+}

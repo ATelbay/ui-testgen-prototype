@@ -1,0 +1,100 @@
+{
+ "run_id": "jetchat_profile__B__agy__g1",
+ "scenario_id": "jetchat_profile",
+ "package": "com.example.compose.jetchat",
+ "method": "B",
+ "provider": "agy",
+ "model": "gemini-4-neon-medium",
+ "generation_status": "completed",
+ "generation": {
+  "seconds": 76.977161083,
+  "llm_calls": 6,
+  "repairs": 0,
+  "usage": [
+   {
+    "usage": {
+     "input_tokens": 10306,
+     "output_tokens": 1751,
+     "thinking_tokens": 1707,
+     "cache_read_tokens": 0,
+     "total_tokens": 12057
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 10011,
+     "output_tokens": 680,
+     "thinking_tokens": 630,
+     "cache_read_tokens": 0,
+     "total_tokens": 10691
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 10043,
+     "output_tokens": 700,
+     "thinking_tokens": 664,
+     "cache_read_tokens": 0,
+     "total_tokens": 10743
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 10074,
+     "output_tokens": 433,
+     "thinking_tokens": 398,
+     "cache_read_tokens": 0,
+     "total_tokens": 10507
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 10117,
+     "output_tokens": 252,
+     "thinking_tokens": 207,
+     "cache_read_tokens": 0,
+     "total_tokens": 10369
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 10159,
+     "output_tokens": 335,
+     "thinking_tokens": 329,
+     "cache_read_tokens": 0,
+     "total_tokens": 10494
+    },
+    "num_turns": 1
+   }
+  ],
+  "error": ""
+ },
+ "build_ok": true,
+ "build_seconds": 0.8498600830000669,
+ "runs": [
+  {
+   "outcome": "pass",
+   "seconds": 5.087008167000022,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 4.589451917000019,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 4.367621082999904,
+   "message": ""
+  }
+ ],
+ "repeats_planned": 3,
+ "started_utc": "2026-12-15T08:03:38+00:00",
+ "finished_utc": "2026-12-15T08:05:11+00:00",
+ "code_commit": "163c1d5-dirty"
+}

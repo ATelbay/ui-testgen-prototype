@@ -1,0 +1,110 @@
+{
+ "run_id": "reply_search__C__agy__g1",
+ "scenario_id": "reply_search",
+ "package": "com.example.reply",
+ "method": "C",
+ "provider": "agy",
+ "model": "gemini-4-neon-medium",
+ "generation_status": "completed",
+ "generation": {
+  "seconds": 97.45896079199997,
+  "llm_calls": 7,
+  "repairs": 0,
+  "usage": [
+   {
+    "usage": {
+     "input_tokens": 10859,
+     "output_tokens": 1447,
+     "thinking_tokens": 1389,
+     "cache_read_tokens": 0,
+     "total_tokens": 12306
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 9992,
+     "output_tokens": 770,
+     "thinking_tokens": 705,
+     "cache_read_tokens": 0,
+     "total_tokens": 10762
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 10098,
+     "output_tokens": 1149,
+     "thinking_tokens": 1108,
+     "cache_read_tokens": 0,
+     "total_tokens": 11247
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 10143,
+     "output_tokens": 848,
+     "thinking_tokens": 808,
+     "cache_read_tokens": 0,
+     "total_tokens": 10991
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 10182,
+     "output_tokens": 664,
+     "thinking_tokens": 619,
+     "cache_read_tokens": 0,
+     "total_tokens": 10846
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 11025,
+     "output_tokens": 621,
+     "thinking_tokens": 579,
+     "cache_read_tokens": 0,
+     "total_tokens": 11646
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 11062,
+     "output_tokens": 264,
+     "thinking_tokens": 258,
+     "cache_read_tokens": 0,
+     "total_tokens": 11326
+    },
+    "num_turns": 1
+   }
+  ],
+  "error": ""
+ },
+ "build_ok": true,
+ "build_seconds": 0.7261505419999139,
+ "runs": [
+  {
+   "outcome": "fail",
+   "seconds": 3.9187855000000127,
+   "message": "androidx.test.uiautomator.StaleObjectException\n\tat androidx.test.uiautomator.UiObject2.getAccessibilityNodeInfo(UiObject2.java:1042)\n\tat androidx.test.uiautomator.UiObject2.setText(UiObject2.java:1010)\n\tat org.uitestgen.harness.generated.Reply_search_C_agy_g1.scenario(Reply_search_C_agy_g1.kt:22)"
+  },
+  {
+   "outcome": "pass",
+   "seconds": 5.263678791999837,
+   "message": ""
+  },
+  {
+   "outcome": "fail",
+   "seconds": 5.87600016600004,
+   "message": "java.lang.AssertionError: expected exactly one match for BySelector [TEXT='\\QBonjour from Paris\\E'] expected:<1> but was:<2>\n\tat org.junit.Assert.fail(Assert.java:89)\n\tat org.junit.Assert.failNotEquals(Assert.java:835)\n\tat org.junit.Assert.assertEquals(Assert.java:120)\n\tat org.uitestgen.harness.UiChecks.one(UiChecks.kt:20)\n\tat org.uitestgen.harness.UiChecks.assertVisible(UiChecks.kt:25)\n\tat org.uitestgen.harness.UiChecks.assertVisible$default(UiChecks.kt:24)\n\tat org.uitestgen.harness.generated.Reply_search_C_agy_g1.scenario(Reply_search_C_agy_g1.kt:32)"
+  }
+ ],
+ "repeats_planned": 3,
+ "started_utc": "2026-12-15T08:55:43+00:00",
+ "finished_utc": "2026-12-15T08:57:37+00:00",
+ "code_commit": "f802c0e"
+}

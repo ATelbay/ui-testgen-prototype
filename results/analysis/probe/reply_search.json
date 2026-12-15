@@ -1,0 +1,145 @@
+[
+ {
+  "locator": {
+   "text": "Bonjour"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "content_desc": "Search"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 2
+ },
+ {
+  "locator": {
+   "content_desc": "Back"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 2
+ },
+ {
+  "locator": {
+   "content_desc": "Profile"
+  },
+  "validator": "ambiguous",
+  "validator_matches": 2,
+  "uiautomator_count": 2
+ },
+ {
+  "locator": {
+   "text": "Bonjour from Paris"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "text": "Allison Trabucco"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "content_desc": "Search"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "content_desc": "Back"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "content_desc": "Profile"
+   }
+  },
+  "validator": "ambiguous",
+  "validator_matches": 2,
+  "uiautomator_count": 2
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "text": "Bonjour from Paris"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "clickable": true,
+   "has_descendant": {
+    "text": "Allison Trabucco"
+   }
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "text": "Bonjour (absent)"
+  },
+  "validator": "absent",
+  "validator_matches": 0,
+  "uiautomator_count": 0
+ },
+ {
+  "locator": {
+   "content_desc": "Search (absent)"
+  },
+  "validator": "absent",
+  "validator_matches": 0,
+  "uiautomator_count": 0
+ },
+ {
+  "locator": {
+   "content_desc": "Back (absent)"
+  },
+  "validator": "absent",
+  "validator_matches": 0,
+  "uiautomator_count": 0
+ },
+ {
+  "locator": {
+   "content_desc": "Profile (absent)"
+  },
+  "validator": "absent",
+  "validator_matches": 0,
+  "uiautomator_count": 0
+ },
+ {
+  "locator": {
+   "text": "Bonjour from Paris (absent)"
+  },
+  "validator": "absent",
+  "validator_matches": 0,
+  "uiautomator_count": 0
+ }
+]

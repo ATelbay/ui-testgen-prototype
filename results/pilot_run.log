@@ -1,0 +1,54 @@
+run  jetchat_send__C__codex__g1
+  -> completed build ['pass', 'pass', 'pass'] 61.8 s
+run  jetchat_send__B__claude__g1
+  -> completed build ['pass', 'pass', 'pass'] 34.5 s
+run  jetchat_send__A__claude__g1
+  -> completed build ['pass', 'pass', 'pass'] 44.4 s
+run  reply_search__C__agy__g1
+  -> completed build ['pass', 'fail', 'fail'] 93.1 s
+run  reply_search__A__codex__g1
+  -> completed build ['pass', 'fail', 'fail'] 118.2 s
+run  jetchat_profile__C__claude__g1
+  -> completed build ['pass', 'pass', 'pass'] 39.5 s
+run  jetchat_profile__B__agy__g1
+  -> completed build ['pass', 'pass', 'pass'] 77.0 s
+run  jetchat_send__A__codex__g1
+  -> completed build ['pass', 'pass', 'pass'] 112.7 s
+run  jetchat_send__C__claude__g1
+  -> completed build ['pass', 'pass', 'pass'] 35.1 s
+run  reply_search__B__codex__g1
+  -> completed build ['fail', 'pass', 'fail'] 84.6 s
+run  jetchat_send__A__agy__g1
+  -> completed build ['pass', 'pass', 'pass'] 106.7 s
+run  reply_search__A__claude__g1
+  -> completed build ['pass', 'pass', 'pass'] 124.0 s
+run  jetchat_profile__A__codex__g1
+  -> completed build ['pass', 'pass', 'pass'] 98.2 s
+run  jetchat_send__B__agy__g1
+  -> completed build ['pass', 'pass', 'pass'] 63.6 s
+run  reply_search__C__claude__g1
+  -> completed build ['pass', 'pass', 'pass'] 62.0 s
+run  jetchat_send__B__codex__g1
+  -> completed build ['pass', 'pass', 'pass'] 64.4 s
+run  jetchat_profile__A__agy__g1
+  -> completed build ['pass', 'pass', 'pass'] 106.8 s
+run  jetchat_send__C__agy__g1
+  -> completed build ['pass', 'pass', 'pass'] 61.5 s
+run  reply_search__C__codex__g1
+  -> completed build ['pass', 'fail', 'pass'] 92.0 s
+run  jetchat_profile__B__codex__g1
+  -> completed build ['pass', 'pass', 'pass'] 71.5 s
+run  reply_search__B__claude__g1
+  -> unresolved no-build [] 8.0 s
+run  jetchat_profile__C__codex__g1
+  -> completed build ['pass', 'pass', 'pass'] 75.1 s
+run  jetchat_profile__C__agy__g1
+  -> completed build ['pass', 'pass', 'pass'] 73.4 s
+run  reply_search__B__agy__g1
+  -> unresolved no-build [] 33.5 s
+run  jetchat_profile__A__claude__g1
+  -> completed build ['pass', 'pass', 'pass'] 65.1 s
+run  jetchat_profile__B__claude__g1
+  -> completed build ['pass', 'pass', 'pass'] 38.8 s
+run  reply_search__A__agy__g1
+  -> completed build ['pass', 'pass', 'pass'] 163.0 s

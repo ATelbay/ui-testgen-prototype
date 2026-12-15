@@ -1,0 +1,28 @@
+{
+ "provider": "codex",
+ "scenario_id": "jetchat_profile",
+ "class_name": "Jetchat_profile_A_codex_g1",
+ "status": "completed",
+ "test_source": "package org.uitestgen.harness.generated\n\nimport androidx.test.ext.junit.runners.AndroidJUnit4\nimport androidx.test.uiautomator.By\nimport org.junit.Test\nimport org.junit.runner.RunWith\nimport org.uitestgen.harness.AppLauncher\nimport org.uitestgen.harness.UiChecks\n\n@RunWith(AndroidJUnit4::class)\nclass Jetchat_profile_A_codex_g1 {\n    @Test\n    fun opensTaylorBrooksProfileFromRecentProfiles() {\n        val packageName = \"com.example.compose.jetchat\"\n        val device = AppLauncher.launch(packageName)\n\n        UiChecks.one(device, By.pkg(packageName).desc(\"Open navigation drawer\")).click()\n        UiChecks.assertVisible(device, By.pkg(packageName).text(\"Recent Profiles\"))\n        val taylorRow = By.pkg(packageName).clickable(true)\n            .hasChild(By.text(\"Taylor Brooks\"))\n        UiChecks.one(device, taylorRow).click()\n\n        UiChecks.assertVisible(device, By.pkg(packageName).text(\"taylor\"))\n        UiChecks.assertVisible(device, By.pkg(packageName).text(\"Away\"))\n        UiChecks.assertVisible(device, By.pkg(packageName).text(\"Senior Android Dev at Openlane\"))\n    }\n}\n",
+ "call": {
+  "provider": "codex",
+  "model": "gpt-6.2-sol",
+  "ok": true,
+  "text": "`Jetchat_profile_A_codex_g1` passed three consecutive runs from cleared app data, opening Taylor Brooks from Recent Profiles and verifying `taylor`, `Away`, and `Senior Android Dev at Openlane`.",
+  "seconds": 98.19001974999992,
+  "usage": {
+   "usage": {
+    "input_tokens": 487320,
+    "cached_input_tokens": 465377,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 2450,
+    "reasoning_output_tokens": 133
+   },
+   "turns": 1
+  },
+  "error": "",
+  "raw_tail": ""
+ },
+ "seconds": 98.19177416699995,
+ "workspace": "/Users/arystantelbay/Documents/maga/3semester/research_project/ui-testgen-prototype/results/pilot/runs/jetchat_profile__A__codex__g1/workspace"
+}

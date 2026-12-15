@@ -1,0 +1,3 @@
+method,generations,spr_raw_pct,spr_audited_pct,cvr_pct,median_gen_seconds,median_tokens_input,median_tokens_output
+B,9,77.8,44.4,88.9,63.8,61560,839
+C,9,85.2,66.7,100.0,61.4,61621,896

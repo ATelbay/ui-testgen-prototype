@@ -1,0 +1,342 @@
+{
+ "method": "C",
+ "provider": "codex",
+ "scenario_id": "jetchat_profile",
+ "status": "completed",
+ "ir": {
+  "ir_version": 1,
+  "scenario_id": "jetchat_profile",
+  "app": "com.example.compose.jetchat",
+  "steps": [
+   {
+    "say": "Open the navigation drawer.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Open navigation drawer"
+     }
+    }
+   },
+   {
+    "say": "Open the profile of Taylor Brooks from the 'Recent Profiles' section.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "text": "Taylor Brooks"
+     }
+    }
+   },
+   {
+    "say": "The profile shows the display name 'taylor'.",
+    "type": "assert_text",
+    "target": {
+     "text": "taylor"
+    },
+    "value": "taylor"
+   },
+   {
+    "say": "The profile shows the status 'Away'.",
+    "type": "assert_text",
+    "target": {
+     "text": "Away"
+    },
+    "value": "Away"
+   },
+   {
+    "say": "The profile shows the position 'Senior Android Dev at Openlane'.",
+    "type": "assert_text",
+    "target": {
+     "text": "Senior Android Dev at Openlane"
+    },
+    "value": "Senior Android Dev at Openlane"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "step_no": 1,
+   "snapshot_ms": 2068.2677499999045,
+   "screen_nodes": 75,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Open the navigation drawer.\",\"type\":\"tap\",\"target\":{\"clickable\":true,\"has_descendant\":{\"content_desc\":\"Open navigation drawer\"}}}}",
+      "seconds": 8.41822045899994,
+      "usage": {
+       "usage": {
+        "input_tokens": 21489,
+        "cached_input_tokens": 19584,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 37,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Open the navigation drawer.",
+      "type": "tap",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "content_desc": "Open navigation drawer"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Open the navigation drawer.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Open navigation drawer"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 2,
+   "snapshot_ms": 2020.6428750000214,
+   "screen_nodes": 24,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Open the profile of Taylor Brooks from the 'Recent Profiles' section.\",\"type\":\"tap\",\"target\":{\"clickable\":true,\"has_descendant\":{\"text\":\"Taylor Brooks\"}}}}",
+      "seconds": 8.404076791999842,
+      "usage": {
+       "usage": {
+        "input_tokens": 21263,
+        "cached_input_tokens": 13696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 44,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Open the profile of Taylor Brooks from the 'Recent Profiles' section.",
+      "type": "tap",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "text": "Taylor Brooks"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Open the profile of Taylor Brooks from the 'Recent Profiles' section.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "text": "Taylor Brooks"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 3,
+   "snapshot_ms": 2010.8294579999892,
+   "screen_nodes": 19,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"The profile shows the display name 'taylor'.\",\"type\":\"assert_text\",\"target\":{\"text\":\"taylor\"},\"value\":\"taylor\"}}",
+      "seconds": 8.837830291000046,
+      "usage": {
+       "usage": {
+        "input_tokens": 21287,
+        "cached_input_tokens": 19584,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 38,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "The profile shows the display name 'taylor'.",
+      "type": "assert_text",
+      "target": {
+       "text": "taylor"
+      },
+      "value": "taylor"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "The profile shows the display name 'taylor'.",
+    "type": "assert_text",
+    "target": {
+     "text": "taylor"
+    },
+    "value": "taylor"
+   }
+  },
+  {
+   "step_no": 4,
+   "snapshot_ms": 2013.8147499999377,
+   "screen_nodes": 19,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"The profile shows the status 'Away'.\",\"type\":\"assert_text\",\"target\":{\"text\":\"Away\"},\"value\":\"Away\"}}",
+      "seconds": 10.294664000000012,
+      "usage": {
+       "usage": {
+        "input_tokens": 21332,
+        "cached_input_tokens": 19584,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 34,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "The profile shows the status 'Away'.",
+      "type": "assert_text",
+      "target": {
+       "text": "Away"
+      },
+      "value": "Away"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "The profile shows the status 'Away'.",
+    "type": "assert_text",
+    "target": {
+     "text": "Away"
+    },
+    "value": "Away"
+   }
+  },
+  {
+   "step_no": 5,
+   "snapshot_ms": 2025.7163750000018,
+   "screen_nodes": 19,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"The profile shows the position 'Senior Android Dev at Openlane'.\",\"type\":\"assert_text\",\"target\":{\"text\":\"Senior Android Dev at Openlane\"},\"value\":\"Senior Android Dev at Openlane\"}}",
+      "seconds": 9.012482166999916,
+      "usage": {
+       "usage": {
+        "input_tokens": 21367,
+        "cached_input_tokens": 13696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 49,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "The profile shows the position 'Senior Android Dev at Openlane'.",
+      "type": "assert_text",
+      "target": {
+       "text": "Senior Android Dev at Openlane"
+      },
+      "value": "Senior Android Dev at Openlane"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "The profile shows the position 'Senior Android Dev at Openlane'.",
+    "type": "assert_text",
+    "target": {
+     "text": "Senior Android Dev at Openlane"
+    },
+    "value": "Senior Android Dev at Openlane"
+   }
+  },
+  {
+   "step_no": 6,
+   "snapshot_ms": 2019.3002920000254,
+   "screen_nodes": 19,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"done\":true}",
+      "seconds": 7.947390791999851,
+      "usage": {
+       "usage": {
+        "input_tokens": 21419,
+        "cached_input_tokens": 19584,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": null,
+     "verdict": "done",
+     "diagnostic": null
+    }
+   ],
+   "accepted": null
+  }
+ ],
+ "seconds": 75.118618083,
+ "llm_calls": 6,
+ "repairs": 0
+}
