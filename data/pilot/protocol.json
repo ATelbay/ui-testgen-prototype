@@ -7,11 +7,27 @@
     "RQ2": "How does the full framework (C) compare with the agent in SPR, cost, stability and test quality?",
     "RQ3": "What does locator validation with repair add (C vs B)?"
   },
-  "scenarios": ["jetchat_send", "jetchat_profile", "reply_search"],
-  "debug_scenarios_excluded": ["jetchat_channel", "reply_debug"],
+  "scenarios": [
+    "jetchat_send",
+    "jetchat_profile",
+    "reply_search"
+  ],
+  "debug_scenarios_excluded": [
+    "jetchat_channel",
+    "reply_debug"
+  ],
   "apps": {
-    "com.example.compose.jetchat": {"source": "https://github.com/android/compose-samples (Jetchat)", "commit": "924e1b5", "build": "./gradlew :app:assembleDebug, JDK 17 (Android Studio JBR)"},
-    "com.example.reply": {"source": "https://github.com/android/compose-samples (Reply)", "commit": "924e1b5", "build": "./gradlew :app:assembleDebug, JDK 17 (Android Studio JBR)", "apk_sha256": "62d6ff488cb7a55431017504ea2e3709c8f2d25563294a0897391cc5f5648157"}
+    "com.example.compose.jetchat": {
+      "source": "https://github.com/android/compose-samples (Jetchat)",
+      "commit": "924e1b5",
+      "build": "./gradlew :app:assembleDebug, JDK 17 (Android Studio JBR)"
+    },
+    "com.example.reply": {
+      "source": "https://github.com/android/compose-samples (Reply)",
+      "commit": "924e1b5",
+      "build": "./gradlew :app:assembleDebug, JDK 17 (Android Studio JBR)",
+      "apk_sha256": "62d6ff488cb7a55431017504ea2e3709c8f2d25563294a0897391cc5f5648157"
+    }
   },
   "methods": {
     "A": "Coding agent (headless CLI, full tool access) in a fresh copy of the harness project with adb access to the emulator; writes one UIAutomator class; may build and run it; time limit 20 min. Only its test class is evaluated.",
@@ -19,9 +35,18 @@
     "C": "Step-wise planner with snapshot-based locator validation; an invalid locator returns to the model with a deterministic diagnostic; initial attempt + at most 3 repairs per step; otherwise unresolved."
   },
   "providers": {
-    "claude": {"cli": "claude (Claude Code)", "model": "claude-opus-5-5"},
-    "codex": {"cli": "codex exec (Codex CLI)", "model": "gpt-6.2-sol"},
-    "agy": {"cli": "agy", "model": "gemini-4-neon-medium"}
+    "claude": {
+      "cli": "claude (Claude Code)",
+      "model": "claude-opus-5-5"
+    },
+    "codex": {
+      "cli": "codex exec (Codex CLI)",
+      "model": "gpt-6.2-sol"
+    },
+    "agy": {
+      "cli": "agy",
+      "model": "gemini-4-neon-medium"
+    }
   },
   "limits": {
     "agent_minutes": 20,
@@ -48,8 +73,26 @@
   },
   "audit": {
     "procedure": "Each generated test is compared with the checkpoints and forbidden simplifications of its scenario file. Manual tests are not edited.",
-    "verdict_ok_requires": ["every checkpoint asserted on the intended element and screen", "no forbidden simplification", "no tap by screen coordinates"],
-    "recorded": ["checkpoints covered", "coordinate taps", "fixed sleeps", "weakened or dropped assertions", "notes"]
+    "verdict_ok_requires": [
+      "every checkpoint asserted on the intended element and screen",
+      "no forbidden simplification",
+      "no tap by screen coordinates"
+    ],
+    "recorded": [
+      "checkpoints covered",
+      "coordinate taps",
+      "fixed sleeps",
+      "weakened or dropped assertions",
+      "notes"
+    ]
   },
-  "analysis": "analysis/pilot_metrics.py; descriptive statistics per scenario and pooled per method and provider; no significance tests (3 scenarios)."
+  "analysis": "analysis/pilot_metrics.py; descriptive statistics per scenario and pooled per method and provider; no significance tests (3 scenarios).",
+  "amendments": [
+    {
+      "date": "2026-12-15",
+      "type": "post-hoc, after the pre-registered pilot",
+      "finding": "The pre-registered screen description showed the short class name (e.g. 'EditText') as an element label; models copied it into class_name locators, which never match the full class name 'android.widget.EditText'. C repaired these locators through diagnostics, B could not.",
+      "change": "Screen description format 2 writes class_name=\"<full class name>\". B and C re-run with format 2 into results/pilot_v2; A is unaffected (agents do not receive the description). Pre-registered results remain the primary pilot results; format-2 results are reported separately as a sensitivity check."
+    }
+  ]
 }

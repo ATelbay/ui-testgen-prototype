@@ -102,8 +102,12 @@ def main(argv=None):
     parser.add_argument("--serial", default=None)
     parser.add_argument("--out", type=Path, default=OUT)
     parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument("--screen-format", type=int, default=1, choices=(1, 2),
+                        help="screen description of the planner (1 = pre-registered, 2 = post-hoc fix)")
     args = parser.parse_args(argv)
     args.out = args.out.resolve()
+    import uitestgen.planner as planner_module
+    planner_module.SCREEN_FORMAT = args.screen_format
 
     scenarios = load_scenarios([s for s in args.scenarios.split(",") if s], args.scenario_dir)
     cells = [(sc, m, p, g) for sc in scenarios for m in args.methods.split(",")

@@ -28,6 +28,8 @@ from .locator import Locator, LocatorError, diagnose, resolve
 from .validator import IndexedValidator
 
 MAX_TEXT = 80
+# Screen description format: 1 = pre-registered pilot, 2 = post-hoc fix (full class names).
+SCREEN_FORMAT = 1
 
 IR_GUIDE = """Test IR step format (JSON):
   {"say": "<scenario sentence this step implements>", "type": "<type>", "target": <locator>, "value": "<string>"}
@@ -69,7 +71,10 @@ def describe_screen(nodes) -> str:
             if parent in keep:
                 depth += 1
             parent = nodes[parent].parent
-        parts = ["[{}] {}".format(node.index, node.class_name.rsplit(".", 1)[-1])]
+        if SCREEN_FORMAT == 1:  # pre-registered pilot format (short class name as a label)
+            parts = ["[{}] {}".format(node.index, node.class_name.rsplit(".", 1)[-1])]
+        else:  # v2 (post-hoc): full class name written as the locator field it can be used in
+            parts = ["[{}] class_name={}".format(node.index, json.dumps(node.class_name))]
         if node.resource_id:
             parts.append('resource_id="{}"'.format(node.resource_id))
         if node.text:
