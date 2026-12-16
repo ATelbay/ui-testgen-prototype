@@ -1,0 +1,416 @@
+{
+ "method": "C2s",
+ "provider": "codex",
+ "scenario_id": "jetchat_info",
+ "status": "completed",
+ "ir": {
+  "ir_version": 2,
+  "scenario_id": "jetchat_info",
+  "app": "com.example.compose.jetchat",
+  "checkpoints": [
+   {
+    "id": "E1",
+    "expected": "The dialog says 'Functionality not available 🙈'."
+   },
+   {
+    "id": "E2",
+    "expected": "After closing, the dialog is no longer shown and the chat 'composers' is visible."
+   }
+  ],
+  "steps": [
+   {
+    "say": "Tap Information to open the channel information in the composers chat.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Information"
+     }
+    }
+   },
+   {
+    "say": "Verify that the dialog says 'Functionality not available 🙈'.",
+    "type": "assert_visible",
+    "target": {
+     "text": "Functionality not available 🙈"
+    },
+    "checkpoint": "E1",
+    "kind": "result"
+   },
+   {
+    "say": "Tap CLOSE to dismiss the dialog.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "text": "CLOSE"
+     }
+    }
+   },
+   {
+    "say": "Verify that the channel information dialog is gone.",
+    "type": "assert_absent",
+    "target": {
+     "text": "Functionality not available 🙈"
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   },
+   {
+    "say": "Verify that the composers chat is visible after closing the dialog.",
+    "type": "assert_visible",
+    "target": {
+     "text": "composers"
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "step_no": 1,
+   "snapshot_ms": 881.3166669997372,
+   "screen_nodes": 106,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Tap Information to open the channel information in the composers chat.\",\"type\":\"tap\",\"target\":{\"clickable\":true,\"has_descendant\":{\"content_desc\":\"Information\"}}}}",
+      "seconds": 7.034495124999921,
+      "usage": {
+       "usage": {
+        "input_tokens": 22815,
+        "cached_input_tokens": 13952,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 42,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1,
+       "cumulative": {
+        "input_tokens": 22815,
+        "cached_input_tokens": 13952,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 42,
+        "reasoning_output_tokens": 0
+       },
+       "session_turn": 0
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Tap Information to open the channel information in the composers chat.",
+      "type": "tap",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "content_desc": "Information"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Tap Information to open the channel information in the composers chat.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Information"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 2,
+   "snapshot_ms": 856.9516249999651,
+   "screen_nodes": 44,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Verify that the dialog says 'Functionality not available 🙈'.\",\"type\":\"assert_visible\",\"target\":{\"text\":\"Functionality not available 🙈\"},\"checkpoint\":\"E1\",\"kind\":\"result\"}}",
+      "seconds": 6.492811790999895,
+      "usage": {
+       "usage": {
+        "input_tokens": 23045,
+        "cached_input_tokens": 22812,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 49,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1,
+       "cumulative": {
+        "input_tokens": 45860,
+        "cached_input_tokens": 36764,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 91,
+        "reasoning_output_tokens": 0
+       },
+       "session_turn": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify that the dialog says 'Functionality not available 🙈'.",
+      "type": "assert_visible",
+      "target": {
+       "text": "Functionality not available 🙈"
+      },
+      "checkpoint": "E1",
+      "kind": "result"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Verify that the dialog says 'Functionality not available 🙈'.",
+    "type": "assert_visible",
+    "target": {
+     "text": "Functionality not available 🙈"
+    },
+    "checkpoint": "E1",
+    "kind": "result"
+   }
+  },
+  {
+   "step_no": 3,
+   "snapshot_ms": 842.6013749999584,
+   "screen_nodes": 44,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Tap CLOSE to dismiss the dialog.\",\"type\":\"tap\",\"target\":{\"clickable\":true,\"has_descendant\":{\"text\":\"CLOSE\"}}}}",
+      "seconds": 6.130909667000196,
+      "usage": {
+       "usage": {
+        "input_tokens": 23338,
+        "cached_input_tokens": 23042,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 37,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1,
+       "cumulative": {
+        "input_tokens": 69198,
+        "cached_input_tokens": 59806,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 128,
+        "reasoning_output_tokens": 0
+       },
+       "session_turn": 2
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Tap CLOSE to dismiss the dialog.",
+      "type": "tap",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "text": "CLOSE"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Tap CLOSE to dismiss the dialog.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "text": "CLOSE"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 4,
+   "snapshot_ms": 876.8098340001416,
+   "screen_nodes": 106,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Verify that the channel information dialog is gone.\",\"type\":\"assert_absent\",\"target\":{\"text\":\"Functionality not available 🙈\"},\"checkpoint\":\"E2\",\"kind\":\"result\"}}",
+      "seconds": 8.642975416999889,
+      "usage": {
+       "usage": {
+        "input_tokens": 24308,
+        "cached_input_tokens": 23335,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 145,
+        "reasoning_output_tokens": 98
+       },
+       "turns": 1,
+       "cumulative": {
+        "input_tokens": 93506,
+        "cached_input_tokens": 83141,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 273,
+        "reasoning_output_tokens": 98
+       },
+       "session_turn": 3
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify that the channel information dialog is gone.",
+      "type": "assert_absent",
+      "target": {
+       "text": "Functionality not available 🙈"
+      },
+      "checkpoint": "E2",
+      "kind": "result"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "absent"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Verify that the channel information dialog is gone.",
+    "type": "assert_absent",
+    "target": {
+     "text": "Functionality not available 🙈"
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   }
+  },
+  {
+   "step_no": 5,
+   "snapshot_ms": 882.0898750000197,
+   "screen_nodes": 106,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Verify that the composers chat is visible after closing the dialog.\",\"type\":\"assert_visible\",\"target\":{\"text\":\"composers\"},\"checkpoint\":\"E2\",\"kind\":\"result\"}}",
+      "seconds": 6.726580540999748,
+      "usage": {
+       "usage": {
+        "input_tokens": 25438,
+        "cached_input_tokens": 24305,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 44,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1,
+       "cumulative": {
+        "input_tokens": 118944,
+        "cached_input_tokens": 107446,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 317,
+        "reasoning_output_tokens": 98
+       },
+       "session_turn": 4
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify that the composers chat is visible after closing the dialog.",
+      "type": "assert_visible",
+      "target": {
+       "text": "composers"
+      },
+      "checkpoint": "E2",
+      "kind": "result"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Verify that the composers chat is visible after closing the dialog.",
+    "type": "assert_visible",
+    "target": {
+     "text": "composers"
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   }
+  },
+  {
+   "step_no": 6,
+   "snapshot_ms": 913.0415419999736,
+   "screen_nodes": 106,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"done\":true}",
+      "seconds": 6.339556334000008,
+      "usage": {
+       "usage": {
+        "input_tokens": 26518,
+        "cached_input_tokens": 25435,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1,
+       "cumulative": {
+        "input_tokens": 145462,
+        "cached_input_tokens": 132881,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 326,
+        "reasoning_output_tokens": 98
+       },
+       "session_turn": 5
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": null,
+     "verdict": "done",
+     "diagnostic": null
+    }
+   ],
+   "accepted": null
+  }
+ ],
+ "seconds": 56.750316250000196,
+ "llm_calls": 6,
+ "repairs": 0,
+ "rejected": {
+  "invalid": 0,
+  "non_discriminating": 0,
+  "done_rejected": 0,
+  "parse_error": 0,
+  "value_changed": 0
+ }
+}

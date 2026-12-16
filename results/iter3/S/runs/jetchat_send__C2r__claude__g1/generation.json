@@ -1,0 +1,590 @@
+{
+ "method": "C2",
+ "provider": "claude",
+ "scenario_id": "jetchat_send",
+ "status": "completed",
+ "ir": {
+  "ir_version": 2,
+  "scenario_id": "jetchat_send",
+  "app": "com.example.compose.jetchat",
+  "checkpoints": [
+   {
+    "id": "E1",
+    "expected": "The chat 'composers' is open before the message is sent."
+   },
+   {
+    "id": "E2",
+    "expected": "After sending, the conversation shows the message 'Hello from the pilot'."
+   }
+  ],
+  "steps": [
+   {
+    "say": "The chat 'composers' is open.",
+    "type": "assert_visible",
+    "target": {
+     "text": "composers",
+     "class_name": "android.widget.TextView"
+    },
+    "checkpoint": "E1",
+    "kind": "invariant"
+   },
+   {
+    "say": "Type 'Hello from the pilot' into the message field.",
+    "type": "replace_text",
+    "target": {
+     "class_name": "android.widget.EditText",
+     "clickable": true
+    },
+    "value": "Hello from the pilot"
+   },
+   {
+    "say": "Send the message.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Send"
+     }
+    }
+   },
+   {
+    "say": "The conversation shows the message 'Hello from the pilot'.",
+    "type": "assert_visible",
+    "target": {
+     "text": "Hello from the pilot",
+     "class_name": "android.widget.TextView"
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "step_no": 1,
+   "snapshot_ms": 938.865375000205,
+   "screen_nodes": 106,
+   "attempts": [
+    {
+     "call": {
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"The chat 'composers' is open.\", \"type\": \"assert_visible\", \"target\": {\"text\": \"composers\", \"class_name\": \"android.widget.TextView\"}, \"checkpoint\": \"E1\", \"kind\": \"invariant\"}}",
+      "seconds": 3.4434693749999497,
+      "usage": {
+       "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 4725,
+        "cache_read_input_tokens": 649,
+        "output_tokens": 133,
+        "output_tokens_details": {
+         "thinking_tokens": 50
+        },
+        "server_tool_use": {
+         "web_search_requests": 0,
+         "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+         "ephemeral_1h_input_tokens": 4725,
+         "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+         {
+          "input_tokens": 2,
+          "output_tokens": 133,
+          "cache_read_input_tokens": 649,
+          "cache_creation_input_tokens": 4725,
+          "cache_creation": {
+           "ephemeral_5m_input_tokens": 0,
+           "ephemeral_1h_input_tokens": 4725
+          },
+          "type": "message"
+         }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+       },
+       "modelUsage": {
+        "claude-haiku-5-5": {
+         "inputTokens": 3100,
+         "outputTokens": 16,
+         "cacheReadInputTokens": 0,
+         "cacheCreationInputTokens": 0,
+         "webSearchRequests": 0,
+         "costUSD": 0.000318,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 0,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 0,
+         "canonicalModel": "claude-haiku-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        },
+        "claude-opus-5-5": {
+         "inputTokens": 2,
+         "outputTokens": 133,
+         "cacheReadInputTokens": 649,
+         "cacheCreationInputTokens": 4725,
+         "webSearchRequests": 0,
+         "costUSD": 0.0405978,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 50,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 4725,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "num_turns": 1,
+       "total_cost_usd": 0.0409158
+      },
+      "error": "success",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "The chat 'composers' is open.",
+      "type": "assert_visible",
+      "target": {
+       "text": "composers",
+       "class_name": "android.widget.TextView"
+      },
+      "checkpoint": "E1",
+      "kind": "invariant"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "The chat 'composers' is open.",
+    "type": "assert_visible",
+    "target": {
+     "text": "composers",
+     "class_name": "android.widget.TextView"
+    },
+    "checkpoint": "E1",
+    "kind": "invariant"
+   }
+  },
+  {
+   "step_no": 2,
+   "snapshot_ms": 860.3002919999199,
+   "screen_nodes": 106,
+   "attempts": [
+    {
+     "call": {
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Type 'Hello from the pilot' into the message field.\", \"type\": \"replace_text\", \"target\": {\"class_name\": \"android.widget.EditText\", \"clickable\": true}, \"value\": \"Hello from the pilot\"}}",
+      "seconds": 2.6448077909999483,
+      "usage": {
+       "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 4793,
+        "cache_read_input_tokens": 649,
+        "output_tokens": 81,
+        "output_tokens_details": {
+         "thinking_tokens": 0
+        },
+        "server_tool_use": {
+         "web_search_requests": 0,
+         "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+         "ephemeral_1h_input_tokens": 4793,
+         "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+         {
+          "input_tokens": 2,
+          "output_tokens": 81,
+          "cache_read_input_tokens": 649,
+          "cache_creation_input_tokens": 4793,
+          "cache_creation": {
+           "ephemeral_5m_input_tokens": 0,
+           "ephemeral_1h_input_tokens": 4793
+          },
+          "type": "message"
+         }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+       },
+       "modelUsage": {
+        "claude-opus-5-5": {
+         "inputTokens": 2,
+         "outputTokens": 81,
+         "cacheReadInputTokens": 649,
+         "cacheCreationInputTokens": 4793,
+         "webSearchRequests": 0,
+         "costUSD": 0.0401018,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 0,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 4793,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "num_turns": 1,
+       "total_cost_usd": 0.0401018
+      },
+      "error": "success",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Type 'Hello from the pilot' into the message field.",
+      "type": "replace_text",
+      "target": {
+       "class_name": "android.widget.EditText",
+       "clickable": true
+      },
+      "value": "Hello from the pilot"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Type 'Hello from the pilot' into the message field.",
+    "type": "replace_text",
+    "target": {
+     "class_name": "android.widget.EditText",
+     "clickable": true
+    },
+    "value": "Hello from the pilot"
+   }
+  },
+  {
+   "step_no": 3,
+   "snapshot_ms": 899.1956250001749,
+   "screen_nodes": 239,
+   "attempts": [
+    {
+     "call": {
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Send the message.\", \"type\": \"tap\", \"target\": {\"clickable\": true, \"has_descendant\": {\"content_desc\": \"Send\"}}}}",
+      "seconds": 2.7444393750001836,
+      "usage": {
+       "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 4728,
+        "cache_read_input_tokens": 649,
+        "output_tokens": 57,
+        "output_tokens_details": {
+         "thinking_tokens": 0
+        },
+        "server_tool_use": {
+         "web_search_requests": 0,
+         "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+         "ephemeral_1h_input_tokens": 4728,
+         "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+         {
+          "input_tokens": 2,
+          "output_tokens": 57,
+          "cache_read_input_tokens": 649,
+          "cache_creation_input_tokens": 4728,
+          "cache_creation": {
+           "ephemeral_5m_input_tokens": 0,
+           "ephemeral_1h_input_tokens": 4728
+          },
+          "type": "message"
+         }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+       },
+       "modelUsage": {
+        "claude-haiku-5-5": {
+         "inputTokens": 3106,
+         "outputTokens": 171,
+         "cacheReadInputTokens": 0,
+         "cacheCreationInputTokens": 0,
+         "webSearchRequests": 0,
+         "costUSD": 0.00039610000000000003,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 153,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 0,
+         "canonicalModel": "claude-haiku-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        },
+        "claude-opus-5-5": {
+         "inputTokens": 2,
+         "outputTokens": 57,
+         "cacheReadInputTokens": 649,
+         "cacheCreationInputTokens": 4728,
+         "webSearchRequests": 0,
+         "costUSD": 0.039101800000000006,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 0,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 4728,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "num_turns": 1,
+       "total_cost_usd": 0.03949790000000001
+      },
+      "error": "success",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Send the message.",
+      "type": "tap",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "content_desc": "Send"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Send the message.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Send"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 4,
+   "snapshot_ms": 884.9661660001402,
+   "screen_nodes": 241,
+   "attempts": [
+    {
+     "call": {
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"The conversation shows the message 'Hello from the pilot'.\", \"type\": \"assert_visible\", \"target\": {\"text\": \"Hello from the pilot\", \"class_name\": \"android.widget.TextView\"}, \"checkpoint\": \"E2\", \"kind\": \"result\"}}",
+      "seconds": 3.53569541700017,
+      "usage": {
+       "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 4759,
+        "cache_read_input_tokens": 649,
+        "output_tokens": 184,
+        "output_tokens_details": {
+         "thinking_tokens": 88
+        },
+        "server_tool_use": {
+         "web_search_requests": 0,
+         "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+         "ephemeral_1h_input_tokens": 4759,
+         "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+         {
+          "input_tokens": 2,
+          "output_tokens": 184,
+          "cache_read_input_tokens": 649,
+          "cache_creation_input_tokens": 4759,
+          "cache_creation": {
+           "ephemeral_5m_input_tokens": 0,
+           "ephemeral_1h_input_tokens": 4759
+          },
+          "type": "message"
+         }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+       },
+       "modelUsage": {
+        "claude-haiku-5-5": {
+         "inputTokens": 3141,
+         "outputTokens": 245,
+         "cacheReadInputTokens": 0,
+         "cacheCreationInputTokens": 0,
+         "webSearchRequests": 0,
+         "costUSD": 0.00043660000000000004,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 227,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 0,
+         "canonicalModel": "claude-haiku-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        },
+        "claude-opus-5-5": {
+         "inputTokens": 2,
+         "outputTokens": 184,
+         "cacheReadInputTokens": 649,
+         "cacheCreationInputTokens": 4759,
+         "webSearchRequests": 0,
+         "costUSD": 0.041889800000000005,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 88,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 4759,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "num_turns": 1,
+       "total_cost_usd": 0.04232640000000001
+      },
+      "error": "success",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "The conversation shows the message 'Hello from the pilot'.",
+      "type": "assert_visible",
+      "target": {
+       "text": "Hello from the pilot",
+       "class_name": "android.widget.TextView"
+      },
+      "checkpoint": "E2",
+      "kind": "result"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "The conversation shows the message 'Hello from the pilot'.",
+    "type": "assert_visible",
+    "target": {
+     "text": "Hello from the pilot",
+     "class_name": "android.widget.TextView"
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   }
+  },
+  {
+   "step_no": 5,
+   "snapshot_ms": 865.6424590003553,
+   "screen_nodes": 241,
+   "attempts": [
+    {
+     "call": {
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "ok": true,
+      "text": "{\"done\": true}",
+      "seconds": 1.830209208999804,
+      "usage": {
+       "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 4855,
+        "cache_read_input_tokens": 649,
+        "output_tokens": 8,
+        "output_tokens_details": {
+         "thinking_tokens": 0
+        },
+        "server_tool_use": {
+         "web_search_requests": 0,
+         "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+         "ephemeral_1h_input_tokens": 4855,
+         "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+         {
+          "input_tokens": 2,
+          "output_tokens": 8,
+          "cache_read_input_tokens": 649,
+          "cache_creation_input_tokens": 4855,
+          "cache_creation": {
+           "ephemeral_5m_input_tokens": 0,
+           "ephemeral_1h_input_tokens": 4855
+          },
+          "type": "message"
+         }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+       },
+       "modelUsage": {
+        "claude-opus-5-5": {
+         "inputTokens": 2,
+         "outputTokens": 8,
+         "cacheReadInputTokens": 649,
+         "cacheCreationInputTokens": 4855,
+         "webSearchRequests": 0,
+         "costUSD": 0.0391378,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 0,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 4855,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "num_turns": 1,
+       "total_cost_usd": 0.0391378
+      },
+      "error": "success",
+      "raw_tail": ""
+     },
+     "step": null,
+     "verdict": "done",
+     "diagnostic": null
+    }
+   ],
+   "accepted": null
+  }
+ ],
+ "seconds": 29.155624999999873,
+ "llm_calls": 5,
+ "repairs": 0,
+ "rejected": {
+  "invalid": 0,
+  "non_discriminating": 0,
+  "done_rejected": 0,
+  "parse_error": 0,
+  "value_changed": 0
+ }
+}

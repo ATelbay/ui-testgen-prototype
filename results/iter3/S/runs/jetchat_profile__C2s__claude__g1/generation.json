@@ -1,0 +1,753 @@
+{
+ "method": "C2s",
+ "provider": "claude",
+ "scenario_id": "jetchat_profile",
+ "status": "completed",
+ "ir": {
+  "ir_version": 2,
+  "scenario_id": "jetchat_profile",
+  "app": "com.example.compose.jetchat",
+  "checkpoints": [
+   {
+    "id": "E1",
+    "expected": "The profile shows the display name 'taylor'."
+   },
+   {
+    "id": "E2",
+    "expected": "The profile shows the status 'Away'."
+   },
+   {
+    "id": "E3",
+    "expected": "The profile shows the position 'Senior Android Dev at Openlane'."
+   }
+  ],
+  "steps": [
+   {
+    "say": "Open the navigation drawer.",
+    "type": "tap",
+    "target": {
+     "content_desc": "Open navigation drawer"
+    }
+   },
+   {
+    "say": "Open the profile of Taylor Brooks from the 'Recent Profiles' section.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "text": "Taylor Brooks"
+     }
+    }
+   },
+   {
+    "say": "The profile shows the display name 'taylor'.",
+    "type": "assert_visible",
+    "target": {
+     "text": "taylor"
+    },
+    "checkpoint": "E1",
+    "kind": "result"
+   },
+   {
+    "say": "The profile shows the status 'Away'.",
+    "type": "assert_visible",
+    "target": {
+     "text": "Away"
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   },
+   {
+    "say": "The profile shows the position 'Senior Android Dev at Openlane'.",
+    "type": "assert_visible",
+    "target": {
+     "text": "Senior Android Dev at Openlane"
+    },
+    "checkpoint": "E3",
+    "kind": "result"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "step_no": 1,
+   "snapshot_ms": 890.1567919999991,
+   "screen_nodes": 106,
+   "attempts": [
+    {
+     "call": {
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Open the navigation drawer.\", \"type\": \"tap\", \"target\": {\"content_desc\": \"Open navigation drawer\"}}}",
+      "seconds": 2.7026779580000024,
+      "usage": {
+       "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 4737,
+        "cache_read_input_tokens": 649,
+        "output_tokens": 52,
+        "output_tokens_details": {
+         "thinking_tokens": 0
+        },
+        "server_tool_use": {
+         "web_search_requests": 0,
+         "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+         "ephemeral_1h_input_tokens": 4737,
+         "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+         {
+          "input_tokens": 2,
+          "output_tokens": 52,
+          "cache_read_input_tokens": 649,
+          "cache_creation_input_tokens": 4737,
+          "cache_creation": {
+           "ephemeral_5m_input_tokens": 0,
+           "ephemeral_1h_input_tokens": 4737
+          },
+          "type": "message"
+         }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+       },
+       "modelUsage": {
+        "claude-opus-5-5": {
+         "inputTokens": 2,
+         "outputTokens": 52,
+         "cacheReadInputTokens": 649,
+         "cacheCreationInputTokens": 4737,
+         "webSearchRequests": 0,
+         "costUSD": 0.0390738,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 0,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 4737,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "num_turns": 1,
+       "total_cost_usd": 0.0390738,
+       "modelUsage_cumulative": {
+        "claude-opus-5-5": {
+         "inputTokens": 2,
+         "outputTokens": 52,
+         "cacheReadInputTokens": 649,
+         "cacheCreationInputTokens": 4737,
+         "webSearchRequests": 0,
+         "costUSD": 0.0390738,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 0,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 4737,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "session_turn": 0
+      },
+      "error": "success",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Open the navigation drawer.",
+      "type": "tap",
+      "target": {
+       "content_desc": "Open navigation drawer"
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Open the navigation drawer.",
+    "type": "tap",
+    "target": {
+     "content_desc": "Open navigation drawer"
+    }
+   }
+  },
+  {
+   "step_no": 2,
+   "snapshot_ms": 854.5648329999977,
+   "screen_nodes": 56,
+   "attempts": [
+    {
+     "call": {
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Open the profile of Taylor Brooks from the 'Recent Profiles' section.\", \"type\": \"tap\", \"target\": {\"clickable\": true, \"has_descendant\": {\"text\": \"Taylor Brooks\"}}}}",
+      "seconds": 2.788616166000004,
+      "usage": {
+       "usage": {
+        "input_tokens": 4,
+        "cache_creation_input_tokens": 1281,
+        "cache_read_input_tokens": 4690,
+        "output_tokens": 83,
+        "output_tokens_details": {
+         "thinking_tokens": 0
+        },
+        "server_tool_use": {
+         "web_search_requests": 0,
+         "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+         "ephemeral_1h_input_tokens": 1281,
+         "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+         {
+          "input_tokens": 4,
+          "output_tokens": 83,
+          "cache_read_input_tokens": 4690,
+          "cache_creation_input_tokens": 1281,
+          "cache_creation": {
+           "ephemeral_5m_input_tokens": 0,
+           "ephemeral_1h_input_tokens": 1281
+          },
+          "type": "message"
+         }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+       },
+       "modelUsage": {
+        "claude-opus-5-5": {
+         "inputTokens": 4,
+         "outputTokens": 83,
+         "thinkingTokens": 0,
+         "cacheReadInputTokens": 4690,
+         "cacheCreationInputTokens": 1281,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 1281,
+         "webSearchRequests": 0,
+         "costUSD": 0.012861999999999998,
+         "contextWindow": 0,
+         "maxOutputTokens": 0,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "num_turns": 1,
+       "total_cost_usd": 0.0519358,
+       "modelUsage_cumulative": {
+        "claude-opus-5-5": {
+         "inputTokens": 6,
+         "outputTokens": 135,
+         "thinkingTokens": 0,
+         "cacheReadInputTokens": 5339,
+         "cacheCreationInputTokens": 6018,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 6018,
+         "webSearchRequests": 0,
+         "costUSD": 0.0519358,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "session_turn": 1
+      },
+      "error": "success",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Open the profile of Taylor Brooks from the 'Recent Profiles' section.",
+      "type": "tap",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "text": "Taylor Brooks"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Open the profile of Taylor Brooks from the 'Recent Profiles' section.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "text": "Taylor Brooks"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 3,
+   "snapshot_ms": 845.9229999999991,
+   "screen_nodes": 51,
+   "attempts": [
+    {
+     "call": {
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"The profile shows the display name 'taylor'.\", \"type\": \"assert_visible\", \"target\": {\"text\": \"taylor\"}, \"checkpoint\": \"E1\", \"kind\": \"result\"}}",
+      "seconds": 2.536916000000005,
+      "usage": {
+       "usage": {
+        "input_tokens": 4,
+        "cache_creation_input_tokens": 631,
+        "cache_read_input_tokens": 5971,
+        "output_tokens": 71,
+        "output_tokens_details": {
+         "thinking_tokens": 0
+        },
+        "server_tool_use": {
+         "web_search_requests": 0,
+         "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+         "ephemeral_1h_input_tokens": 631,
+         "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+         {
+          "input_tokens": 4,
+          "output_tokens": 71,
+          "cache_read_input_tokens": 5971,
+          "cache_creation_input_tokens": 631,
+          "cache_creation": {
+           "ephemeral_5m_input_tokens": 0,
+           "ephemeral_1h_input_tokens": 631
+          },
+          "type": "message"
+         }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+       },
+       "modelUsage": {
+        "claude-opus-5-5": {
+         "inputTokens": 4,
+         "outputTokens": 71,
+         "thinkingTokens": 0,
+         "cacheReadInputTokens": 5971,
+         "cacheCreationInputTokens": 631,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 631,
+         "webSearchRequests": 0,
+         "costUSD": 0.007678200000000003,
+         "contextWindow": 0,
+         "maxOutputTokens": 0,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "num_turns": 1,
+       "total_cost_usd": 0.059614,
+       "modelUsage_cumulative": {
+        "claude-opus-5-5": {
+         "inputTokens": 10,
+         "outputTokens": 206,
+         "thinkingTokens": 0,
+         "cacheReadInputTokens": 11310,
+         "cacheCreationInputTokens": 6649,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 6649,
+         "webSearchRequests": 0,
+         "costUSD": 0.059614,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "session_turn": 2
+      },
+      "error": "success",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "The profile shows the display name 'taylor'.",
+      "type": "assert_visible",
+      "target": {
+       "text": "taylor"
+      },
+      "checkpoint": "E1",
+      "kind": "result"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "The profile shows the display name 'taylor'.",
+    "type": "assert_visible",
+    "target": {
+     "text": "taylor"
+    },
+    "checkpoint": "E1",
+    "kind": "result"
+   }
+  },
+  {
+   "step_no": 4,
+   "snapshot_ms": 805.5022500000035,
+   "screen_nodes": 51,
+   "attempts": [
+    {
+     "call": {
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"The profile shows the status 'Away'.\", \"type\": \"assert_visible\", \"target\": {\"text\": \"Away\"}, \"checkpoint\": \"E2\", \"kind\": \"result\"}}",
+      "seconds": 3.057886999999994,
+      "usage": {
+       "usage": {
+        "input_tokens": 4,
+        "cache_creation_input_tokens": 687,
+        "cache_read_input_tokens": 6602,
+        "output_tokens": 135,
+        "output_tokens_details": {
+         "thinking_tokens": 67
+        },
+        "server_tool_use": {
+         "web_search_requests": 0,
+         "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+         "ephemeral_1h_input_tokens": 687,
+         "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+         {
+          "input_tokens": 4,
+          "output_tokens": 135,
+          "cache_read_input_tokens": 6602,
+          "cache_creation_input_tokens": 687,
+          "cache_creation": {
+           "ephemeral_5m_input_tokens": 0,
+           "ephemeral_1h_input_tokens": 687
+          },
+          "type": "message"
+         }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+       },
+       "modelUsage": {
+        "claude-opus-5-5": {
+         "inputTokens": 4,
+         "outputTokens": 135,
+         "thinkingTokens": 67,
+         "cacheReadInputTokens": 6602,
+         "cacheCreationInputTokens": 687,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 687,
+         "webSearchRequests": 0,
+         "costUSD": 0.009532399999999996,
+         "contextWindow": 0,
+         "maxOutputTokens": 0,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "num_turns": 1,
+       "total_cost_usd": 0.0691464,
+       "modelUsage_cumulative": {
+        "claude-opus-5-5": {
+         "inputTokens": 14,
+         "outputTokens": 341,
+         "thinkingTokens": 67,
+         "cacheReadInputTokens": 17912,
+         "cacheCreationInputTokens": 7336,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 7336,
+         "webSearchRequests": 0,
+         "costUSD": 0.0691464,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "session_turn": 3
+      },
+      "error": "success",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "The profile shows the status 'Away'.",
+      "type": "assert_visible",
+      "target": {
+       "text": "Away"
+      },
+      "checkpoint": "E2",
+      "kind": "result"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "The profile shows the status 'Away'.",
+    "type": "assert_visible",
+    "target": {
+     "text": "Away"
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   }
+  },
+  {
+   "step_no": 5,
+   "snapshot_ms": 890.6731670000028,
+   "screen_nodes": 51,
+   "attempts": [
+    {
+     "call": {
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"The profile shows the position 'Senior Android Dev at Openlane'.\", \"type\": \"assert_visible\", \"target\": {\"text\": \"Senior Android Dev at Openlane\"}, \"checkpoint\": \"E3\", \"kind\": \"result\"}}",
+      "seconds": 2.5844885830000095,
+      "usage": {
+       "usage": {
+        "input_tokens": 4,
+        "cache_creation_input_tokens": 818,
+        "cache_read_input_tokens": 7289,
+        "output_tokens": 90,
+        "output_tokens_details": {
+         "thinking_tokens": 0
+        },
+        "server_tool_use": {
+         "web_search_requests": 0,
+         "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+         "ephemeral_1h_input_tokens": 818,
+         "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+         {
+          "input_tokens": 4,
+          "output_tokens": 90,
+          "cache_read_input_tokens": 7289,
+          "cache_creation_input_tokens": 818,
+          "cache_creation": {
+           "ephemeral_5m_input_tokens": 0,
+           "ephemeral_1h_input_tokens": 818
+          },
+          "type": "message"
+         }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+       },
+       "modelUsage": {
+        "claude-opus-5-5": {
+         "inputTokens": 4,
+         "outputTokens": 90,
+         "thinkingTokens": 0,
+         "cacheReadInputTokens": 7289,
+         "cacheCreationInputTokens": 818,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 818,
+         "webSearchRequests": 0,
+         "costUSD": 0.009817800000000002,
+         "contextWindow": 0,
+         "maxOutputTokens": 0,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "num_turns": 1,
+       "total_cost_usd": 0.0789642,
+       "modelUsage_cumulative": {
+        "claude-opus-5-5": {
+         "inputTokens": 18,
+         "outputTokens": 431,
+         "thinkingTokens": 67,
+         "cacheReadInputTokens": 25201,
+         "cacheCreationInputTokens": 8154,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 8154,
+         "webSearchRequests": 0,
+         "costUSD": 0.0789642,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "session_turn": 4
+      },
+      "error": "success",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "The profile shows the position 'Senior Android Dev at Openlane'.",
+      "type": "assert_visible",
+      "target": {
+       "text": "Senior Android Dev at Openlane"
+      },
+      "checkpoint": "E3",
+      "kind": "result"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "The profile shows the position 'Senior Android Dev at Openlane'.",
+    "type": "assert_visible",
+    "target": {
+     "text": "Senior Android Dev at Openlane"
+    },
+    "checkpoint": "E3",
+    "kind": "result"
+   }
+  },
+  {
+   "step_no": 6,
+   "snapshot_ms": 819.5699589999919,
+   "screen_nodes": 51,
+   "attempts": [
+    {
+     "call": {
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "ok": true,
+      "text": "{\"done\": true}",
+      "seconds": 1.8787396660000013,
+      "usage": {
+       "usage": {
+        "input_tokens": 4,
+        "cache_creation_input_tokens": 860,
+        "cache_read_input_tokens": 8107,
+        "output_tokens": 8,
+        "output_tokens_details": {
+         "thinking_tokens": 0
+        },
+        "server_tool_use": {
+         "web_search_requests": 0,
+         "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+         "ephemeral_1h_input_tokens": 860,
+         "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+         {
+          "input_tokens": 4,
+          "output_tokens": 8,
+          "cache_read_input_tokens": 8107,
+          "cache_creation_input_tokens": 860,
+          "cache_creation": {
+           "ephemeral_5m_input_tokens": 0,
+           "ephemeral_1h_input_tokens": 860
+          },
+          "type": "message"
+         }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+       },
+       "modelUsage": {
+        "claude-opus-5-5": {
+         "inputTokens": 4,
+         "outputTokens": 8,
+         "thinkingTokens": 0,
+         "cacheReadInputTokens": 8107,
+         "cacheCreationInputTokens": 860,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 860,
+         "webSearchRequests": 0,
+         "costUSD": 0.008677400000000002,
+         "contextWindow": 0,
+         "maxOutputTokens": 0,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "num_turns": 1,
+       "total_cost_usd": 0.0876416,
+       "modelUsage_cumulative": {
+        "claude-opus-5-5": {
+         "inputTokens": 22,
+         "outputTokens": 439,
+         "thinkingTokens": 67,
+         "cacheReadInputTokens": 33308,
+         "cacheCreationInputTokens": 9014,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 9014,
+         "webSearchRequests": 0,
+         "costUSD": 0.0876416,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "session_turn": 5
+      },
+      "error": "success",
+      "raw_tail": ""
+     },
+     "step": null,
+     "verdict": "done",
+     "diagnostic": null
+    }
+   ],
+   "accepted": null
+  }
+ ],
+ "seconds": 30.729072916999996,
+ "llm_calls": 6,
+ "repairs": 0,
+ "rejected": {
+  "invalid": 0,
+  "non_discriminating": 0,
+  "done_rejected": 0,
+  "parse_error": 0,
+  "value_changed": 0
+ }
+}

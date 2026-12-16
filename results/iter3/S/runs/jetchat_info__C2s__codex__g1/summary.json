@@ -1,0 +1,156 @@
+{
+ "run_id": "jetchat_info__C2s__codex__g1",
+ "scenario_id": "jetchat_info",
+ "package": "com.example.compose.jetchat",
+ "method": "C2s",
+ "provider": "codex",
+ "model": "gpt-6.2-sol",
+ "generation_status": "completed",
+ "generation": {
+  "seconds": 56.750316250000196,
+  "llm_calls": 6,
+  "repairs": 0,
+  "usage": [
+   {
+    "usage": {
+     "input_tokens": 22815,
+     "cached_input_tokens": 13952,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 42,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1,
+    "cumulative": {
+     "input_tokens": 22815,
+     "cached_input_tokens": 13952,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 42,
+     "reasoning_output_tokens": 0
+    },
+    "session_turn": 0
+   },
+   {
+    "usage": {
+     "input_tokens": 23045,
+     "cached_input_tokens": 22812,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 49,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1,
+    "cumulative": {
+     "input_tokens": 45860,
+     "cached_input_tokens": 36764,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 91,
+     "reasoning_output_tokens": 0
+    },
+    "session_turn": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 23338,
+     "cached_input_tokens": 23042,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 37,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1,
+    "cumulative": {
+     "input_tokens": 69198,
+     "cached_input_tokens": 59806,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 128,
+     "reasoning_output_tokens": 0
+    },
+    "session_turn": 2
+   },
+   {
+    "usage": {
+     "input_tokens": 24308,
+     "cached_input_tokens": 23335,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 145,
+     "reasoning_output_tokens": 98
+    },
+    "turns": 1,
+    "cumulative": {
+     "input_tokens": 93506,
+     "cached_input_tokens": 83141,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 273,
+     "reasoning_output_tokens": 98
+    },
+    "session_turn": 3
+   },
+   {
+    "usage": {
+     "input_tokens": 25438,
+     "cached_input_tokens": 24305,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 44,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1,
+    "cumulative": {
+     "input_tokens": 118944,
+     "cached_input_tokens": 107446,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 317,
+     "reasoning_output_tokens": 98
+    },
+    "session_turn": 4
+   },
+   {
+    "usage": {
+     "input_tokens": 26518,
+     "cached_input_tokens": 25435,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 9,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1,
+    "cumulative": {
+     "input_tokens": 145462,
+     "cached_input_tokens": 132881,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 326,
+     "reasoning_output_tokens": 98
+    },
+    "session_turn": 5
+   }
+  ],
+  "error": "",
+  "rejected": {
+   "invalid": 0,
+   "non_discriminating": 0,
+   "done_rejected": 0,
+   "parse_error": 0,
+   "value_changed": 0
+  }
+ },
+ "build_ok": true,
+ "build_seconds": 0.9347290840000824,
+ "runs": [
+  {
+   "outcome": "pass",
+   "seconds": 5.198816167000132,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 5.357531250000193,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 5.048360457999934,
+   "message": ""
+  }
+ ],
+ "repeats_planned": 3,
+ "started_utc": "2026-12-16T17:35:45+00:00",
+ "finished_utc": "2026-12-16T17:36:59+00:00",
+ "code_commit": "03abd8b",
+ "screen_format": null
+}

@@ -1,0 +1,489 @@
+{
+ "method": "C2s",
+ "provider": "codex",
+ "scenario_id": "jetchat_profile",
+ "status": "completed",
+ "ir": {
+  "ir_version": 2,
+  "scenario_id": "jetchat_profile",
+  "app": "com.example.compose.jetchat",
+  "checkpoints": [
+   {
+    "id": "E1",
+    "expected": "The profile shows the display name 'taylor'."
+   },
+   {
+    "id": "E2",
+    "expected": "The profile shows the status 'Away'."
+   },
+   {
+    "id": "E3",
+    "expected": "The profile shows the position 'Senior Android Dev at Openlane'."
+   }
+  ],
+  "steps": [
+   {
+    "say": "Open the navigation drawer.",
+    "type": "tap",
+    "target": {
+     "class_name": "android.view.View",
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Open navigation drawer"
+     }
+    }
+   },
+   {
+    "say": "Open Taylor Brooks’s profile from Recent Profiles.",
+    "type": "tap",
+    "target": {
+     "class_name": "android.view.View",
+     "clickable": true,
+     "has_descendant": {
+      "text": "Taylor Brooks"
+     }
+    }
+   },
+   {
+    "say": "Verify that the profile shows the display name taylor.",
+    "type": "assert_visible",
+    "target": {
+     "text": "taylor",
+     "class_name": "android.widget.TextView",
+     "has_parent": {
+      "class_name": "android.widget.ScrollView",
+      "has_descendant": {
+       "text": "Display name"
+      }
+     }
+    },
+    "checkpoint": "E1",
+    "kind": "result"
+   },
+   {
+    "say": "Verify that the profile shows the status Away.",
+    "type": "assert_visible",
+    "target": {
+     "text": "Away",
+     "class_name": "android.widget.TextView",
+     "has_parent": {
+      "class_name": "android.widget.ScrollView",
+      "has_descendant": {
+       "text": "Status"
+      }
+     }
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   },
+   {
+    "say": "Verify that Taylor Brooks’s profile shows the position Senior Android Dev at Openlane.",
+    "type": "assert_visible",
+    "target": {
+     "text": "Senior Android Dev at Openlane",
+     "class_name": "android.widget.TextView",
+     "has_parent": {
+      "class_name": "android.widget.ScrollView",
+      "has_descendant": {
+       "text": "Taylor Brooks"
+      }
+     }
+    },
+    "checkpoint": "E3",
+    "kind": "result"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "step_no": 1,
+   "snapshot_ms": 923.1870840001193,
+   "screen_nodes": 106,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Open the navigation drawer.\",\"type\":\"tap\",\"target\":{\"class_name\":\"android.view.View\",\"clickable\":true,\"has_descendant\":{\"content_desc\":\"Open navigation drawer\"}}}}",
+      "seconds": 7.898123375000068,
+      "usage": {
+       "usage": {
+        "input_tokens": 22818,
+        "cached_input_tokens": 13952,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 44,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1,
+       "cumulative": {
+        "input_tokens": 22818,
+        "cached_input_tokens": 13952,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 44,
+        "reasoning_output_tokens": 0
+       },
+       "session_turn": 0
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Open the navigation drawer.",
+      "type": "tap",
+      "target": {
+       "class_name": "android.view.View",
+       "clickable": true,
+       "has_descendant": {
+        "content_desc": "Open navigation drawer"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Open the navigation drawer.",
+    "type": "tap",
+    "target": {
+     "class_name": "android.view.View",
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Open navigation drawer"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 2,
+   "snapshot_ms": 874.6682080000028,
+   "screen_nodes": 56,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Open Taylor Brooks’s profile from Recent Profiles.\",\"type\":\"tap\",\"target\":{\"class_name\":\"android.view.View\",\"clickable\":true,\"has_descendant\":{\"text\":\"Taylor Brooks\"}}}}",
+      "seconds": 8.369383916999823,
+      "usage": {
+       "usage": {
+        "input_tokens": 23246,
+        "cached_input_tokens": 22815,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 46,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1,
+       "cumulative": {
+        "input_tokens": 46064,
+        "cached_input_tokens": 36767,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 90,
+        "reasoning_output_tokens": 0
+       },
+       "session_turn": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Open Taylor Brooks’s profile from Recent Profiles.",
+      "type": "tap",
+      "target": {
+       "class_name": "android.view.View",
+       "clickable": true,
+       "has_descendant": {
+        "text": "Taylor Brooks"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Open Taylor Brooks’s profile from Recent Profiles.",
+    "type": "tap",
+    "target": {
+     "class_name": "android.view.View",
+     "clickable": true,
+     "has_descendant": {
+      "text": "Taylor Brooks"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 3,
+   "snapshot_ms": 859.2859999998836,
+   "screen_nodes": 51,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Verify that the profile shows the display name taylor.\",\"type\":\"assert_visible\",\"target\":{\"class_name\":\"android.widget.TextView\",\"text\":\"taylor\",\"has_parent\":{\"class_name\":\"android.widget.ScrollView\",\"has_descendant\":{\"text\":\"Display name\"}}},\"checkpoint\":\"E1\",\"kind\":\"result\"}}",
+      "seconds": 7.124631333000025,
+      "usage": {
+       "usage": {
+        "input_tokens": 23672,
+        "cached_input_tokens": 23243,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 70,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1,
+       "cumulative": {
+        "input_tokens": 69736,
+        "cached_input_tokens": 60010,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 160,
+        "reasoning_output_tokens": 0
+       },
+       "session_turn": 2
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify that the profile shows the display name taylor.",
+      "type": "assert_visible",
+      "target": {
+       "text": "taylor",
+       "class_name": "android.widget.TextView",
+       "has_parent": {
+        "class_name": "android.widget.ScrollView",
+        "has_descendant": {
+         "text": "Display name"
+        }
+       }
+      },
+      "checkpoint": "E1",
+      "kind": "result"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Verify that the profile shows the display name taylor.",
+    "type": "assert_visible",
+    "target": {
+     "text": "taylor",
+     "class_name": "android.widget.TextView",
+     "has_parent": {
+      "class_name": "android.widget.ScrollView",
+      "has_descendant": {
+       "text": "Display name"
+      }
+     }
+    },
+    "checkpoint": "E1",
+    "kind": "result"
+   }
+  },
+  {
+   "step_no": 4,
+   "snapshot_ms": 848.8932089999253,
+   "screen_nodes": 51,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Verify that the profile shows the status Away.\",\"type\":\"assert_visible\",\"target\":{\"class_name\":\"android.widget.TextView\",\"text\":\"Away\",\"has_parent\":{\"class_name\":\"android.widget.ScrollView\",\"has_descendant\":{\"text\":\"Status\"}}},\"checkpoint\":\"E2\",\"kind\":\"result\"}}",
+      "seconds": 8.419533250000086,
+      "usage": {
+       "usage": {
+        "input_tokens": 24208,
+        "cached_input_tokens": 23669,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 66,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1,
+       "cumulative": {
+        "input_tokens": 93944,
+        "cached_input_tokens": 83679,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 226,
+        "reasoning_output_tokens": 0
+       },
+       "session_turn": 3
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify that the profile shows the status Away.",
+      "type": "assert_visible",
+      "target": {
+       "text": "Away",
+       "class_name": "android.widget.TextView",
+       "has_parent": {
+        "class_name": "android.widget.ScrollView",
+        "has_descendant": {
+         "text": "Status"
+        }
+       }
+      },
+      "checkpoint": "E2",
+      "kind": "result"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Verify that the profile shows the status Away.",
+    "type": "assert_visible",
+    "target": {
+     "text": "Away",
+     "class_name": "android.widget.TextView",
+     "has_parent": {
+      "class_name": "android.widget.ScrollView",
+      "has_descendant": {
+       "text": "Status"
+      }
+     }
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   }
+  },
+  {
+   "step_no": 5,
+   "snapshot_ms": 845.7103749999533,
+   "screen_nodes": 51,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Verify that Taylor Brooks’s profile shows the position Senior Android Dev at Openlane.\",\"type\":\"assert_visible\",\"target\":{\"class_name\":\"android.widget.TextView\",\"text\":\"Senior Android Dev at Openlane\",\"has_parent\":{\"class_name\":\"android.widget.ScrollView\",\"has_descendant\":{\"text\":\"Taylor Brooks\"}}},\"checkpoint\":\"E3\",\"kind\":\"result\"}}",
+      "seconds": 7.555329041999812,
+      "usage": {
+       "usage": {
+        "input_tokens": 24822,
+        "cached_input_tokens": 24205,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 79,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1,
+       "cumulative": {
+        "input_tokens": 118766,
+        "cached_input_tokens": 107884,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 305,
+        "reasoning_output_tokens": 0
+       },
+       "session_turn": 4
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify that Taylor Brooks’s profile shows the position Senior Android Dev at Openlane.",
+      "type": "assert_visible",
+      "target": {
+       "text": "Senior Android Dev at Openlane",
+       "class_name": "android.widget.TextView",
+       "has_parent": {
+        "class_name": "android.widget.ScrollView",
+        "has_descendant": {
+         "text": "Taylor Brooks"
+        }
+       }
+      },
+      "checkpoint": "E3",
+      "kind": "result"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Verify that Taylor Brooks’s profile shows the position Senior Android Dev at Openlane.",
+    "type": "assert_visible",
+    "target": {
+     "text": "Senior Android Dev at Openlane",
+     "class_name": "android.widget.TextView",
+     "has_parent": {
+      "class_name": "android.widget.ScrollView",
+      "has_descendant": {
+       "text": "Taylor Brooks"
+      }
+     }
+    },
+    "checkpoint": "E3",
+    "kind": "result"
+   }
+  },
+  {
+   "step_no": 6,
+   "snapshot_ms": 856.1133339999287,
+   "screen_nodes": 51,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"done\":true}",
+      "seconds": 5.377155041999913,
+      "usage": {
+       "usage": {
+        "input_tokens": 25544,
+        "cached_input_tokens": 24819,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1,
+       "cumulative": {
+        "input_tokens": 144310,
+        "cached_input_tokens": 132703,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 314,
+        "reasoning_output_tokens": 0
+       },
+       "session_turn": 5
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": null,
+     "verdict": "done",
+     "diagnostic": null
+    }
+   ],
+   "accepted": null
+  }
+ ],
+ "seconds": 59.975354959000015,
+ "llm_calls": 6,
+ "repairs": 0,
+ "rejected": {
+  "invalid": 0,
+  "non_discriminating": 0,
+  "done_rejected": 0,
+  "parse_error": 0,
+  "value_changed": 0
+ }
+}

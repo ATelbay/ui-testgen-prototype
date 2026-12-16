@@ -1,0 +1,621 @@
+{
+ "method": "C2",
+ "provider": "codex",
+ "scenario_id": "jetchat_emoji",
+ "status": "unresolved",
+ "ir": {
+  "ir_version": 2,
+  "scenario_id": "jetchat_emoji",
+  "app": "com.example.compose.jetchat",
+  "checkpoints": [
+   {
+    "id": "E1",
+    "expected": "After opening it, the emoji selector is shown."
+   },
+   {
+    "id": "E2",
+    "expected": "After sending, the conversation shows a new message '😀'."
+   }
+  ],
+  "steps": [
+   {
+    "say": "Open the emoji selector in the composers chat.",
+    "type": "tap",
+    "target": {
+     "class_name": "android.view.View",
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Show Emoji selector"
+     }
+    }
+   },
+   {
+    "say": "Verify that the emoji selector is visible.",
+    "type": "assert_visible",
+    "target": {
+     "content_desc": "Emoji selector",
+     "class_name": "android.view.View"
+    },
+    "checkpoint": "E1",
+    "kind": "result"
+   },
+   {
+    "say": "Choose 😀 in the emoji selector.",
+    "type": "tap",
+    "target": {
+     "text": "😀",
+     "class_name": "android.widget.TextView",
+     "clickable": true
+    }
+   },
+   {
+    "say": "Send 😀 in the composers chat.",
+    "type": "tap",
+    "target": {
+     "class_name": "android.view.View",
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Send"
+     }
+    }
+   }
+  ]
+ },
+ "steps": [
+  {
+   "step_no": 1,
+   "snapshot_ms": 913.587374999679,
+   "screen_nodes": 106,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Open the emoji selector in the composers chat.\",\"type\":\"tap\",\"target\":{\"class_name\":\"android.view.View\",\"clickable\":true,\"has_descendant\":{\"content_desc\":\"Show Emoji selector\"}}}}",
+      "seconds": 7.008248208000168,
+      "usage": {
+       "usage": {
+        "input_tokens": 22815,
+        "cached_input_tokens": 7296,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 48,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Open the emoji selector in the composers chat.",
+      "type": "tap",
+      "target": {
+       "class_name": "android.view.View",
+       "clickable": true,
+       "has_descendant": {
+        "content_desc": "Show Emoji selector"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Open the emoji selector in the composers chat.",
+    "type": "tap",
+    "target": {
+     "class_name": "android.view.View",
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Show Emoji selector"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 2,
+   "snapshot_ms": 887.0485420002296,
+   "screen_nodes": 152,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Verify that the emoji selector is visible.\",\"type\":\"assert_visible\",\"target\":{\"class_name\":\"android.view.View\",\"content_desc\":\"Emoji selector\"},\"checkpoint\":\"E1\",\"kind\":\"result\"}}",
+      "seconds": 6.86060020900004,
+      "usage": {
+       "usage": {
+        "input_tokens": 23670,
+        "cached_input_tokens": 13952,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 47,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify that the emoji selector is visible.",
+      "type": "assert_visible",
+      "target": {
+       "content_desc": "Emoji selector",
+       "class_name": "android.view.View"
+      },
+      "checkpoint": "E1",
+      "kind": "result"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Verify that the emoji selector is visible.",
+    "type": "assert_visible",
+    "target": {
+     "content_desc": "Emoji selector",
+     "class_name": "android.view.View"
+    },
+    "checkpoint": "E1",
+    "kind": "result"
+   }
+  },
+  {
+   "step_no": 3,
+   "snapshot_ms": 933.0038749999403,
+   "screen_nodes": 152,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Choose 😀 in the emoji selector.\",\"type\":\"tap\",\"target\":{\"text\":\"😀\",\"class_name\":\"android.widget.TextView\",\"clickable\":true}}}",
+      "seconds": 6.806578707999961,
+      "usage": {
+       "usage": {
+        "input_tokens": 23732,
+        "cached_input_tokens": 20608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 40,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Choose 😀 in the emoji selector.",
+      "type": "tap",
+      "target": {
+       "text": "😀",
+       "class_name": "android.widget.TextView",
+       "clickable": true
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Choose 😀 in the emoji selector.",
+    "type": "tap",
+    "target": {
+     "text": "😀",
+     "class_name": "android.widget.TextView",
+     "clickable": true
+    }
+   }
+  },
+  {
+   "step_no": 4,
+   "snapshot_ms": 891.384833000302,
+   "screen_nodes": 151,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Send 😀 in the composers chat.\",\"type\":\"tap\",\"target\":{\"class_name\":\"android.view.View\",\"clickable\":true,\"has_descendant\":{\"content_desc\":\"Send\"}}}}",
+      "seconds": 6.852642124999875,
+      "usage": {
+       "usage": {
+        "input_tokens": 23757,
+        "cached_input_tokens": 20608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 44,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Send 😀 in the composers chat.",
+      "type": "tap",
+      "target": {
+       "class_name": "android.view.View",
+       "clickable": true,
+       "has_descendant": {
+        "content_desc": "Send"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Send 😀 in the composers chat.",
+    "type": "tap",
+    "target": {
+     "class_name": "android.view.View",
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Send"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 5,
+   "snapshot_ms": 867.4340839997967,
+   "screen_nodes": 105,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\n  \"step\": {\n    \"say\": \"Verify that the new message 😀 is visible in the composers conversation.\",\n    \"type\": \"assert_visible\",\n    \"target\": {\n      \"text\": \"😀\",\n      \"class_name\": \"android.widget.TextView\",\n      \"has_parent\": {\n        \"class_name\": \"android.view.View\",\n        \"has_descendant\": {\n          \"text\": \"Today\",\n          \"class_name\": \"android.widget.TextView\"\n        }\n      }\n    },\n    \"checkpoint\": \"E2\",\n    \"kind\": \"result\"\n  }\n}",
+      "seconds": 8.097505791999993,
+      "usage": {
+       "usage": {
+        "input_tokens": 23002,
+        "cached_input_tokens": 20608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 124,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify that the new message 😀 is visible in the composers conversation.",
+      "type": "assert_visible",
+      "target": {
+       "text": "😀",
+       "class_name": "android.widget.TextView",
+       "has_parent": {
+        "class_name": "android.view.View",
+        "has_descendant": {
+         "text": "Today",
+         "class_name": "android.widget.TextView"
+        }
+       }
+      },
+      "checkpoint": "E2",
+      "kind": "result"
+     },
+     "verdict": "invalid",
+     "diagnostic": {
+      "status": "absent",
+      "locator": {
+       "text": "😀",
+       "class_name": "android.widget.TextView",
+       "has_parent": {
+        "class_name": "android.view.View",
+        "has_descendant": {
+         "text": "Today",
+         "class_name": "android.widget.TextView"
+        }
+       }
+      },
+      "closest": [
+       {
+        "index": 10,
+        "class_name": "android.widget.TextView",
+        "text": "😀",
+        "clickable": false,
+        "labels_inside": [
+         "😀"
+        ]
+       },
+       {
+        "index": 14,
+        "class_name": "android.widget.TextView",
+        "text": "Today",
+        "clickable": false,
+        "labels_inside": [
+         "Today"
+        ]
+       },
+       {
+        "index": 2,
+        "class_name": "android.widget.FrameLayout",
+        "resource_id": "android:id/content",
+        "clickable": false,
+        "labels_inside": [
+         "😀",
+         "Check it out!",
+         "Today",
+         "Taylor Brooks"
+        ]
+       }
+      ],
+      "hint": "No element matches. Use only attribute values that occur on the current screen."
+     }
+    },
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Verify that the new message 😀 is visible in the composers conversation.\",\"type\":\"assert_visible\",\"target\":{\"text\":\"😀\",\"class_name\":\"android.widget.TextView\"},\"checkpoint\":\"E2\",\"kind\":\"result\"}}",
+      "seconds": 6.918882082999971,
+      "usage": {
+       "usage": {
+        "input_tokens": 23313,
+        "cached_input_tokens": 13952,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 51,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify that the new message 😀 is visible in the composers conversation.",
+      "type": "assert_visible",
+      "target": {
+       "text": "😀",
+       "class_name": "android.widget.TextView"
+      },
+      "checkpoint": "E2",
+      "kind": "result"
+     },
+     "verdict": "non_discriminating",
+     "diagnostic": {
+      "status": "non_discriminating",
+      "assertion": {
+       "say": "Verify that the new message 😀 is visible in the composers conversation.",
+       "type": "assert_visible",
+       "target": {
+        "text": "😀",
+        "class_name": "android.widget.TextView"
+       },
+       "checkpoint": "E2",
+       "kind": "result"
+      },
+      "hint": "This assertion already held on the screen BEFORE the last action, so it would also pass if the action had no effect. Make it specific to the new state (for example constrain class_name, or the parent group with has_parent, or assert that something is gone with assert_absent), or mark it kind=invariant if it is meant to hold both before and after the action.",
+      "matched_before": [
+       {
+        "index": 79,
+        "class_name": "android.widget.TextView",
+        "text": "😀",
+        "clickable": true,
+        "labels_inside": [
+         "😀"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Verify that 😀 appears as a new message in the composers conversation.\",\"type\":\"assert_visible\",\"target\":{\"text\":\"😀\",\"class_name\":\"android.widget.TextView\",\"has_parent\":{\"class_name\":\"android.view.View\",\"has_descendants\":[{\"text\":\"Check it out!\"},{\"text\":\"Today\"},{\"text\":\"Taylor Brooks\"}]}},\"checkpoint\":\"E2\",\"kind\":\"result\"}}",
+      "seconds": 7.976305374999811,
+      "usage": {
+       "usage": {
+        "input_tokens": 23259,
+        "cached_input_tokens": 13952,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 84,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify that 😀 appears as a new message in the composers conversation.",
+      "type": "assert_visible",
+      "target": {
+       "text": "😀",
+       "class_name": "android.widget.TextView",
+       "has_parent": {
+        "class_name": "android.view.View",
+        "has_descendants": [
+         {
+          "text": "Check it out!"
+         },
+         {
+          "text": "Today"
+         },
+         {
+          "text": "Taylor Brooks"
+         }
+        ]
+       }
+      },
+      "checkpoint": "E2",
+      "kind": "result"
+     },
+     "verdict": "invalid",
+     "diagnostic": {
+      "status": "absent",
+      "locator": {
+       "text": "😀",
+       "class_name": "android.widget.TextView",
+       "has_parent": {
+        "class_name": "android.view.View",
+        "has_descendants": [
+         {
+          "text": "Check it out!"
+         },
+         {
+          "text": "Today"
+         },
+         {
+          "text": "Taylor Brooks"
+         }
+        ]
+       }
+      },
+      "closest": [
+       {
+        "index": 10,
+        "class_name": "android.widget.TextView",
+        "text": "😀",
+        "clickable": false,
+        "labels_inside": [
+         "😀"
+        ]
+       },
+       {
+        "index": 12,
+        "class_name": "android.widget.TextView",
+        "text": "Check it out!",
+        "clickable": false,
+        "labels_inside": [
+         "Check it out!"
+        ]
+       },
+       {
+        "index": 14,
+        "class_name": "android.widget.TextView",
+        "text": "Today",
+        "clickable": false,
+        "labels_inside": [
+         "Today"
+        ]
+       },
+       {
+        "index": 16,
+        "class_name": "android.widget.TextView",
+        "text": "Taylor Brooks",
+        "clickable": false,
+        "labels_inside": [
+         "Taylor Brooks"
+        ]
+       },
+       {
+        "index": 39,
+        "class_name": "android.view.View",
+        "content_desc": "Taylor Brooks",
+        "clickable": false,
+        "labels_inside": [
+         "Taylor Brooks"
+        ]
+       },
+       {
+        "index": 2,
+        "class_name": "android.widget.FrameLayout",
+        "resource_id": "android:id/content",
+        "clickable": false,
+        "labels_inside": [
+         "😀",
+         "Check it out!",
+         "Today",
+         "Taylor Brooks"
+        ]
+       }
+      ],
+      "hint": "No element matches. Use only attribute values that occur on the current screen."
+     }
+    },
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Verify that 😀 appears as a new message in the composers conversation.\",\"type\":\"assert_visible\",\"target\":{\"text\":\"😀\",\"class_name\":\"android.widget.TextView\"},\"checkpoint\":\"E2\",\"kind\":\"result\"}}",
+      "seconds": 7.037253209000028,
+      "usage": {
+       "usage": {
+        "input_tokens": 23440,
+        "cached_input_tokens": 13952,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 51,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify that 😀 appears as a new message in the composers conversation.",
+      "type": "assert_visible",
+      "target": {
+       "text": "😀",
+       "class_name": "android.widget.TextView"
+      },
+      "checkpoint": "E2",
+      "kind": "result"
+     },
+     "verdict": "non_discriminating",
+     "diagnostic": {
+      "status": "non_discriminating",
+      "assertion": {
+       "say": "Verify that 😀 appears as a new message in the composers conversation.",
+       "type": "assert_visible",
+       "target": {
+        "text": "😀",
+        "class_name": "android.widget.TextView"
+       },
+       "checkpoint": "E2",
+       "kind": "result"
+      },
+      "hint": "This assertion already held on the screen BEFORE the last action, so it would also pass if the action had no effect. Make it specific to the new state (for example constrain class_name, or the parent group with has_parent, or assert that something is gone with assert_absent), or mark it kind=invariant if it is meant to hold both before and after the action.",
+      "matched_before": [
+       {
+        "index": 79,
+        "class_name": "android.widget.TextView",
+        "text": "😀",
+        "clickable": true,
+        "labels_inside": [
+         "😀"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "accepted": null
+  }
+ ],
+ "seconds": 72.2678309160001,
+ "llm_calls": 8,
+ "repairs": 3,
+ "rejected": {
+  "invalid": 2,
+  "non_discriminating": 2,
+  "done_rejected": 0,
+  "parse_error": 0,
+  "value_changed": 0
+ }
+}

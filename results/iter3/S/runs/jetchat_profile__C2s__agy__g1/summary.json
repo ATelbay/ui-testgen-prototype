@@ -1,0 +1,156 @@
+{
+ "run_id": "jetchat_profile__C2s__agy__g1",
+ "scenario_id": "jetchat_profile",
+ "package": "com.example.compose.jetchat",
+ "method": "C2s",
+ "provider": "agy",
+ "model": "gemini-4-neon-medium",
+ "generation_status": "completed",
+ "generation": {
+  "seconds": 75.45433208299983,
+  "llm_calls": 6,
+  "repairs": 0,
+  "usage": [
+   {
+    "usage": {
+     "input_tokens": 10867,
+     "output_tokens": 2416,
+     "thinking_tokens": 2372,
+     "cache_read_tokens": 0,
+     "total_tokens": 13283
+    },
+    "num_turns": 1,
+    "cumulative": {
+     "input_tokens": 10867,
+     "output_tokens": 2416,
+     "thinking_tokens": 2372,
+     "cache_read_tokens": 0,
+     "total_tokens": 13283
+    },
+    "session_turn": 0
+   },
+   {
+    "usage": {
+     "input_tokens": 3063,
+     "output_tokens": 681,
+     "thinking_tokens": 631,
+     "cache_read_tokens": 10868,
+     "total_tokens": 3744
+    },
+    "num_turns": 2,
+    "cumulative": {
+     "input_tokens": 13930,
+     "output_tokens": 3097,
+     "thinking_tokens": 3003,
+     "cache_read_tokens": 10868,
+     "total_tokens": 17027
+    },
+    "session_turn": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 15239,
+     "output_tokens": 776,
+     "thinking_tokens": 729,
+     "cache_read_tokens": 0,
+     "total_tokens": 16015
+    },
+    "num_turns": 3,
+    "cumulative": {
+     "input_tokens": 29169,
+     "output_tokens": 3873,
+     "thinking_tokens": 3732,
+     "cache_read_tokens": 10868,
+     "total_tokens": 33042
+    },
+    "session_turn": 2
+   },
+   {
+    "usage": {
+     "input_tokens": 2076,
+     "output_tokens": 179,
+     "thinking_tokens": 133,
+     "cache_read_tokens": 14613,
+     "total_tokens": 2255
+    },
+    "num_turns": 4,
+    "cumulative": {
+     "input_tokens": 31245,
+     "output_tokens": 4052,
+     "thinking_tokens": 3865,
+     "cache_read_tokens": 25481,
+     "total_tokens": 35297
+    },
+    "session_turn": 3
+   },
+   {
+    "usage": {
+     "input_tokens": 2948,
+     "output_tokens": 242,
+     "thinking_tokens": 158,
+     "cache_read_tokens": 14640,
+     "total_tokens": 3190
+    },
+    "num_turns": 5,
+    "cumulative": {
+     "input_tokens": 34193,
+     "output_tokens": 4294,
+     "thinking_tokens": 4023,
+     "cache_read_tokens": 40121,
+     "total_tokens": 38487
+    },
+    "session_turn": 4
+   },
+   {
+    "usage": {
+     "input_tokens": 2563,
+     "output_tokens": 38,
+     "thinking_tokens": 32,
+     "cache_read_tokens": 16016,
+     "total_tokens": 2601
+    },
+    "num_turns": 6,
+    "cumulative": {
+     "input_tokens": 36756,
+     "output_tokens": 4332,
+     "thinking_tokens": 4055,
+     "cache_read_tokens": 56137,
+     "total_tokens": 41088
+    },
+    "session_turn": 5
+   }
+  ],
+  "error": "",
+  "rejected": {
+   "invalid": 0,
+   "non_discriminating": 0,
+   "done_rejected": 0,
+   "parse_error": 0,
+   "value_changed": 0
+  }
+ },
+ "build_ok": true,
+ "build_seconds": 0.8510070830002405,
+ "runs": [
+  {
+   "outcome": "pass",
+   "seconds": 4.947483667000142,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 4.710017166999933,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 4.463060708000285,
+   "message": ""
+  }
+ ],
+ "repeats_planned": 3,
+ "started_utc": "2026-12-16T17:30:39+00:00",
+ "finished_utc": "2026-12-16T17:32:10+00:00",
+ "code_commit": "03abd8b",
+ "screen_format": null
+}

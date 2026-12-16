@@ -1,0 +1,98 @@
+{
+ "run_id": "jetchat_send__C2r__codex__g1",
+ "scenario_id": "jetchat_send",
+ "package": "com.example.compose.jetchat",
+ "method": "C2r",
+ "provider": "codex",
+ "model": "gpt-6.2-sol",
+ "generation_status": "completed",
+ "generation": {
+  "seconds": 53.66853249999997,
+  "llm_calls": 5,
+  "repairs": 0,
+  "usage": [
+   {
+    "usage": {
+     "input_tokens": 22823,
+     "cached_input_tokens": 13952,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 197,
+     "reasoning_output_tokens": 142
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 22880,
+     "cached_input_tokens": 13952,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 54,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 22846,
+     "cached_input_tokens": 7296,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 48,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 22886,
+     "cached_input_tokens": 13952,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 56,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 22953,
+     "cached_input_tokens": 13952,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 9,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   }
+  ],
+  "error": "",
+  "rejected": {
+   "invalid": 0,
+   "non_discriminating": 0,
+   "done_rejected": 0,
+   "parse_error": 0,
+   "value_changed": 0
+  }
+ },
+ "build_ok": true,
+ "build_seconds": 0.7865804169999819,
+ "runs": [
+  {
+   "outcome": "pass",
+   "seconds": 5.227984084000013,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 5.138562624999963,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 5.228358125,
+   "message": ""
+  }
+ ],
+ "repeats_planned": 3,
+ "started_utc": "2026-12-16T17:02:07+00:00",
+ "finished_utc": "2026-12-16T17:03:18+00:00",
+ "code_commit": "03abd8b",
+ "screen_format": null
+}

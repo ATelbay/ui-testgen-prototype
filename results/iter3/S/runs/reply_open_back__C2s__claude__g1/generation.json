@@ -1,0 +1,762 @@
+{
+ "method": "C2s",
+ "provider": "claude",
+ "scenario_id": "reply_open_back",
+ "status": "completed",
+ "ir": {
+  "ir_version": 2,
+  "scenario_id": "reply_open_back",
+  "app": "com.example.reply",
+  "checkpoints": [
+   {
+    "id": "E1",
+    "expected": "The opened email thread has the title 'High school reunion?'."
+   },
+   {
+    "id": "E2",
+    "expected": "After going back, the inbox with the search field 'Search emails' is shown and the thread is no longer shown."
+   }
+  ],
+  "steps": [
+   {
+    "say": "Open the email 'High school reunion?' from the inbox.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "text": "High school reunion?"
+     }
+    }
+   },
+   {
+    "say": "The opened email thread has the title 'High school reunion?'.",
+    "type": "assert_visible",
+    "target": {
+     "text": "High school reunion?",
+     "has_parent": {
+      "has_descendant": {
+       "text": "7 Messages"
+      }
+     }
+    },
+    "checkpoint": "E1",
+    "kind": "result"
+   },
+   {
+    "say": "Go back to the inbox.",
+    "type": "back"
+   },
+   {
+    "say": "After going back, the inbox with the search field 'Search emails' is shown.",
+    "type": "assert_visible",
+    "target": {
+     "class_name": "android.widget.EditText",
+     "has_descendant": {
+      "text": "Search emails"
+     }
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   },
+   {
+    "say": "The thread 'High school reunion?' is no longer shown.",
+    "type": "assert_absent",
+    "target": {
+     "text": "7 Messages"
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "step_no": 1,
+   "snapshot_ms": 933.6333329999889,
+   "screen_nodes": 112,
+   "attempts": [
+    {
+     "call": {
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Open the email 'High school reunion?' from the inbox.\", \"type\": \"tap\", \"target\": {\"clickable\": true, \"has_descendant\": {\"text\": \"High school reunion?\"}}}}",
+      "seconds": 2.7395617090000997,
+      "usage": {
+       "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 4988,
+        "cache_read_input_tokens": 649,
+        "output_tokens": 72,
+        "output_tokens_details": {
+         "thinking_tokens": 0
+        },
+        "server_tool_use": {
+         "web_search_requests": 0,
+         "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+         "ephemeral_1h_input_tokens": 4988,
+         "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+         {
+          "input_tokens": 2,
+          "output_tokens": 72,
+          "cache_read_input_tokens": 649,
+          "cache_creation_input_tokens": 4988,
+          "cache_creation": {
+           "ephemeral_5m_input_tokens": 0,
+           "ephemeral_1h_input_tokens": 4988
+          },
+          "type": "message"
+         }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+       },
+       "modelUsage": {
+        "claude-opus-5-5": {
+         "inputTokens": 2,
+         "outputTokens": 72,
+         "cacheReadInputTokens": 649,
+         "cacheCreationInputTokens": 4988,
+         "webSearchRequests": 0,
+         "costUSD": 0.0414818,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 0,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 4988,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "num_turns": 1,
+       "total_cost_usd": 0.0414818,
+       "modelUsage_cumulative": {
+        "claude-opus-5-5": {
+         "inputTokens": 2,
+         "outputTokens": 72,
+         "cacheReadInputTokens": 649,
+         "cacheCreationInputTokens": 4988,
+         "webSearchRequests": 0,
+         "costUSD": 0.0414818,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 0,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 4988,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "session_turn": 0
+      },
+      "error": "success",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Open the email 'High school reunion?' from the inbox.",
+      "type": "tap",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "text": "High school reunion?"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Open the email 'High school reunion?' from the inbox.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "text": "High school reunion?"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 2,
+   "snapshot_ms": 923.5222080001222,
+   "screen_nodes": 119,
+   "attempts": [
+    {
+     "call": {
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"The opened email thread has the title 'High school reunion?'.\", \"type\": \"assert_visible\", \"target\": {\"text\": \"High school reunion?\", \"has_parent\": {\"has_descendant\": {\"text\": \"7 Messages\"}}}, \"checkpoint\": \"E1\", \"kind\": \"result\"}}",
+      "seconds": 4.065439749999996,
+      "usage": {
+       "usage": {
+        "input_tokens": 4,
+        "cache_creation_input_tokens": 2232,
+        "cache_read_input_tokens": 4942,
+        "output_tokens": 269,
+        "output_tokens_details": {
+         "thinking_tokens": 164
+        },
+        "server_tool_use": {
+         "web_search_requests": 0,
+         "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+         "ephemeral_1h_input_tokens": 2232,
+         "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+         {
+          "input_tokens": 4,
+          "output_tokens": 269,
+          "cache_read_input_tokens": 4942,
+          "cache_creation_input_tokens": 2232,
+          "cache_creation": {
+           "ephemeral_5m_input_tokens": 0,
+           "ephemeral_1h_input_tokens": 2232
+          },
+          "type": "message"
+         }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+       },
+       "modelUsage": {
+        "claude-opus-5-5": {
+         "inputTokens": 4,
+         "outputTokens": 269,
+         "thinkingTokens": 164,
+         "cacheReadInputTokens": 4942,
+         "cacheCreationInputTokens": 2232,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 2232,
+         "webSearchRequests": 0,
+         "costUSD": 0.02424040000000001,
+         "contextWindow": 0,
+         "maxOutputTokens": 0,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "num_turns": 1,
+       "total_cost_usd": 0.06572220000000001,
+       "modelUsage_cumulative": {
+        "claude-opus-5-5": {
+         "inputTokens": 6,
+         "outputTokens": 341,
+         "thinkingTokens": 164,
+         "cacheReadInputTokens": 5591,
+         "cacheCreationInputTokens": 7220,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 7220,
+         "webSearchRequests": 0,
+         "costUSD": 0.06572220000000001,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "session_turn": 1
+      },
+      "error": "success",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "The opened email thread has the title 'High school reunion?'.",
+      "type": "assert_visible",
+      "target": {
+       "text": "High school reunion?",
+       "has_parent": {
+        "has_descendant": {
+         "text": "7 Messages"
+        }
+       }
+      },
+      "checkpoint": "E1",
+      "kind": "result"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "The opened email thread has the title 'High school reunion?'.",
+    "type": "assert_visible",
+    "target": {
+     "text": "High school reunion?",
+     "has_parent": {
+      "has_descendant": {
+       "text": "7 Messages"
+      }
+     }
+    },
+    "checkpoint": "E1",
+    "kind": "result"
+   }
+  },
+  {
+   "step_no": 3,
+   "snapshot_ms": 925.39004199989,
+   "screen_nodes": 119,
+   "attempts": [
+    {
+     "call": {
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Go back to the inbox.\", \"type\": \"back\"}}",
+      "seconds": 1.766303500000049,
+      "usage": {
+       "usage": {
+        "input_tokens": 4,
+        "cache_creation_input_tokens": 1839,
+        "cache_read_input_tokens": 7174,
+        "output_tokens": 29,
+        "output_tokens_details": {
+         "thinking_tokens": 0
+        },
+        "server_tool_use": {
+         "web_search_requests": 0,
+         "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+         "ephemeral_1h_input_tokens": 1839,
+         "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+         {
+          "input_tokens": 4,
+          "output_tokens": 29,
+          "cache_read_input_tokens": 7174,
+          "cache_creation_input_tokens": 1839,
+          "cache_creation": {
+           "ephemeral_5m_input_tokens": 0,
+           "ephemeral_1h_input_tokens": 1839
+          },
+          "type": "message"
+         }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+       },
+       "modelUsage": {
+        "claude-opus-5-5": {
+         "inputTokens": 4,
+         "outputTokens": 29,
+         "thinkingTokens": 0,
+         "cacheReadInputTokens": 7174,
+         "cacheCreationInputTokens": 1839,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 1839,
+         "webSearchRequests": 0,
+         "costUSD": 0.016742800000000002,
+         "contextWindow": 0,
+         "maxOutputTokens": 0,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "num_turns": 1,
+       "total_cost_usd": 0.08246500000000001,
+       "modelUsage_cumulative": {
+        "claude-opus-5-5": {
+         "inputTokens": 10,
+         "outputTokens": 370,
+         "thinkingTokens": 164,
+         "cacheReadInputTokens": 12765,
+         "cacheCreationInputTokens": 9059,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 9059,
+         "webSearchRequests": 0,
+         "costUSD": 0.08246500000000001,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "session_turn": 2
+      },
+      "error": "success",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Go back to the inbox.",
+      "type": "back"
+     },
+     "verdict": "valid",
+     "diagnostic": null
+    }
+   ],
+   "accepted": {
+    "say": "Go back to the inbox.",
+    "type": "back"
+   }
+  },
+  {
+   "step_no": 4,
+   "snapshot_ms": 888.977832999899,
+   "screen_nodes": 112,
+   "attempts": [
+    {
+     "call": {
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"After going back, the inbox with the search field 'Search emails' is shown.\", \"type\": \"assert_visible\", \"target\": {\"class_name\": \"android.widget.EditText\", \"has_descendant\": {\"text\": \"Search emails\"}}, \"checkpoint\": \"E2\", \"kind\": \"result\"}}",
+      "seconds": 2.801429374999998,
+      "usage": {
+       "usage": {
+        "input_tokens": 4,
+        "cache_creation_input_tokens": 1632,
+        "cache_read_input_tokens": 9013,
+        "output_tokens": 148,
+        "output_tokens_details": {
+         "thinking_tokens": 44
+        },
+        "server_tool_use": {
+         "web_search_requests": 0,
+         "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+         "ephemeral_1h_input_tokens": 1632,
+         "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+         {
+          "input_tokens": 4,
+          "output_tokens": 148,
+          "cache_read_input_tokens": 9013,
+          "cache_creation_input_tokens": 1632,
+          "cache_creation": {
+           "ephemeral_5m_input_tokens": 0,
+           "ephemeral_1h_input_tokens": 1632
+          },
+          "type": "message"
+         }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+       },
+       "modelUsage": {
+        "claude-opus-5-5": {
+         "inputTokens": 4,
+         "outputTokens": 148,
+         "thinkingTokens": 44,
+         "cacheReadInputTokens": 9013,
+         "cacheCreationInputTokens": 1632,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 1632,
+         "webSearchRequests": 0,
+         "costUSD": 0.017834600000000006,
+         "contextWindow": 0,
+         "maxOutputTokens": 0,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "num_turns": 1,
+       "total_cost_usd": 0.10029960000000002,
+       "modelUsage_cumulative": {
+        "claude-opus-5-5": {
+         "inputTokens": 14,
+         "outputTokens": 518,
+         "thinkingTokens": 208,
+         "cacheReadInputTokens": 21778,
+         "cacheCreationInputTokens": 10691,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 10691,
+         "webSearchRequests": 0,
+         "costUSD": 0.10029960000000002,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "session_turn": 3
+      },
+      "error": "success",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "After going back, the inbox with the search field 'Search emails' is shown.",
+      "type": "assert_visible",
+      "target": {
+       "class_name": "android.widget.EditText",
+       "has_descendant": {
+        "text": "Search emails"
+       }
+      },
+      "checkpoint": "E2",
+      "kind": "result"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "After going back, the inbox with the search field 'Search emails' is shown.",
+    "type": "assert_visible",
+    "target": {
+     "class_name": "android.widget.EditText",
+     "has_descendant": {
+      "text": "Search emails"
+     }
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   }
+  },
+  {
+   "step_no": 5,
+   "snapshot_ms": 872.7315420001105,
+   "screen_nodes": 112,
+   "attempts": [
+    {
+     "call": {
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"The thread 'High school reunion?' is no longer shown.\", \"type\": \"assert_absent\", \"target\": {\"text\": \"7 Messages\"}, \"checkpoint\": \"E2\", \"kind\": \"result\"}}",
+      "seconds": 3.0105409999998756,
+      "usage": {
+       "usage": {
+        "input_tokens": 4,
+        "cache_creation_input_tokens": 1852,
+        "cache_read_input_tokens": 10645,
+        "output_tokens": 125,
+        "output_tokens_details": {
+         "thinking_tokens": 48
+        },
+        "server_tool_use": {
+         "web_search_requests": 0,
+         "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+         "ephemeral_1h_input_tokens": 1852,
+         "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+         {
+          "input_tokens": 4,
+          "output_tokens": 125,
+          "cache_read_input_tokens": 10645,
+          "cache_creation_input_tokens": 1852,
+          "cache_creation": {
+           "ephemeral_5m_input_tokens": 0,
+           "ephemeral_1h_input_tokens": 1852
+          },
+          "type": "message"
+         }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+       },
+       "modelUsage": {
+        "claude-opus-5-5": {
+         "inputTokens": 4,
+         "outputTokens": 125,
+         "thinkingTokens": 48,
+         "cacheReadInputTokens": 10645,
+         "cacheCreationInputTokens": 1852,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 1852,
+         "webSearchRequests": 0,
+         "costUSD": 0.019461000000000006,
+         "contextWindow": 0,
+         "maxOutputTokens": 0,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "num_turns": 1,
+       "total_cost_usd": 0.11976060000000002,
+       "modelUsage_cumulative": {
+        "claude-opus-5-5": {
+         "inputTokens": 18,
+         "outputTokens": 643,
+         "thinkingTokens": 256,
+         "cacheReadInputTokens": 32423,
+         "cacheCreationInputTokens": 12543,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 12543,
+         "webSearchRequests": 0,
+         "costUSD": 0.11976060000000002,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "session_turn": 4
+      },
+      "error": "success",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "The thread 'High school reunion?' is no longer shown.",
+      "type": "assert_absent",
+      "target": {
+       "text": "7 Messages"
+      },
+      "checkpoint": "E2",
+      "kind": "result"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "absent"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "The thread 'High school reunion?' is no longer shown.",
+    "type": "assert_absent",
+    "target": {
+     "text": "7 Messages"
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   }
+  },
+  {
+   "step_no": 6,
+   "snapshot_ms": 854.2884579999281,
+   "screen_nodes": 112,
+   "attempts": [
+    {
+     "call": {
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "ok": true,
+      "text": "{\"done\": true}",
+      "seconds": 1.9990651250000155,
+      "usage": {
+       "usage": {
+        "input_tokens": 4,
+        "cache_creation_input_tokens": 1903,
+        "cache_read_input_tokens": 12497,
+        "output_tokens": 8,
+        "output_tokens_details": {
+         "thinking_tokens": 0
+        },
+        "server_tool_use": {
+         "web_search_requests": 0,
+         "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+         "ephemeral_1h_input_tokens": 1903,
+         "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+         {
+          "input_tokens": 4,
+          "output_tokens": 8,
+          "cache_read_input_tokens": 12497,
+          "cache_creation_input_tokens": 1903,
+          "cache_creation": {
+           "ephemeral_5m_input_tokens": 0,
+           "ephemeral_1h_input_tokens": 1903
+          },
+          "type": "message"
+         }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+       },
+       "modelUsage": {
+        "claude-opus-5-5": {
+         "inputTokens": 4,
+         "outputTokens": 8,
+         "thinkingTokens": 0,
+         "cacheReadInputTokens": 12497,
+         "cacheCreationInputTokens": 1903,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 1903,
+         "webSearchRequests": 0,
+         "costUSD": 0.01789940000000001,
+         "contextWindow": 0,
+         "maxOutputTokens": 0,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "num_turns": 1,
+       "total_cost_usd": 0.13766000000000003,
+       "modelUsage_cumulative": {
+        "claude-opus-5-5": {
+         "inputTokens": 22,
+         "outputTokens": 651,
+         "thinkingTokens": 256,
+         "cacheReadInputTokens": 44920,
+         "cacheCreationInputTokens": 14446,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 14446,
+         "webSearchRequests": 0,
+         "costUSD": 0.13766000000000003,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "session_turn": 5
+      },
+      "error": "success",
+      "raw_tail": ""
+     },
+     "step": null,
+     "verdict": "done",
+     "diagnostic": null
+    }
+   ],
+   "accepted": null
+  }
+ ],
+ "seconds": 31.722586458000023,
+ "llm_calls": 6,
+ "repairs": 0,
+ "rejected": {
+  "invalid": 0,
+  "non_discriminating": 0,
+  "done_rejected": 0,
+  "parse_error": 0,
+  "value_changed": 0
+ }
+}
