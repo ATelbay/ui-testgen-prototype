@@ -19,6 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
 from uitestgen import agent, llm, runner  # noqa: E402
+from uitestgen import planner as planner_v1  # noqa: E402
 from uitestgen.device import Device  # noqa: E402
 from uitestgen.emit_uiautomator import class_name_for, emit  # noqa: E402
 from uitestgen.ir import TestIR  # noqa: E402
@@ -93,6 +94,7 @@ def run_cell(device: Device, scenario: Scenario, method: str, provider: str, run
         "runs": runs, "repeats_planned": repeats, "started_utc": started,
         "finished_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         "code_commit": git_commit(),
+        "screen_format": planner_v1.SCREEN_FORMAT if method in ("B", "C") else None,
     }
     (cell_dir / "summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=1))
     with (out_dir / "runs.jsonl").open("a", encoding="utf-8") as stream:
