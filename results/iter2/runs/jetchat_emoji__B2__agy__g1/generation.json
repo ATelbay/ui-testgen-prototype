@@ -1,0 +1,383 @@
+{
+ "method": "B2",
+ "provider": "agy",
+ "scenario_id": "jetchat_emoji",
+ "status": "completed",
+ "ir": {
+  "ir_version": 2,
+  "scenario_id": "jetchat_emoji",
+  "app": "com.example.compose.jetchat",
+  "checkpoints": [
+   {
+    "id": "E1",
+    "expected": "After opening it, the emoji selector is shown."
+   },
+   {
+    "id": "E2",
+    "expected": "After sending, the conversation shows a new message '😀'."
+   }
+  ],
+  "steps": [
+   {
+    "say": "Open the emoji selector",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Show Emoji selector"
+     }
+    }
+   },
+   {
+    "say": "The emoji selector is shown",
+    "type": "assert_visible",
+    "target": {
+     "content_desc": "Emoji selector"
+    },
+    "checkpoint": "E1",
+    "kind": "result"
+   },
+   {
+    "say": "Choose the emoji 😀",
+    "type": "tap",
+    "target": {
+     "text": "😀",
+     "clickable": true
+    }
+   },
+   {
+    "say": "Send the message",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Send"
+     }
+    }
+   },
+   {
+    "say": "The conversation shows a new message '😀'",
+    "type": "assert_visible",
+    "target": {
+     "text": "😀",
+     "class_name": "android.widget.TextView",
+     "has_parent": {
+      "has_descendant": {
+       "text": "Check it out!"
+      }
+     }
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "step_no": 1,
+   "snapshot_ms": 928.8176659999863,
+   "screen_nodes": 106,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Open the emoji selector\", \"type\": \"tap\", \"target\": {\"clickable\": true, \"has_descendant\": {\"content_desc\": \"Show Emoji selector\"}}}}\n",
+      "seconds": 15.290577915999961,
+      "usage": {
+       "usage": {
+        "input_tokens": 10853,
+        "output_tokens": 828,
+        "thinking_tokens": 784,
+        "cache_read_tokens": 0,
+        "total_tokens": 11681
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Open the emoji selector",
+      "type": "tap",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "content_desc": "Show Emoji selector"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Open the emoji selector",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Show Emoji selector"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 2,
+   "snapshot_ms": 894.9710840000762,
+   "screen_nodes": 152,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"The emoji selector is shown\", \"type\": \"assert_visible\", \"target\": {\"content_desc\": \"Emoji selector\"}, \"checkpoint\": \"E1\", \"kind\": \"result\"}}\n",
+      "seconds": 9.189650541999981,
+      "usage": {
+       "usage": {
+        "input_tokens": 11870,
+        "output_tokens": 609,
+        "thinking_tokens": 562,
+        "cache_read_tokens": 0,
+        "total_tokens": 12479
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "The emoji selector is shown",
+      "type": "assert_visible",
+      "target": {
+       "content_desc": "Emoji selector"
+      },
+      "checkpoint": "E1",
+      "kind": "result"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "The emoji selector is shown",
+    "type": "assert_visible",
+    "target": {
+     "content_desc": "Emoji selector"
+    },
+    "checkpoint": "E1",
+    "kind": "result"
+   }
+  },
+  {
+   "step_no": 3,
+   "snapshot_ms": 912.1132499999476,
+   "screen_nodes": 152,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Choose the emoji 😀\", \"type\": \"tap\", \"target\": {\"text\": \"😀\", \"clickable\": true}}}\n",
+      "seconds": 8.873055042000033,
+      "usage": {
+       "usage": {
+        "input_tokens": 11922,
+        "output_tokens": 422,
+        "thinking_tokens": 389,
+        "cache_read_tokens": 0,
+        "total_tokens": 12344
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Choose the emoji 😀",
+      "type": "tap",
+      "target": {
+       "text": "😀",
+       "clickable": true
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Choose the emoji 😀",
+    "type": "tap",
+    "target": {
+     "text": "😀",
+     "clickable": true
+    }
+   }
+  },
+  {
+   "step_no": 4,
+   "snapshot_ms": 895.7323749999659,
+   "screen_nodes": 151,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Send the message\", \"type\": \"tap\", \"target\": {\"clickable\": true, \"has_descendant\": {\"content_desc\": \"Send\"}}}}\n",
+      "seconds": 8.564728749999972,
+      "usage": {
+       "usage": {
+        "input_tokens": 11938,
+        "output_tokens": 590,
+        "thinking_tokens": 549,
+        "cache_read_tokens": 0,
+        "total_tokens": 12528
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Send the message",
+      "type": "tap",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "content_desc": "Send"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Send the message",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Send"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 5,
+   "snapshot_ms": 847.4688329999935,
+   "screen_nodes": 105,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"The conversation shows a new message '😀'\", \"type\": \"assert_visible\", \"target\": {\"class_name\": \"android.widget.TextView\", \"text\": \"😀\", \"has_parent\": {\"has_descendant\": {\"text\": \"Check it out!\"}}}, \"checkpoint\": \"E2\", \"kind\": \"result\"}}\n",
+      "seconds": 15.996368374999975,
+      "usage": {
+       "usage": {
+        "input_tokens": 10991,
+        "output_tokens": 1860,
+        "thinking_tokens": 1780,
+        "cache_read_tokens": 0,
+        "total_tokens": 12851
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "The conversation shows a new message '😀'",
+      "type": "assert_visible",
+      "target": {
+       "text": "😀",
+       "class_name": "android.widget.TextView",
+       "has_parent": {
+        "has_descendant": {
+         "text": "Check it out!"
+        }
+       }
+      },
+      "checkpoint": "E2",
+      "kind": "result"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "absent"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "The conversation shows a new message '😀'",
+    "type": "assert_visible",
+    "target": {
+     "text": "😀",
+     "class_name": "android.widget.TextView",
+     "has_parent": {
+      "has_descendant": {
+       "text": "Check it out!"
+      }
+     }
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   }
+  },
+  {
+   "step_no": 6,
+   "snapshot_ms": 863.5765419999188,
+   "screen_nodes": 105,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"done\": true}\n",
+      "seconds": 7.989374874999953,
+      "usage": {
+       "usage": {
+        "input_tokens": 11073,
+        "output_tokens": 467,
+        "thinking_tokens": 461,
+        "cache_read_tokens": 0,
+        "total_tokens": 11540
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": null,
+     "verdict": "done",
+     "diagnostic": null
+    }
+   ],
+   "accepted": null
+  }
+ ],
+ "seconds": 82.38185937499986,
+ "llm_calls": 6,
+ "repairs": 0,
+ "rejected": {
+  "invalid": 0,
+  "non_discriminating": 0,
+  "done_rejected": 0,
+  "parse_error": 0,
+  "value_changed": 0
+ }
+}

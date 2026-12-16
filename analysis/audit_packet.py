@@ -40,9 +40,10 @@ def main(argv=None):
     key = {}
     for i, run in enumerate(runs, 1):
         label = "G{:02d}".format(i)
-        key[label] = run["run_id"]
+        key[label] = run.get("_key", run["run_id"])
         sc = scenarios[run["scenario_id"]]
-        cell = args.runs.resolve().parent / "runs" / run["run_id"]
+        # "_cell" lets one packet combine several result directories (see analysis/iter2_audit.py)
+        cell = Path(run["_cell"]) if "_cell" in run else args.runs.resolve().parent / "runs" / run["run_id"]
         sources = sorted(cell.glob("*.kt"))
         lines += ["## {} — scenario {}".format(label, sc["scenario_id"]), "",
                   "Scenario: " + sc["scenario"], "", "Checkpoints:"]

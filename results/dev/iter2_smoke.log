@@ -1,0 +1,12 @@
+run  jetchat_send__B2__claude__g1
+  -> completed build ['pass', 'pass', 'pass'] 38.7 s
+run  jetchat_profile__B2__claude__g1
+  -> completed build ['pass', 'pass', 'pass'] 40.0 s
+run  jetchat_send__C2__claude__g1
+  -> completed build ['pass', 'pass', 'pass'] 41.1 s
+run  reply_search__C2__claude__g1
+  -> completed build ['fail', 'pass', 'pass'] 43.5 s
+run  jetchat_profile__C2__claude__g1
+  -> completed build ['pass', 'pass', 'pass'] 38.7 s
+run  reply_search__B2__claude__g1
+  -> completed build ['pass', 'pass', 'fail'] 41.9 s

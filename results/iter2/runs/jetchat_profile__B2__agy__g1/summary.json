@@ -1,0 +1,108 @@
+{
+ "run_id": "jetchat_profile__B2__agy__g1",
+ "scenario_id": "jetchat_profile",
+ "package": "com.example.compose.jetchat",
+ "method": "B2",
+ "provider": "agy",
+ "model": "gemini-4-neon-medium",
+ "generation_status": "completed",
+ "generation": {
+  "seconds": 65.15921529100001,
+  "llm_calls": 6,
+  "repairs": 0,
+  "usage": [
+   {
+    "usage": {
+     "input_tokens": 10865,
+     "output_tokens": 827,
+     "thinking_tokens": 794,
+     "cache_read_tokens": 0,
+     "total_tokens": 11692
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 10297,
+     "output_tokens": 489,
+     "thinking_tokens": 446,
+     "cache_read_tokens": 0,
+     "total_tokens": 10786
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 10263,
+     "output_tokens": 843,
+     "thinking_tokens": 795,
+     "cache_read_tokens": 0,
+     "total_tokens": 11106
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 10313,
+     "output_tokens": 401,
+     "thinking_tokens": 354,
+     "cache_read_tokens": 0,
+     "total_tokens": 10714
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 10349,
+     "output_tokens": 339,
+     "thinking_tokens": 282,
+     "cache_read_tokens": 0,
+     "total_tokens": 10688
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 10413,
+     "output_tokens": 147,
+     "thinking_tokens": 141,
+     "cache_read_tokens": 0,
+     "total_tokens": 10560
+    },
+    "num_turns": 1
+   }
+  ],
+  "error": "",
+  "rejected": {
+   "invalid": 0,
+   "non_discriminating": 0,
+   "done_rejected": 0,
+   "parse_error": 0,
+   "value_changed": 0
+  }
+ },
+ "build_ok": true,
+ "build_seconds": 0.8003003329999956,
+ "runs": [
+  {
+   "outcome": "pass",
+   "seconds": 4.495510624999952,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 4.445104249999986,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 4.798437749999948,
+   "message": ""
+  }
+ ],
+ "repeats_planned": 3,
+ "started_utc": "2026-12-16T11:28:54+00:00",
+ "finished_utc": "2026-12-16T11:30:14+00:00",
+ "code_commit": "25ac6c5",
+ "screen_format": null
+}

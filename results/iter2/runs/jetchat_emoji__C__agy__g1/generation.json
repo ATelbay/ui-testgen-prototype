@@ -1,0 +1,336 @@
+{
+ "method": "C",
+ "provider": "agy",
+ "scenario_id": "jetchat_emoji",
+ "status": "completed",
+ "ir": {
+  "ir_version": 1,
+  "scenario_id": "jetchat_emoji",
+  "app": "com.example.compose.jetchat",
+  "steps": [
+   {
+    "say": "Open the emoji selector in the 'composers' chat",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Show Emoji selector"
+     }
+    }
+   },
+   {
+    "say": "Verify the emoji selector is shown after opening it",
+    "type": "assert_visible",
+    "target": {
+     "content_desc": "Emoji selector"
+    }
+   },
+   {
+    "say": "Choose the emoji 😀",
+    "type": "tap",
+    "target": {
+     "text": "😀",
+     "clickable": true
+    }
+   },
+   {
+    "say": "Send the emoji message",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Send"
+     }
+    }
+   },
+   {
+    "say": "Verify the conversation shows the new message '😀'",
+    "type": "assert_visible",
+    "target": {
+     "text": "😀"
+    }
+   }
+  ]
+ },
+ "steps": [
+  {
+   "step_no": 1,
+   "snapshot_ms": 2047.0306249999908,
+   "screen_nodes": 75,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Open the emoji selector in the 'composers' chat\", \"type\": \"tap\", \"target\": {\"clickable\": true, \"has_descendant\": {\"content_desc\": \"Show Emoji selector\"}}}}\n",
+      "seconds": 8.691762791999963,
+      "usage": {
+       "usage": {
+        "input_tokens": 10683,
+        "output_tokens": 449,
+        "thinking_tokens": 398,
+        "cache_read_tokens": 0,
+        "total_tokens": 11132
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Open the emoji selector in the 'composers' chat",
+      "type": "tap",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "content_desc": "Show Emoji selector"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Open the emoji selector in the 'composers' chat",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Show Emoji selector"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 2,
+   "snapshot_ms": 2108.2607499999995,
+   "screen_nodes": 120,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Verify the emoji selector is shown after opening it\", \"type\": \"assert_visible\", \"target\": {\"content_desc\": \"Emoji selector\"}}}\n",
+      "seconds": 8.39120141699999,
+      "usage": {
+       "usage": {
+        "input_tokens": 11688,
+        "output_tokens": 504,
+        "thinking_tokens": 465,
+        "cache_read_tokens": 0,
+        "total_tokens": 12192
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify the emoji selector is shown after opening it",
+      "type": "assert_visible",
+      "target": {
+       "content_desc": "Emoji selector"
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Verify the emoji selector is shown after opening it",
+    "type": "assert_visible",
+    "target": {
+     "content_desc": "Emoji selector"
+    }
+   }
+  },
+  {
+   "step_no": 3,
+   "snapshot_ms": 2087.215375000028,
+   "screen_nodes": 120,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Choose the emoji 😀\", \"type\": \"tap\", \"target\": {\"text\": \"😀\", \"clickable\": true}}}\n",
+      "seconds": 6.839708124999959,
+      "usage": {
+       "usage": {
+        "input_tokens": 11724,
+        "output_tokens": 258,
+        "thinking_tokens": 225,
+        "cache_read_tokens": 0,
+        "total_tokens": 11982
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Choose the emoji 😀",
+      "type": "tap",
+      "target": {
+       "text": "😀",
+       "clickable": true
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Choose the emoji 😀",
+    "type": "tap",
+    "target": {
+     "text": "😀",
+     "clickable": true
+    }
+   }
+  },
+  {
+   "step_no": 4,
+   "snapshot_ms": 2085.006749999991,
+   "screen_nodes": 119,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Send the emoji message\", \"type\": \"tap\", \"target\": {\"clickable\": true, \"has_descendant\": {\"content_desc\": \"Send\"}}}}\n",
+      "seconds": 7.890636916999995,
+      "usage": {
+       "usage": {
+        "input_tokens": 11727,
+        "output_tokens": 393,
+        "thinking_tokens": 351,
+        "cache_read_tokens": 0,
+        "total_tokens": 12120
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Send the emoji message",
+      "type": "tap",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "content_desc": "Send"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Send the emoji message",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Send"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 5,
+   "snapshot_ms": 2050.2103329999954,
+   "screen_nodes": 76,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Verify the conversation shows the new message '😀'\", \"type\": \"assert_visible\", \"target\": {\"text\": \"😀\"}}}\n",
+      "seconds": 8.273638500000004,
+      "usage": {
+       "usage": {
+        "input_tokens": 10862,
+        "output_tokens": 521,
+        "thinking_tokens": 485,
+        "cache_read_tokens": 0,
+        "total_tokens": 11383
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify the conversation shows the new message '😀'",
+      "type": "assert_visible",
+      "target": {
+       "text": "😀"
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Verify the conversation shows the new message '😀'",
+    "type": "assert_visible",
+    "target": {
+     "text": "😀"
+    }
+   }
+  },
+  {
+   "step_no": 6,
+   "snapshot_ms": 2040.9214999999676,
+   "screen_nodes": 76,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"done\": true}\n",
+      "seconds": 6.555430749999971,
+      "usage": {
+       "usage": {
+        "input_tokens": 10895,
+        "output_tokens": 239,
+        "thinking_tokens": 233,
+        "cache_read_tokens": 0,
+        "total_tokens": 11134
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": null,
+     "verdict": "done",
+     "diagnostic": null
+    }
+   ],
+   "accepted": null
+  }
+ ],
+ "seconds": 70.264166042,
+ "llm_calls": 6,
+ "repairs": 0
+}

@@ -45,7 +45,8 @@ def load_rows():
         if not runs_path.exists():
             continue
         runs = [r for r in map(json.loads, runs_path.read_text().splitlines()) if keep(r)]
-        audit = load_audit(ROOT / source / "audit.csv")
+        # C1 on the pilot scenarios: blind protocol-2 audit (results/pilot_v2/audit_blind.csv)
+        audit = load_audit(ROOT / source / ("audit_blind.csv" if source == "results/pilot_v2" else "audit.csv"))
         for row, run in zip(per_generation(runs, audit), runs):
             row["method"] = label or run["method"]
             row["set"] = "held_out" if run["scenario_id"] in HELD_OUT else "pilot"

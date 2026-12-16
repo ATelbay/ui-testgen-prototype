@@ -1,0 +1,90 @@
+{
+ "provider": "claude",
+ "scenario_id": "reply_open_back",
+ "class_name": "Reply_open_back_A_claude_g1",
+ "status": "completed",
+ "test_source": "package org.uitestgen.harness.generated\n\nimport androidx.test.ext.junit.runners.AndroidJUnit4\nimport androidx.test.uiautomator.By\nimport androidx.test.uiautomator.UiDevice\nimport androidx.test.uiautomator.Until\nimport org.junit.Assert.assertEquals\nimport org.junit.Assert.assertNotNull\nimport org.junit.Assert.assertTrue\nimport org.junit.Test\nimport org.junit.runner.RunWith\nimport org.uitestgen.harness.AppLauncher\n\n@RunWith(AndroidJUnit4::class)\nclass Reply_open_back_A_claude_g1 {\n    private val pkg = \"com.example.reply\"\n    private val timeout = 5_000L\n\n    @Test\n    fun openEmailAndGoBack() {\n        val device: UiDevice = AppLauncher.launch(pkg)\n\n        // Inbox is shown\n        assertNotNull(\"Inbox search field not shown\",\n            device.wait(Until.findObject(By.pkg(pkg).text(\"Search emails\")), timeout))\n\n        // Open the email\n        val item = device.wait(Until.findObject(By.pkg(pkg).text(\"High school reunion?\")), timeout)\n        assertNotNull(\"Email 'High school reunion?' not found in inbox\", item)\n        item.click()\n\n        // Thread view: Back button and title\n        assertNotNull(\"Thread view did not open\",\n            device.wait(Until.findObject(By.pkg(pkg).desc(\"Back\")), timeout))\n        assertTrue(\"Inbox search still visible in thread view\",\n            device.wait(Until.gone(By.pkg(pkg).text(\"Search emails\")), timeout))\n        val titles = device.findObjects(By.pkg(pkg).text(\"High school reunion?\"))\n        assertEquals(\"expected exactly one thread title\", 1, titles.size)\n        assertEquals(\"High school reunion?\", titles[0].text)\n        assertNotNull(device.findObject(By.pkg(pkg).text(\"7 Messages\")))\n\n        // Go back\n        device.findObject(By.pkg(pkg).desc(\"Back\")).click()\n\n        assertNotNull(\"Inbox search field 'Search emails' not shown after back\",\n            device.wait(Until.findObject(By.pkg(pkg).text(\"Search emails\")), timeout))\n        assertTrue(\"Thread view still shown\",\n            device.wait(Until.gone(By.pkg(pkg).desc(\"Back\")), timeout))\n        assertTrue(\"Thread messages still shown\",\n            device.wait(Until.gone(By.pkg(pkg).text(\"7 Messages\")), timeout))\n    }\n}\n",
+ "call": {
+  "provider": "claude",
+  "model": "claude-opus-5-5",
+  "ok": true,
+  "text": "The test `Reply_open_back_A_claude_g1` opens \"High school reunion?\", checks the thread title, goes back, and checks that the inbox with \"Search emails\" is shown and the thread is gone; it passed 4 runs out of 4, each after `pm clear`.",
+  "seconds": 50.32348479199999,
+  "usage": {
+   "usage": {
+    "input_tokens": 12,
+    "cache_creation_input_tokens": 38881,
+    "cache_read_input_tokens": 179060,
+    "output_tokens": 2283,
+    "output_tokens_details": {
+     "thinking_tokens": 79
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 38881,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 90,
+      "cache_read_input_tokens": 38708,
+      "cache_creation_input_tokens": 173,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 173
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "modelUsage": {
+    "claude-haiku-5-5": {
+     "inputTokens": 1861,
+     "outputTokens": 22,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 0,
+     "webSearchRequests": 0,
+     "costUSD": 0.00019710000000000002,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 0,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 0,
+     "canonicalModel": "claude-haiku-5-5",
+     "provider": "firstParty",
+     "costBasis": "list"
+    },
+    "claude-opus-5-5": {
+     "inputTokens": 12,
+     "outputTokens": 2283,
+     "cacheReadInputTokens": 179060,
+     "cacheCreationInputTokens": 38881,
+     "webSearchRequests": 0,
+     "costUSD": 0.392568,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 79,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 38881,
+     "canonicalModel": "claude-opus-5-5",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "num_turns": 6,
+   "total_cost_usd": 0.3927651
+  },
+  "error": "success",
+  "raw_tail": ""
+ },
+ "seconds": 50.32455554200001,
+ "workspace": "/Users/arystantelbay/Documents/maga/3semester/research_project/ui-testgen-prototype/results/iter2/runs/reply_open_back__A__claude__g1/workspace"
+}

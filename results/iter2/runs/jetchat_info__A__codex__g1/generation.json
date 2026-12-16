@@ -1,0 +1,28 @@
+{
+ "provider": "codex",
+ "scenario_id": "jetchat_info",
+ "class_name": "Jetchat_info_A_codex_g1",
+ "status": "completed",
+ "test_source": "package org.uitestgen.harness.generated\n\nimport androidx.test.ext.junit.runners.AndroidJUnit4\nimport androidx.test.uiautomator.By\nimport org.junit.Test\nimport org.junit.runner.RunWith\nimport org.uitestgen.harness.AppLauncher\nimport org.uitestgen.harness.UiChecks\n\n@RunWith(AndroidJUnit4::class)\nclass Jetchat_info_A_codex_g1 {\n    @Test\n    fun opensAndClosesComposersChannelInformation() {\n        val packageName = \"com.example.compose.jetchat\"\n        val device = AppLauncher.launch(packageName)\n        val channelTitle = By.text(\"composers\").pkg(packageName)\n        val information = By.desc(\"Information\").pkg(packageName)\n        val dialogMessage = By.text(\"Functionality not available 🙈\").pkg(packageName)\n        val close = By.text(\"CLOSE\").pkg(packageName)\n\n        UiChecks.assertVisible(device, channelTitle)\n        UiChecks.click(device, information)\n        UiChecks.assertVisible(device, dialogMessage)\n\n        UiChecks.click(device, close)\n        UiChecks.assertAbsent(device, dialogMessage)\n        UiChecks.assertAbsent(device, close)\n        UiChecks.assertVisible(device, channelTitle)\n    }\n}\n",
+ "call": {
+  "provider": "codex",
+  "model": "gpt-6.2-sol",
+  "ok": true,
+  "text": "[Jetchat_info_A_codex_g1.kt](/Users/arystantelbay/Documents/maga/3semester/research_project/ui-testgen-prototype/results/iter2/runs/jetchat_info__A__codex__g1/workspace/app/src/androidTest/java/org/uitestgen/harness/generated/Jetchat_info_A_codex_g1.kt) passed three clean-data emulator runs, confirming the dialog displays “Functionality not available 🙈”, disappears after closing, and leaves the `composers` chat visible.",
+  "seconds": 90.22715016600006,
+  "usage": {
+   "usage": {
+    "input_tokens": 421842,
+    "cached_input_tokens": 400841,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 2304,
+    "reasoning_output_tokens": 419
+   },
+   "turns": 1
+  },
+  "error": "",
+  "raw_tail": ""
+ },
+ "seconds": 90.22947554199999,
+ "workspace": "/Users/arystantelbay/Documents/maga/3semester/research_project/ui-testgen-prototype/results/iter2/runs/jetchat_info__A__codex__g1/workspace"
+}

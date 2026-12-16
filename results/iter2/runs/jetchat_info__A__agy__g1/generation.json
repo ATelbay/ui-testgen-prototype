@@ -1,0 +1,28 @@
+{
+ "provider": "agy",
+ "scenario_id": "jetchat_info",
+ "class_name": "Jetchat_info_A_agy_g1",
+ "status": "completed",
+ "test_source": "package org.uitestgen.harness.generated\n\nimport androidx.test.ext.junit.runners.AndroidJUnit4\nimport androidx.test.uiautomator.By\nimport org.junit.Test\nimport org.junit.runner.RunWith\nimport org.uitestgen.harness.AppLauncher\nimport org.uitestgen.harness.UiChecks\n\n@RunWith(AndroidJUnit4::class)\nclass Jetchat_info_A_agy_g1 {\n    @Test\n    fun openAndCloseChannelInfoDialog() {\n        val device = AppLauncher.launch(\"com.example.compose.jetchat\")\n\n        UiChecks.assertVisible(device, By.text(\"composers\"))\n\n        UiChecks.click(device, By.desc(\"Information\"))\n\n        val dialogTextSelector = By.text(\"Functionality not available \\uD83D\\uDE48\")\n        UiChecks.assertVisible(device, dialogTextSelector)\n\n        UiChecks.click(device, By.text(\"CLOSE\"))\n\n        UiChecks.assertAbsent(device, dialogTextSelector)\n        UiChecks.assertVisible(device, By.text(\"composers\"))\n    }\n}\n",
+ "call": {
+  "provider": "agy",
+  "model": "gemini-4-neon-medium",
+  "ok": true,
+  "text": "I'm running the test across three clean runs to confirm it passes reliably.\nAdded [Jetchat_info_A_agy_g1.kt](file:///Users/arystantelbay/Documents/maga/3semester/research_project/ui-testgen-prototype/results/iter2/runs/jetchat_info__A__agy__g1/workspace/app/src/androidTest/java/org/uitestgen/harness/generated/Jetchat_info_A_agy_g1.kt) to open and close the channel information dialog in the `composers` chat and verify all expected results; verified passing 3/3 clean runs.\n",
+  "seconds": 69.62292612500005,
+  "usage": {
+   "usage": {
+    "input_tokens": 35250,
+    "output_tokens": 3605,
+    "thinking_tokens": 1704,
+    "cache_read_tokens": 144715,
+    "total_tokens": 38855
+   },
+   "num_turns": 1
+  },
+  "error": "",
+  "raw_tail": ""
+ },
+ "seconds": 69.62358912500008,
+ "workspace": "/Users/arystantelbay/Documents/maga/3semester/research_project/ui-testgen-prototype/results/iter2/runs/jetchat_info__A__agy__g1/workspace"
+}

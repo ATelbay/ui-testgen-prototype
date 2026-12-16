@@ -1,0 +1,28 @@
+{
+ "provider": "codex",
+ "scenario_id": "reply_open_back",
+ "class_name": "Reply_open_back_A_codex_g1",
+ "status": "completed",
+ "test_source": "package org.uitestgen.harness.generated\n\nimport androidx.test.ext.junit.runners.AndroidJUnit4\nimport androidx.test.uiautomator.By\nimport androidx.test.uiautomator.Direction\nimport androidx.test.uiautomator.Until\nimport org.junit.Test\nimport org.junit.runner.RunWith\nimport org.uitestgen.harness.AppLauncher\nimport org.uitestgen.harness.UiChecks\n\n@RunWith(AndroidJUnit4::class)\nclass Reply_open_back_A_codex_g1 {\n    @Test\n    fun opensReunionThreadAndReturnsToInbox() {\n        val appPackage = \"com.example.reply\"\n        val subject = \"High school reunion?\"\n        val device = AppLauncher.launch(appPackage)\n\n        val searchField = By.pkg(appPackage).text(\"Search emails\")\n            .hasAncestor(By.clazz(\"android.widget.EditText\"))\n        val inboxList = By.pkg(appPackage).scrollable(true)\n        val inboxSubject = By.pkg(appPackage).text(subject).hasAncestor(inboxList)\n\n        UiChecks.assertVisible(device, searchField)\n        if (!device.hasObject(inboxSubject)) {\n            UiChecks.one(device, inboxList)\n                .scrollUntil(Direction.DOWN, Until.findObject(By.text(subject)))\n        }\n        UiChecks.click(device, inboxSubject)\n\n        val threadToolbar = By.pkg(appPackage)\n            .hasDescendant(By.desc(\"Back\"), 2)\n            .hasDescendant(By.desc(\"More options\"), 2)\n        // The inbox row and the thread title share the same subject text.\n        val threadTitle = By.pkg(appPackage).text(subject).hasAncestor(threadToolbar, 2)\n        UiChecks.assertVisible(device, threadTitle)\n        UiChecks.click(device, By.pkg(appPackage).clickable(true).hasChild(By.desc(\"Back\")))\n\n        UiChecks.assertVisible(device, searchField)\n        UiChecks.assertAbsent(device, threadToolbar)\n    }\n}\n",
+ "call": {
+  "provider": "codex",
+  "model": "gpt-6.2-sol",
+  "ok": true,
+  "text": "[Reply_open_back_A_codex_g1.kt](/Users/arystantelbay/Documents/maga/3semester/research_project/ui-testgen-prototype/results/iter2/runs/reply_open_back__A__codex__g1/workspace/app/src/androidTest/java/org/uitestgen/harness/generated/Reply_open_back_A_codex_g1.kt) passed three emulator runs with app data cleared each time, verifying the “High school reunion?” thread title, the return of “Search emails,” and the disappearance of the thread.",
+  "seconds": 158.516343542,
+  "usage": {
+   "usage": {
+    "input_tokens": 751365,
+    "cached_input_tokens": 714508,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 4808,
+    "reasoning_output_tokens": 1386
+   },
+   "turns": 1
+  },
+  "error": "",
+  "raw_tail": ""
+ },
+ "seconds": 158.517160709,
+ "workspace": "/Users/arystantelbay/Documents/maga/3semester/research_project/ui-testgen-prototype/results/iter2/runs/reply_open_back__A__codex__g1/workspace"
+}

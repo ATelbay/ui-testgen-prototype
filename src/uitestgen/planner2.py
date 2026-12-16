@@ -1,4 +1,4 @@
-"""Step-wise planner for Test IR v2 (NIRM 4; methods C2 and B2).
+"""Step-wise planner for Test IR v2 (iteration 2 of NIRM 3; methods C2 and B2).
 
 Compared with ``planner.py`` (the NIRM 3 pilot, kept unchanged for reproducibility):
 
