@@ -1,0 +1,61 @@
+{
+  "protocol_version": 3,
+  "registered_on": "2026-12-16",
+  "stage": "NIRM 3, iteration 3 (after iteration 2 of 16.12.2026); plan docs/iter3_plan.md reviewed by gpt-6.3-astra (high) and gemini-4-carbon (medium), changes adopted as listed in 'review_changes'",
+  "purpose": "S: does one CLI session per generation cut the uncached input tokens of the iteration-2 planner without loss of test quality? R: after a behaviour-preserving UI change that breaks locators, can a test stored as Test IR be repaired deterministically or with a few model calls, compared with a coding agent repairing the Kotlin code generated from the same IR? Descriptive; not a confirmatory test.",
+  "S": {
+    "methods": {
+      "C2s": "C2 (same IR v2 guide, checks, limits, repairs and test code) with all model calls of a generation in one CLI conversation: first message = IR guide + scenario + screen; later messages = previous step accepted (steps done so far) + new screen, or the rejection feedback. Resumed with claude --session-id/--resume, codex exec resume, agy --conversation.",
+      "C2r": "C2 as in iteration 2 (one fresh CLI call per step), re-run now as an interleaved control"
+    },
+    "scenarios": "data/iter2/scenarios (6: jetchat_send, jetchat_profile, reply_search, jetchat_emoji, jetchat_info, reply_open_back)",
+    "providers": {"claude": "claude-opus-5-5", "codex": "gpt-6.2-sol", "agy": "gemini-4-neon-medium"},
+    "design": {"generations_per_cell": 1, "runs_per_test": 3, "order": "C2s and C2r cells shuffled together, random.Random(42), one block", "out": "results/iter3/S"},
+    "token_accounting": "per turn: codex exec resume and agy --conversation report the cumulative usage of the conversation and claude --resume reports a cumulative modelUsage, so llm.Session stores per-turn deltas (raw cumulative values kept); verified by scripts/probe_sessions.py (results/iter3/debug/session_probe.json) and a smoke run (results/dev/iter3_smoke). Output tokens include reasoning tokens counted once.",
+    "criteria_fixed_before_runs": {
+      "HS1": "median uncached input tokens per generation of C2s <= 0.5 x that of C2r",
+      "HS2": "median uncached input tokens of C2s <= 24007 (coding agents A, iteration 2)",
+      "HS3": "generations giving a test that is correct by blind audit AND detects its seeded defect by assertion failures: C2s >= C2r - 1 (of 18)",
+      "reporting": "pooled and per provider, paired per cell (scenario x provider); failed generations included"
+    },
+    "audit": "one blind packet with the C2s and C2r tests (neutral class names, no run outcomes), gpt-6.3-astra (high)"
+  },
+  "R": {
+    "ui_change_builds": {
+      "Jetchat": ["string send 'Send' -> 'Send message'", "string info 'Information' -> 'Channel info'", "string emoji_selector_bt_desc 'Show Emoji selector' -> 'Emoji keyboard'", "string emoji_selector_desc 'Emoji selector' -> 'Emoji panel'", "string navigation_drawer_open 'Open navigation drawer' -> 'Open menu'", "UiExtras.kt dialog button 'CLOSE' -> 'Close'"],
+      "Reply": ["string messages 'Messages' -> 'messages' (thread header '7 Messages' -> '7 messages')"],
+      "note": "behaviour and the expected results of the scenarios do not change; the changes were chosen knowing which labels the tests use, so the share of broken tests is a trigger check, not a comparison of fragility"
+    },
+    "change_plus_defect_builds": "the 4 seeded defects of protocol 2 applied on top of the changed sources (scripts/build_ui_change.py)",
+    "trigger_check": "every test of iteration 2 that passed 3/3 on the original build (A: 17, C2: 15) runs 3 times on the changed build; outcome 3/3, 1-2/3 or 0/3 with the failure cause",
+    "repair_triggers": "a step needs repair if its locator does not satisfy the step type on the changed screen (exactly one match for actions, assert_visible and assert_text; zero matches after the action for assert_absent; equal text for assert_text) OR an assertion became vacuous: a result assertion or assert_absent whose locator matches nothing on the screen before the preceding action (oracle check on the 'before' snapshot)",
+    "methods": {
+      "R-det": "no model: the test's IR is replayed on the original and on the changed build; elements of the two screens of the same step are paired by class, clickable flag and bounds; labels that differ between paired elements form a rename map; the map is applied to the step's locator; accepted only if the new locator resolves to exactly the paired element (or, for assert_absent, to the paired element on the 'before' screen and to nothing after the action); otherwise refused",
+      "R-LLM": "fallback for steps R-det refuses: the model that generated the test gets the step sentence, step type, old locator, diagnostics and the current screen description (describe_screen_v3) and proposes a new locator; up to 3 attempts, validated like C2; type, value, checkpoint and kind locked",
+      "R-K": "coding agent of the same provider in a copy of the harness with the broken Kotlin test generated from the same IR, the failure log, the scenario with its expected results and emulator access; 20 minutes; instruction: make it pass on the installed app while still checking every expected result, do not weaken or remove assertions"
+    },
+    "samples": {
+      "R-det + R-LLM": "all C2 tests of iteration 2 broken by the change (up to 15)",
+      "R-K paired core": "C2 tests of jetchat_send, jetchat_info, reply_open_back x 3 providers (9), repaired by R-K and by R-det/R-LLM"
+    },
+    "success": "repaired test passes 3/3 on the changed build AND fails 3/3 by assertion on its change+defect build AND is judged correct by a blind audit; for R-det/R-LLM additionally: step order, types, values, checkpoints and kinds unchanged",
+    "metrics": "share repaired; share repaired without any model call; model calls, tokens, time (repair alone and with build + verification runs)"
+  },
+  "threats_registered_in_advance": [
+    "The scenarios and tests are known; the UI changes are renames chosen by the author knowing the anchors of the tests; one change build per app.",
+    "S changes two things at once: the session and the message format (history kept in the session instead of re-sent); CLI caching depends on provider state and time.",
+    "R-K and R-det/R-LLM use different information and procedures; this difference is what is compared (IR with step sentences vs Kotlin + failure log).",
+    "Seeded defects are coarse; blind audit by one model; test style is recognisable.",
+    "One generation and one repair per cell; results are descriptive."
+  ],
+  "review_changes": [
+    "HS split into three criteria fixed before the runs (Astra)",
+    "session usage verified by a three-turn probe; per-turn deltas (Astra, Carbon)",
+    "fresh interleaved C2 control C2r (Astra)",
+    "repair triggers by step type and vacuous assertions, incl. assert_absent (Astra, Carbon)",
+    "deterministic repair without a model added (Astra, Carbon)",
+    "paired R-K vs IR repair on the same tests, scenario given to the agent (Astra, Carbon)",
+    "detection counted by assertion failures only; blind audit of repaired tests (Astra, Carbon)",
+    "fragility reported as a trigger check, not a comparison (Carbon)"
+  ]
+}

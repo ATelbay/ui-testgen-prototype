@@ -61,8 +61,9 @@ def run_cell(device: Device, scenario: Scenario, method: str, provider: str, run
         gen_info = {"seconds": gen.seconds, "llm_calls": 1, "repairs": None,
                     "usage": [gen.call.get("usage", {})], "error": gen.call.get("error", "")}
         (cell_dir / "generation.json").write_text(json.dumps(gen.to_dict(), ensure_ascii=False, indent=1))
-    elif method in ("B2", "C2"):
-        gen = generate2(device, Scenario2.from_dict(scenario.raw), provider, method)
+    elif method in ("B2", "C2", "C2s", "C2r"):
+        # C2r: a fresh C2 generation run interleaved with C2s (iteration 3 control)
+        gen = generate2(device, Scenario2.from_dict(scenario.raw), provider, "C2" if method == "C2r" else method)
         gen_status = gen.status
         source = emit(TestIR.from_dict(gen.ir), class_name) if gen.status == "completed" else None
         usage = [a.call.get("usage", {}) for s in gen.steps for a in s.attempts]
@@ -132,7 +133,7 @@ def main(argv=None):
         done = {json.loads(l)["run_id"] for l in (args.out / "runs.jsonl").read_text().splitlines() if l.strip()}
     device = Device(serial=args.serial)
     device.disable_animations()
-    if any(m in ("B2", "C2") for m in args.methods.split(",")):
+    if any(m in ("B2", "C2", "C2s", "C2r") for m in args.methods.split(",")):
         # IR v2 methods snapshot all windows through the harness (DumpTest), so install it first.
         build = runner.build()
         if not build.ok:

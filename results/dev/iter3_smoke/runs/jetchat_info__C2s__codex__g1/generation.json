@@ -1,0 +1,431 @@
+{
+ "method": "C2s",
+ "provider": "codex",
+ "scenario_id": "jetchat_info",
+ "status": "completed",
+ "ir": {
+  "ir_version": 2,
+  "scenario_id": "jetchat_info",
+  "app": "com.example.compose.jetchat",
+  "checkpoints": [
+   {
+    "id": "E1",
+    "expected": "The dialog says 'Functionality not available 🙈'."
+   },
+   {
+    "id": "E2",
+    "expected": "After closing, the dialog is no longer shown and the chat 'composers' is visible."
+   }
+  ],
+  "steps": [
+   {
+    "say": "Open the channel information in the composers chat.",
+    "type": "tap",
+    "target": {
+     "class_name": "android.view.View",
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Information"
+     }
+    }
+   },
+   {
+    "say": "Verify that the dialog says 'Functionality not available 🙈'.",
+    "type": "assert_visible",
+    "target": {
+     "text": "Functionality not available 🙈",
+     "class_name": "android.widget.TextView"
+    },
+    "checkpoint": "E1",
+    "kind": "result"
+   },
+   {
+    "say": "Close the channel information dialog.",
+    "type": "tap",
+    "target": {
+     "class_name": "android.view.View",
+     "clickable": true,
+     "has_descendant": {
+      "text": "CLOSE"
+     }
+    }
+   },
+   {
+    "say": "Verify that the channel information dialog is no longer shown.",
+    "type": "assert_absent",
+    "target": {
+     "text": "Functionality not available 🙈",
+     "class_name": "android.widget.TextView"
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   },
+   {
+    "say": "Verify that the 'composers' chat is visible after closing the dialog.",
+    "type": "assert_visible",
+    "target": {
+     "text": "composers",
+     "class_name": "android.widget.TextView"
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "step_no": 1,
+   "snapshot_ms": 1077.6689579999986,
+   "screen_nodes": 106,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Open the channel information in the composers chat.\",\"type\":\"tap\",\"target\":{\"class_name\":\"android.view.View\",\"clickable\":true,\"has_descendant\":{\"content_desc\":\"Information\"}}}}",
+      "seconds": 7.941073084000001,
+      "usage": {
+       "usage": {
+        "input_tokens": 22813,
+        "cached_input_tokens": 8576,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 46,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1,
+       "cumulative": {
+        "input_tokens": 22813,
+        "cached_input_tokens": 8576,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 46,
+        "reasoning_output_tokens": 0
+       },
+       "session_turn": 0
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Open the channel information in the composers chat.",
+      "type": "tap",
+      "target": {
+       "class_name": "android.view.View",
+       "clickable": true,
+       "has_descendant": {
+        "content_desc": "Information"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Open the channel information in the composers chat.",
+    "type": "tap",
+    "target": {
+     "class_name": "android.view.View",
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Information"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 2,
+   "snapshot_ms": 841.2925420000015,
+   "screen_nodes": 44,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Verify that the dialog says 'Functionality not available 🙈'.\",\"type\":\"assert_visible\",\"target\":{\"class_name\":\"android.widget.TextView\",\"text\":\"Functionality not available 🙈\"},\"checkpoint\":\"E1\",\"kind\":\"result\"}}",
+      "seconds": 7.0722682500000005,
+      "usage": {
+       "usage": {
+        "input_tokens": 23053,
+        "cached_input_tokens": 22810,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 57,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1,
+       "cumulative": {
+        "input_tokens": 45866,
+        "cached_input_tokens": 31386,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 103,
+        "reasoning_output_tokens": 0
+       },
+       "session_turn": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify that the dialog says 'Functionality not available 🙈'.",
+      "type": "assert_visible",
+      "target": {
+       "text": "Functionality not available 🙈",
+       "class_name": "android.widget.TextView"
+      },
+      "checkpoint": "E1",
+      "kind": "result"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Verify that the dialog says 'Functionality not available 🙈'.",
+    "type": "assert_visible",
+    "target": {
+     "text": "Functionality not available 🙈",
+     "class_name": "android.widget.TextView"
+    },
+    "checkpoint": "E1",
+    "kind": "result"
+   }
+  },
+  {
+   "step_no": 3,
+   "snapshot_ms": 962.1301250000016,
+   "screen_nodes": 44,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Close the channel information dialog.\",\"type\":\"tap\",\"target\":{\"class_name\":\"android.view.View\",\"clickable\":true,\"has_descendant\":{\"text\":\"CLOSE\"}}}}",
+      "seconds": 6.911434417000002,
+      "usage": {
+       "usage": {
+        "input_tokens": 23370,
+        "cached_input_tokens": 23050,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 43,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1,
+       "cumulative": {
+        "input_tokens": 69236,
+        "cached_input_tokens": 54436,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 146,
+        "reasoning_output_tokens": 0
+       },
+       "session_turn": 2
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Close the channel information dialog.",
+      "type": "tap",
+      "target": {
+       "class_name": "android.view.View",
+       "clickable": true,
+       "has_descendant": {
+        "text": "CLOSE"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Close the channel information dialog.",
+    "type": "tap",
+    "target": {
+     "class_name": "android.view.View",
+     "clickable": true,
+     "has_descendant": {
+      "text": "CLOSE"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 4,
+   "snapshot_ms": 1287.0819580000016,
+   "screen_nodes": 106,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Verify that the channel information dialog is no longer shown.\",\"type\":\"assert_absent\",\"target\":{\"class_name\":\"android.widget.TextView\",\"text\":\"Functionality not available 🙈\"},\"checkpoint\":\"E2\",\"kind\":\"result\"}}",
+      "seconds": 9.372456166999996,
+      "usage": {
+       "usage": {
+        "input_tokens": 24370,
+        "cached_input_tokens": 23367,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 130,
+        "reasoning_output_tokens": 73
+       },
+       "turns": 1,
+       "cumulative": {
+        "input_tokens": 93606,
+        "cached_input_tokens": 77803,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 276,
+        "reasoning_output_tokens": 73
+       },
+       "session_turn": 3
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify that the channel information dialog is no longer shown.",
+      "type": "assert_absent",
+      "target": {
+       "text": "Functionality not available 🙈",
+       "class_name": "android.widget.TextView"
+      },
+      "checkpoint": "E2",
+      "kind": "result"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "absent"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Verify that the channel information dialog is no longer shown.",
+    "type": "assert_absent",
+    "target": {
+     "text": "Functionality not available 🙈",
+     "class_name": "android.widget.TextView"
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   }
+  },
+  {
+   "step_no": 5,
+   "snapshot_ms": 928.4902079999995,
+   "screen_nodes": 106,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Verify that the 'composers' chat is visible after closing the dialog.\",\"type\":\"assert_visible\",\"target\":{\"class_name\":\"android.widget.TextView\",\"text\":\"composers\"},\"checkpoint\":\"E2\",\"kind\":\"result\"}}",
+      "seconds": 7.103835332999999,
+      "usage": {
+       "usage": {
+        "input_tokens": 25521,
+        "cached_input_tokens": 24367,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 56,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1,
+       "cumulative": {
+        "input_tokens": 119127,
+        "cached_input_tokens": 102170,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 332,
+        "reasoning_output_tokens": 73
+       },
+       "session_turn": 4
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify that the 'composers' chat is visible after closing the dialog.",
+      "type": "assert_visible",
+      "target": {
+       "text": "composers",
+       "class_name": "android.widget.TextView"
+      },
+      "checkpoint": "E2",
+      "kind": "result"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Verify that the 'composers' chat is visible after closing the dialog.",
+    "type": "assert_visible",
+    "target": {
+     "text": "composers",
+     "class_name": "android.widget.TextView"
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   }
+  },
+  {
+   "step_no": 6,
+   "snapshot_ms": 891.3279579999909,
+   "screen_nodes": 106,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"done\":true}",
+      "seconds": 6.193098875000004,
+      "usage": {
+       "usage": {
+        "input_tokens": 26663,
+        "cached_input_tokens": 25518,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1,
+       "cumulative": {
+        "input_tokens": 145790,
+        "cached_input_tokens": 127688,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 341,
+        "reasoning_output_tokens": 73
+       },
+       "session_turn": 5
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": null,
+     "verdict": "done",
+     "diagnostic": null
+    }
+   ],
+   "accepted": null
+  }
+ ],
+ "seconds": 61.408410124999996,
+ "llm_calls": 6,
+ "repairs": 0,
+ "rejected": {
+  "invalid": 0,
+  "non_discriminating": 0,
+  "done_rejected": 0,
+  "parse_error": 0,
+  "value_changed": 0
+ }
+}

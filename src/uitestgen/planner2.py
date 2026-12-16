@@ -188,13 +188,30 @@ def _prompt(scenario: Scenario2, done_steps: List[Step], screen: str, feedback: 
     return "\n".join(parts)
 
 
+def _session_prompt(step_no: int, done_steps: List[Step], screen: str, feedback: List[str]) -> str:
+    """Follow-up message of a single-session generation (C2s): the IR guide and the scenario were
+    sent in the first message of the conversation and are not repeated."""
+    if feedback:
+        parts = ["Your previous answer for this step was rejected:"] + feedback + [
+            "", "The screen has not changed (see the last screen above)."]
+    else:
+        done = "\n".join("  {}. {}".format(i + 1, json.dumps(s.to_dict(), ensure_ascii=False))
+                         for i, s in enumerate(done_steps)) or "  (none yet)"
+        parts = ["The previous step was accepted and performed. Steps done so far:", done, "",
+                 "Current screen (same notation as before):", screen]
+    parts += ["", 'Answer {"step": {...}} with the next step, or {"done": true} when every checkpoint '
+              'has been asserted. ONE JSON object and nothing else.']
+    return "\n".join(parts)
+
+
 def generate2(device: Device, scenario: Scenario2, provider: str, method: str = "C2",
               require_coverage: bool = True, max_steps: int = 20, max_repairs: int = 3,
               max_calls: int = 60, time_limit_s: float = 1500, settle_s: float = 1.0,
               complete=None) -> GenerationResult2:
-    if method not in ("B2", "C2"):
+    if method not in ("B2", "C2", "C2s"):
         raise ValueError(method)
-    screen_checks = method == "C2"
+    screen_checks = method in ("C2", "C2s")
+    session = llm.Session(provider) if method == "C2s" and complete is None else None
     complete = complete or llm.complete
     start = time.perf_counter()
     package = scenario.package
@@ -231,7 +248,12 @@ def generate2(device: Device, scenario: Scenario2, provider: str, method: str = 
             if out_of_budget():
                 status = "budget_exceeded"
                 break
-            call = complete(provider, _prompt(scenario, done_steps, screen, feedback))
+            if session is not None and session.turns > 0:
+                call = session.send(_session_prompt(step_no, done_steps, screen, feedback))
+            elif session is not None:
+                call = session.send(_prompt(scenario, done_steps, screen, feedback))
+            else:
+                call = complete(provider, _prompt(scenario, done_steps, screen, feedback))
             calls += 1
             if attempt_no > 0:
                 repairs += 1
@@ -326,6 +348,8 @@ def generate2(device: Device, scenario: Scenario2, provider: str, method: str = 
     else:
         status = "budget_exceeded"
 
+    if session is not None:
+        session.close()
     ir = TestIR(scenario.scenario_id, package, done_steps, scenario.checkpoints)
     if status == "completed" and (ir.uncovered() if require_coverage else not any(s.is_assertion for s in done_steps)):
         status = "unresolved"
