@@ -52,6 +52,21 @@ class RepairTest(unittest.TestCase):
         self.assertTrue(repair.invariants_kept(a, b))
         self.assertFalse(repair.invariants_kept(a, c))
 
+    def test_unpaired_element_is_not_paired_and_map_has_no_entry(self):
+        # an element that moved far away is not paired, so no rename is derived for it
+        moved = [n if n.index != 2 else node(2, 1, "android.widget.TextView", "Close", bounds=(500, 500, 580, 530))
+                 for n in NEW]
+        pairs = repair.pair_nodes(OLD, moved, "p")
+        self.assertNotIn(2, pairs)
+        self.assertNotIn("CLOSE", repair.rename_map(OLD, moved, pairs))
+
+    def test_conflicting_renames_are_dropped(self):
+        old = [node(0, None, "android.widget.TextView", "A", bounds=(0, 0, 10, 10)),
+               node(1, None, "android.widget.TextView", "A", bounds=(0, 100, 10, 110))]
+        new = [node(0, None, "android.widget.TextView", "B", bounds=(0, 0, 10, 10)),
+               node(1, None, "android.widget.TextView", "C", bounds=(0, 100, 10, 110))]
+        self.assertEqual(repair.rename_map(old, new, repair.pair_nodes(old, new, "p")), {})
+
 
 if __name__ == "__main__":
     unittest.main()

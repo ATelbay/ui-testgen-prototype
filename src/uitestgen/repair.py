@@ -6,9 +6,11 @@ current screen; a step needs repair if its locator no longer satisfies the step 
 assertion became vacuous (it already holds on the screen before the preceding action, e.g. an
 ``assert_absent`` whose element was renamed). Repair is tried in two stages:
 
-* R-det (no model): the elements of the old and the new screen of the same step are paired by
-  package, class, clickable flag and position; labels that differ between paired elements form a
-  rename map, which is applied to the step's locator. The result is accepted only if it satisfies the
+* R-det (no model): the elements of the old and the new screen of the same step are paired by a
+  heuristic (same package, class and clickable flag, greedy by distance of the centres up to 120 px,
+  with a bonus for equal labels); labels that differ between paired elements form a rename map, which
+  is applied to the step's locator. The map may contain spurious entries (unrelated neighbours paired);
+  only entries that occur in the locator are used, and the result is accepted only if it satisfies the
   step type, is not vacuous and points to the element paired with the one the old locator found.
 * R-LLM (fallback): the model that generated the test proposes a new locator for the same step from
   the step sentence, the old locator, the diagnostic and the screen description, up to three
@@ -258,7 +260,8 @@ def repair(device: Device, ir: TestIR, old_snaps: Sequence[Snapshot], provider: 
                             if step.type == "assert_absent":
                                 old_m = [m for m in _matches(step.target, before_old.nodes, package)] if before_old else []
                                 new_m = _matches(cand.target, before_new.nodes, package) if before_new else []
-                                paired = bool(old_m) and sorted(pairs_before.get(m) for m in old_m) == sorted(new_m)
+                                mapped = [pairs_before.get(m) for m in old_m]
+                                paired = bool(old_m) and None not in mapped and sorted(mapped) == sorted(new_m)
                             else:
                                 old_m = _matches(step.target, old_nodes, package)
                                 paired = len(old_m) == 1 and pairs.get(old_m[0]) == matches[0]

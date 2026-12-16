@@ -28,6 +28,13 @@ def strict(e):
         r["outcome"] != "pass" and r["message"].startswith("java.lang.AssertionError") for r in e["defect_runs"]))
 
 
+def failure_in_check(message: str) -> bool:
+    """The failure happened inside an assertion helper of the harness (not inside click/replaceText)."""
+    frames = [l.strip() for l in message.splitlines() if "UiChecks." in l]
+    return bool(frames) and any(".assert" in f for f in frames[-1:] + frames[:1]) and not any(
+        f.split("UiChecks.")[1].startswith(("click", "replaceText")) for f in frames if "$" not in f.split("UiChecks.")[1][:12])
+
+
 def s_part(out: Path):
     runs = load(ROOT / "results" / "iter3" / "S" / "runs.jsonl")
     if not runs:
@@ -60,6 +67,7 @@ def s_part(out: Path):
                 "median_llm_calls": median(i["llm_calls"] for i in items),
                 "median_uncached": int(median(i["tokens_uncached"] for i in items)),
                 "median_input": int(median(i["tokens_input"] for i in items)),
+                "llm_calls_total": sum(i["llm_calls"] for i in items),
                 "median_output": int(median(i["tokens_output"] for i in items)),
             })
     write_csv(out / "S_summary.csv", summary)
@@ -92,12 +100,25 @@ def r_part(out: Path):
     rag = load(base / "repair_agent.jsonl")
     ver = {(e["kind"], e["run_id"]): e for e in load(base / "verify.jsonl")}
     res = {}
+    audit = {}
+    if (base / "audit.csv").exists():
+        import csv
+        with (base / "audit.csv").open(encoding="utf-8") as stream:
+            audit = {(r["kind"], r["run_id"]): r["verdict"] == "ok" for r in csv.DictReader(stream)}
+
+    def full_success(kind, run_id, v, extra=True):
+        """Protocol 3: 3/3 on the changed build, 3/3 assertion failures on changed+defect, blind audit ok
+        (and for IR repairs: only locators changed)."""
+        runs = v.get("defect_runs") or []
+        return (v.get("changed_passes") == 3 and len(runs) == 3 and bool(v.get("detected_by_assertion"))
+                and bool(audit.get((kind, run_id))) and bool(extra))
     if trig:
         res["trigger"] = {m: {"tests": sum(1 for t in trig if t["method"] == m),
                               "passes_3": sum(1 for t in trig if t["method"] == m and t["passes"] == 3),
                               "passes_1_2": sum(1 for t in trig if t["method"] == m and 0 < t["passes"] < 3),
                               "passes_0": sum(1 for t in trig if t["method"] == m and t["passes"] == 0)}
                           for m in ("A", "C2")}
+    res_ir_rows = []
     if rir:
         rows = []
         for e in rir:
@@ -110,8 +131,10 @@ def r_part(out: Path):
                          "tokens_uncached": tok["input"] - tok["cached"], "tokens_output": tok["output"],
                          "seconds": e.get("seconds"), "invariants_kept": e.get("invariants_kept"),
                          "changed_passes": v.get("changed_passes"), "detected_by_assertion": v.get("detected_by_assertion"),
-                         "success": v.get("success")})
+                         "audit_ok": audit.get(("ir", e["run_id"])),
+                         "success": full_success("ir", e["run_id"], v, e.get("invariants_kept"))})
         write_csv(out / "R_ir.csv", rows)
+        res_ir_rows = rows
         res["repair_ir"] = {"tests": len(rows), "repaired_or_unchanged": sum(r["status"] in ("repaired", "unchanged") for r in rows),
                             "without_model": sum(1 for r in rows if r["status"] in ("repaired", "unchanged") and r["llm_calls"] == 0),
                             "success": sum(1 for r in rows if r["success"]),
@@ -124,10 +147,16 @@ def r_part(out: Path):
             rows.append({"run_id": e["run_id"], "provider": e["provider"], "status": e["status"],
                          "seconds": e.get("seconds"), "tokens_uncached": tok["input"] - tok["cached"],
                          "tokens_output": tok["output"], "changed_passes": v.get("changed_passes"),
-                         "detected_by_assertion": v.get("detected_by_assertion"), "success": v.get("success")})
+                         "detected_by_assertion": v.get("detected_by_assertion"),
+                         "audit_ok": audit.get(("agent", e["run_id"])),
+                         "success": full_success("agent", e["run_id"], v) if e["status"] == "completed" else None})
         write_csv(out / "R_agent.csv", rows)
         res["repair_agent"] = {"sessions": len([r for r in rows if r["status"] != "not_broken"]),
                                "success": sum(1 for r in rows if r["success"])}
+        paired = {r["run_id"] for r in rows}
+        ir_rows = [r for r in res_ir_rows if r["run_id"] in paired] if res_ir_rows else []
+        res["paired_core"] = {"ir_success": sum(1 for r in ir_rows if r["success"]), "agent_success": res["repair_agent"]["success"],
+                              "tests": len(paired)}
     return res
 
 
