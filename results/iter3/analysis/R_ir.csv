@@ -1,0 +1,16 @@
+run_id,scenario,provider,status,triggered,methods,llm_calls,tokens_uncached,tokens_output,seconds,invariants_kept,changed_passes,detected_by_assertion,success
+jetchat_info__C2__claude__g1,jetchat_info,claude,repaired,absent absent,det det,0,0,0,14.5,True,3,True,True
+jetchat_info__C2__codex__g1,jetchat_info,codex,repaired,absent absent,det det,0,0,0,14.3,True,3,True,True
+jetchat_info__C2__agy__g1,jetchat_info,agy,repaired,absent absent,det det,0,0,0,14.5,True,3,True,True
+jetchat_send__C2__codex__g1,jetchat_send,codex,repaired,absent absent,det det,0,0,0,14.4,True,3,True,True
+jetchat_profile__C2__claude__g1,jetchat_profile,claude,repaired,absent,det,0,0,0,14.4,True,3,True,True
+jetchat_send__C2__agy__g1,jetchat_send,agy,repaired,absent,det,0,0,0,14.0,True,3,True,True
+jetchat_profile__C2__codex__g1,jetchat_profile,codex,repaired,absent,det,0,0,0,14.3,True,3,True,True
+jetchat_profile__C2__agy__g1,jetchat_profile,agy,repaired,absent,det,0,0,0,14.4,True,3,True,True
+jetchat_send__C2__claude__g1,jetchat_send,claude,repaired,absent,det,0,0,0,14.1,True,3,True,True
+reply_open_back__C2__codex__g1,reply_open_back,codex,repaired,absent vacuous,det det,0,0,0,14.4,True,3,True,True
+reply_open_back__C2__claude__g1,reply_open_back,claude,repaired,absent vacuous,det det,0,0,0,14.3,True,3,True,True
+reply_open_back__C2__agy__g1,reply_open_back,agy,repaired,absent vacuous,det det,0,0,0,14.4,True,3,True,True
+reply_search__C2__codex__g1,reply_search,codex,repaired,absent,det,0,0,0,16.8,True,3,True,True
+reply_search__C2__claude__g1,reply_search,claude,repaired,absent,det,0,0,0,16.6,True,3,True,True
+reply_search__C2__agy__g1,reply_search,agy,repaired,absent,det,0,0,0,17.1,True,3,True,True

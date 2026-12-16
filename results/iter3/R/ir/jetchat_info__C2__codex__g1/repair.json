@@ -1,0 +1,180 @@
+{
+ "status": "repaired",
+ "ir": {
+  "ir_version": 2,
+  "scenario_id": "jetchat_info",
+  "app": "com.example.compose.jetchat",
+  "checkpoints": [
+   {
+    "id": "E1",
+    "expected": "The dialog says 'Functionality not available 🙈'."
+   },
+   {
+    "id": "E2",
+    "expected": "After closing, the dialog is no longer shown and the chat 'composers' is visible."
+   }
+  ],
+  "steps": [
+   {
+    "say": "Open the channel information in the composers chat.",
+    "type": "tap",
+    "target": {
+     "class_name": "android.view.View",
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Channel info"
+     }
+    }
+   },
+   {
+    "say": "Verify that the channel information dialog says 'Functionality not available 🙈'.",
+    "type": "assert_visible",
+    "target": {
+     "text": "Functionality not available 🙈",
+     "class_name": "android.widget.TextView"
+    },
+    "checkpoint": "E1",
+    "kind": "result"
+   },
+   {
+    "say": "Close the channel information dialog.",
+    "type": "tap",
+    "target": {
+     "class_name": "android.view.View",
+     "clickable": true,
+     "has_descendant": {
+      "text": "Close",
+      "class_name": "android.widget.TextView"
+     }
+    }
+   },
+   {
+    "say": "Verify that the channel information dialog is no longer shown.",
+    "type": "assert_absent",
+    "target": {
+     "text": "Functionality not available 🙈",
+     "class_name": "android.widget.TextView"
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   },
+   {
+    "say": "Verify that the 'composers' chat is visible after closing the dialog.",
+    "type": "assert_visible",
+    "target": {
+     "text": "composers",
+     "class_name": "android.widget.TextView"
+    },
+    "checkpoint": "E2",
+    "kind": "invariant"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "index": 1,
+   "type": "tap",
+   "trigger": "absent",
+   "method": "det",
+   "old_target": {
+    "class_name": "android.view.View",
+    "clickable": true,
+    "has_descendant": {
+     "content_desc": "Information"
+    }
+   },
+   "new_target": {
+    "class_name": "android.view.View",
+    "clickable": true,
+    "has_descendant": {
+     "content_desc": "Channel info"
+    }
+   },
+   "rename_map": {
+    "Open navigation drawer": "Open menu",
+    "Information": "Channel info",
+    "Show Emoji selector": "Emoji keyboard",
+    "Send": "Send message"
+   },
+   "paired": true,
+   "llm_calls": 0,
+   "usage": [],
+   "attempts": []
+  },
+  {
+   "index": 2,
+   "type": "assert_visible",
+   "trigger": null,
+   "method": null,
+   "old_target": null,
+   "new_target": null,
+   "rename_map": {},
+   "paired": null,
+   "llm_calls": 0,
+   "usage": [],
+   "attempts": []
+  },
+  {
+   "index": 3,
+   "type": "tap",
+   "trigger": "absent",
+   "method": "det",
+   "old_target": {
+    "class_name": "android.view.View",
+    "clickable": true,
+    "has_descendant": {
+     "text": "CLOSE",
+     "class_name": "android.widget.TextView"
+    }
+   },
+   "new_target": {
+    "class_name": "android.view.View",
+    "clickable": true,
+    "has_descendant": {
+     "text": "Close",
+     "class_name": "android.widget.TextView"
+    }
+   },
+   "rename_map": {
+    "CLOSE": "Close",
+    "Open navigation drawer": "Open menu",
+    "Information": "Channel info",
+    "Show Emoji selector": "Emoji keyboard",
+    "Send": "Send message"
+   },
+   "paired": true,
+   "llm_calls": 0,
+   "usage": [],
+   "attempts": []
+  },
+  {
+   "index": 4,
+   "type": "assert_absent",
+   "trigger": null,
+   "method": null,
+   "old_target": null,
+   "new_target": null,
+   "rename_map": {},
+   "paired": null,
+   "llm_calls": 0,
+   "usage": [],
+   "attempts": []
+  },
+  {
+   "index": 5,
+   "type": "assert_visible",
+   "trigger": null,
+   "method": null,
+   "old_target": null,
+   "new_target": null,
+   "rename_map": {},
+   "paired": null,
+   "llm_calls": 0,
+   "usage": [],
+   "attempts": []
+  }
+ ],
+ "seconds": 14.33651741700001,
+ "llm_calls": 0,
+ "error": ""
+}
