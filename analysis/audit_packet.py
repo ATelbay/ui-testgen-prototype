@@ -24,13 +24,14 @@ def main(argv=None):
     parser.add_argument("--runs", type=Path, default=ROOT / "results" / "pilot" / "runs.jsonl")
     parser.add_argument("--out", type=Path, default=ROOT / "results" / "pilot" / "audit_packet.md")
     parser.add_argument("--seed", type=int, default=7)
+    parser.add_argument("--scenario-dir", type=Path, default=SCENARIOS)
     parser.add_argument("--blind", action="store_true",
                         help="neutral class name, no generator header comment, no generation status or run outcomes")
     args = parser.parse_args(argv)
     runs = [json.loads(l) for l in args.runs.read_text(encoding="utf-8").splitlines() if l.strip()]
     random.Random(args.seed).shuffle(runs)
     scenarios = {json.loads(p.read_text())["scenario_id"]: json.loads(p.read_text())
-                 for p in SCENARIOS.glob("*.json")}
+                 for p in args.scenario_dir.glob("*.json") if "scenario" in json.loads(p.read_text())}
     lines = ["# Audit packet", "",
              "For every generation decide: for each checkpoint, is it asserted on the intended element "
              "and screen (yes/no)? Is any forbidden simplification present? Are there taps by "
@@ -41,7 +42,7 @@ def main(argv=None):
         label = "G{:02d}".format(i)
         key[label] = run["run_id"]
         sc = scenarios[run["scenario_id"]]
-        cell = ROOT / "results" / "pilot" / "runs" / run["run_id"]
+        cell = args.runs.resolve().parent / "runs" / run["run_id"]
         sources = sorted(cell.glob("*.kt"))
         lines += ["## {} — scenario {}".format(label, sc["scenario_id"]), "",
                   "Scenario: " + sc["scenario"], "", "Checkpoints:"]
