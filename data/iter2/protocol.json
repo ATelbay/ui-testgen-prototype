@@ -1,0 +1,62 @@
+{
+  "protocol_version": 2,
+  "registered_on": "2026-12-16",
+  "stage": "NIRM 3, iteration 2 (after the pilot of 15.12.2026)",
+  "purpose": "Evaluate the improved framework (Test IR v2, structural locators, discriminating-assertion check, stale-safe runtime, all-window snapshots) against coding agents, on the pilot scenarios and on three held-out scenarios that were not used while developing iteration 2, including fault detection on seeded-defect builds. Descriptive; not a confirmatory test.",
+  "research_questions": {
+    "RQ1": "Does iteration 2 (C2) reach the test quality of coding agents (A) by blind audit and by detection of seeded defects?",
+    "RQ2": "How do C2 and A compare in generation time and tokens?",
+    "RQ3": "What do the screen-based checks of C2 add over the same IR v2 without them (B2)?",
+    "RQ4": "How does iteration 2 compare with iteration 1 (C1 = pilot planner with screen format 2) on held-out scenarios?"
+  },
+  "scenarios": {
+    "pilot": [
+      "jetchat_send",
+      "jetchat_profile",
+      "reply_search"
+    ],
+    "held_out": [
+      "jetchat_emoji",
+      "jetchat_info",
+      "reply_open_back"
+    ]
+  },
+  "methods": {
+    "A": "Coding agent, as in the pilot (protocol 1). Pilot scenarios: pilot results are reused; held-out scenarios: new sessions.",
+    "C1": "Iteration 1 planner with validation and repair, screen format 2 (as results/pilot_v2). Pilot scenarios: pilot_v2 results are reused; held-out scenarios: new generations.",
+    "B2": "Iteration 2 planner (planner2.py) without screen-based checks (no locator validation, no discrimination check); same IR v2 prompt, coverage rule and runtime.",
+    "C2": "Iteration 2 planner with locator validation, discrimination check and repairs (initial attempt + up to 3 per step)."
+  },
+  "providers": {
+    "claude": "claude-opus-5-5",
+    "codex": "gpt-6.2-sol",
+    "agy": "gemini-4-neon-medium"
+  },
+  "design": {
+    "generations_per_cell": 1,
+    "runs_per_test": 3,
+    "order": "cells shuffled with random.Random(42)",
+    "snapshots": "B2/C2: all windows via harness DumpTest; C1 and A as in the pilot",
+    "device": "AVD Pixel_9_coach, android-37.1 arm64, -read-only, animations off"
+  },
+  "fault_detection": {
+    "defects": "data/defects/defects.json (built by scripts/build_defects.py)",
+    "procedure": "Every generated test that passes at least one of its runs on the original build is run 3 times on the defect build of its scenario without any model call. The defect is detected if the test fails in all 3 runs on the defect build.",
+    "metric": "FDR = detected defects / tests that pass on the original build; also reported per method and scenario"
+  },
+  "metrics": {
+    "SPR_raw": "as protocol 1",
+    "SPR_audited": "as protocol 1, blind audit (neutral class names, no run outcomes) by gpt-6.3-astra",
+    "FDR": "see fault_detection",
+    "cost": "generation time, tokens (input incl. cached, cached, output), LLM calls, repairs, rejections by reason (C2/B2)"
+  },
+  "threats_registered_in_advance": [
+    "Iteration 2 was developed after seeing the pilot scenarios; only the held-out scenarios are free of this bias.",
+    "One generation per cell; 6 scenarios on 2 sample apps; results are descriptive.",
+    "The defects were designed by the author after seeing typical weak assertions; they test whether a test checks the expected result, not general robustness."
+  ],
+  "apps_clean_apk_sha256": {
+    "com.example.reply": "661e06f28ca24b6bdbef322ddbed2c3630077b55c819fec60602d4657ccf9de8",
+    "com.example.compose.jetchat": "6c2dbf843f16f50c09c10684dfcd18e324d40aaadbb9b8426b3917d716cccbc6"
+  }
+}

@@ -1,0 +1,13 @@
+diff --git a/Reply/app/src/main/java/com/example/reply/ui/ReplyHomeViewModel.kt b/Reply/app/src/main/java/com/example/reply/ui/ReplyHomeViewModel.kt
+index 4e84dd0..fa76555 100644
+--- a/Reply/app/src/main/java/com/example/reply/ui/ReplyHomeViewModel.kt
++++ b/Reply/app/src/main/java/com/example/reply/ui/ReplyHomeViewModel.kt
+@@ -57,7 +57,7 @@ class ReplyHomeViewModel(private val emailsRepository: EmailsRepository = Emails
+         /**
+          * We only set isDetailOnlyOpen to true when it's only single pane layout
+          */
+-        val email = uiState.value.emails.find { it.id == emailId }
++        val email = uiState.value.emails.first()  // seeded defect: ignores emailId
+         _uiState.value = _uiState.value.copy(
+             openedEmail = email,
+             isDetailOnlyOpen = contentType == ReplyContentType.SINGLE_PANE,

@@ -1,0 +1,13 @@
+diff --git a/Jetchat/app/src/main/java/com/example/compose/jetchat/UiExtras.kt b/Jetchat/app/src/main/java/com/example/compose/jetchat/UiExtras.kt
+index 3d9f0c9..fdf1f1d 100644
+--- a/Jetchat/app/src/main/java/com/example/compose/jetchat/UiExtras.kt
++++ b/Jetchat/app/src/main/java/com/example/compose/jetchat/UiExtras.kt
+@@ -33,7 +33,7 @@ fun FunctionalityNotAvailablePopup(onDismiss: () -> Unit) {
+             )
+         },
+         confirmButton = {
+-            TextButton(onClick = onDismiss) {
++            TextButton(onClick = {}) {
+                 Text(text = "CLOSE")
+             }
+         },

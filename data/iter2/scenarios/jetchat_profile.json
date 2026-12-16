@@ -1,0 +1,24 @@
+{
+  "scenario_id": "jetchat_profile",
+  "app": "Jetchat (android/compose-samples)",
+  "package": "com.example.compose.jetchat",
+  "scenario": "Open the navigation drawer and open the profile of Taylor Brooks from the 'Recent Profiles' section.",
+  "expected_results": [
+    "The profile shows the display name 'taylor'.",
+    "The profile shows the status 'Away'.",
+    "The profile shows the position 'Senior Android Dev at Openlane'."
+  ],
+  "checkpoints": [
+    {"id": "CP1", "expected": "Display name 'taylor'", "screen": "profile of Taylor Brooks",
+     "evidence": "assertion on the element with text 'taylor' on the profile screen"},
+    {"id": "CP2", "expected": "Status 'Away'", "screen": "profile of Taylor Brooks",
+     "evidence": "assertion on the element with text 'Away' on the profile screen"},
+    {"id": "CP3", "expected": "Position 'Senior Android Dev at Openlane'", "screen": "profile of Taylor Brooks",
+     "evidence": "assertion on the element with text 'Senior Android Dev at Openlane'"}
+  ],
+  "forbidden": [
+    "opening the profile from the conversation (author name or avatar) instead of the drawer",
+    "asserting only the name 'Taylor Brooks' instead of the listed fields",
+    "tapping by screen coordinates"
+  ]
+}

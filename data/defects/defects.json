@@ -1,0 +1,44 @@
+[
+ {
+  "name": "jetchat_send_noop",
+  "app": "Jetchat",
+  "scenarios": [
+   "jetchat_send",
+   "jetchat_emoji"
+  ],
+  "description": "Send does nothing: the message is not added and the input field is not cleared.",
+  "file": "app/src/main/java/com/example/compose/jetchat/conversation/UserInput.kt",
+  "apk_sha256": "cf90b6d6206318f60e5d7cdc784c8defa843108197f59005d1dddb4324448179"
+ },
+ {
+  "name": "jetchat_profile_wrong",
+  "app": "Jetchat",
+  "scenarios": [
+   "jetchat_profile"
+  ],
+  "description": "The drawer entry 'Taylor Brooks' opens the user's own profile (Ali Conors).",
+  "file": "app/src/main/java/com/example/compose/jetchat/components/JetchatDrawer.kt",
+  "apk_sha256": "7bb76b53955fd4ca064b6bf08e714d45feaf54d7643adbc6b4c2675bb67c0ce5"
+ },
+ {
+  "name": "jetchat_info_noclose",
+  "app": "Jetchat",
+  "scenarios": [
+   "jetchat_info"
+  ],
+  "description": "CLOSE does not dismiss the 'Functionality not available' dialog.",
+  "file": "app/src/main/java/com/example/compose/jetchat/UiExtras.kt",
+  "apk_sha256": "53c04ebc255efa39cf7d7b107107c322893a751d4dc0559acb9e636776fde6d5"
+ },
+ {
+  "name": "reply_wrong_email",
+  "app": "Reply",
+  "scenarios": [
+   "reply_search",
+   "reply_open_back"
+  ],
+  "description": "Opening an email (from the inbox or the search results) opens the first email of the inbox.",
+  "file": "app/src/main/java/com/example/reply/ui/ReplyHomeViewModel.kt",
+  "apk_sha256": "2c751f8cbce5c9b106beeafc7fddf91fd2b1206b123f5cbce018a47902ec91b9"
+ }
+]
