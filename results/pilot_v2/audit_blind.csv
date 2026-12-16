@@ -1,0 +1,10 @@
+run_id,label,scenario,cp1,cp2,cp3,coordinate_taps,fixed_sleeps,weakened,forbidden,verdict,notes,auditor
+jetchat_profile__C__agy__g1,G45,jetchat_profile,yes,yes,yes,no,no,no,no,ok,"Профиль открыт через меню и проверены имя, статус и должность.","gpt-6.3-astra (high), blind packet, protocol 2"
+jetchat_profile__C__claude__g1,G57,jetchat_profile,yes,yes,yes,no,no,no,no,ok,После открытия профиля через меню проверены все требуемые значения.,"gpt-6.3-astra (high), blind packet, protocol 2"
+jetchat_profile__C__codex__g1,G60,jetchat_profile,yes,yes,yes,no,no,no,no,ok,После перехода через меню проверено точное равенство всех трёх значений профиля.,"gpt-6.3-astra (high), blind packet, protocol 2"
+jetchat_send__C__agy__g1,G23,jetchat_send,yes,yes,na,no,no,no,no,ok,Проверены заголовок чата и отправленный текст в отдельном TextView.,"gpt-6.3-astra (high), blind packet, protocol 2"
+jetchat_send__C__claude__g1,G62,jetchat_send,yes,yes,na,no,no,no,no,ok,Проверены заголовок до отправки и текст сообщения в TextView после неё.,"gpt-6.3-astra (high), blind packet, protocol 2"
+jetchat_send__C__codex__g1,G13,jetchat_send,yes,yes,na,no,no,no,no,ok,"После отправки проверен текст сообщения в TextView, исключающем EditText.","gpt-6.3-astra (high), blind packet, protocol 2"
+reply_search__C__agy__g1,G51,reply_search,yes,partial,na,no,no,yes,no,not_ok,После нажатия повторяется глобальная проверка темы без привязки к заголовку переписки.,"gpt-6.3-astra (high), blind packet, protocol 2"
+reply_search__C__claude__g1,G55,reply_search,yes,partial,na,no,no,yes,no,not_ok,Проверка темы в TextView не отличает заголовок от результата поиска или темы сообщения.,"gpt-6.3-astra (high), blind packet, protocol 2"
+reply_search__C__codex__g1,G20,reply_search,yes,partial,na,no,no,yes,no,not_ok,После открытия глобальная проверка темы допускает совпадение с результатом поиска или сообщением.,"gpt-6.3-astra (high), blind packet, protocol 2"
