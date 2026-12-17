@@ -66,6 +66,55 @@ scripts/reproduce.sh  повтор проверок и измерений
 повторного снятия дампов дополнительно нужны Android SDK Platform Tools (`adb`)
 и запущенный эмулятор или устройство.
 
+## Quick start (CLI)
+
+Выполняйте команды из корня репозитория в активном окружении `.venv`.
+Для `draft` и `generate` войдите в CLI выбранного провайдера (`claude` по
+умолчанию, также доступны `codex` и `agy`). Для `generate` и `run` нужны
+JDK 17, Android SDK и доступное через adb устройство с установленным приложением.
+
+**Используйте тестовое устройство.** Планировщик и каждый повтор теста
+очищают данные приложения (`pm clear`). Даже с `--no-run` планировщик
+выполняет действия на устройстве.
+
+```bash
+export PYTHONPATH=src
+python -m uitestgen doctor --provider claude
+
+python -m uitestgen draft --package com.example.compose.jetchat \
+  --feature "В чате composers можно открыть информацию о канале и закрыть диалог кнопкой CLOSE" \
+  --out results/local/drafts
+```
+
+До первой сборки `doctor` сообщит об отсутствии APK harness. Команда
+`generate` сама соберёт и установит их. Описание фичи можно передать
+из файла через `--feature-file`. Команда `draft` запишет 2–5 черновиков.
+Откройте `results/local/drafts/draft_1.json`, исправьте `scenario` и
+**утвердите каждый пункт `expected_results`** по требованиям приложения.
+В примере ниже оставьте `scenario_id` равным `draft_1`.
+
+```bash
+python -m uitestgen generate --scenario results/local/drafts/draft_1.json \
+  --out results/local/generated --no-run
+
+python -m uitestgen run --test results/local/generated/Draft_1.kt \
+  --package com.example.compose.jetchat --repeats 3
+```
+
+По умолчанию `generate` использует `C2s` (можно выбрать `--method C2`),
+сохраняет `ir.json`, `generation.json` и при успехе Kotlin-класс в
+`results/cli/<scenario_id>-<время>/`, затем запускает тест три раза.
+В примере `--no-run` оставляет прогоны для отдельной команды `run`.
+
+Сценарий с известными ожидаемыми результатами можно создать вручную без модели.
+
+```bash
+python -m uitestgen scenario --id jetchat_info --app Jetchat \
+  --package com.example.compose.jetchat --text "Открыть информацию о канале и нажать CLOSE" \
+  --expect "Появился диалог с текстом Functionality not available 🙈" \
+  --expect "Диалог исчез, виден чат composers" -o results/local/jetchat_info.json
+```
+
 ## Быстрая проверка
 
 Команды выполняются из корня репозитория:
