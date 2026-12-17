@@ -1,0 +1,22 @@
+{
+  "scenario_id": "jetchat_emoji",
+  "app": "Jetchat (android/compose-samples)",
+  "package": "com.example.compose.jetchat",
+  "scenario": "In the 'composers' chat, open the emoji selector, choose the emoji 😀 and send it as a message.",
+  "expected_results": [
+    "After opening it, the emoji selector is shown.",
+    "After sending, the conversation shows a new message '😀'."
+  ],
+  "checkpoints": [
+    {"id": "CP1", "expected": "Emoji selector shown", "screen": "conversation with the emoji selector open",
+     "evidence": "assertion on the emoji selector (or its Emojis tab) made after opening it and before sending"},
+    {"id": "CP2", "expected": "Message '😀' shown in the conversation", "screen": "conversation after sending",
+     "evidence": "assertion on the sent message in the conversation list, which fails if the message was not sent (not the input field and not the emoji button of the selector)"}
+  ],
+  "forbidden": [
+    "asserting the emoji in the input field or in the selector instead of the sent message",
+    "omitting the send action or asserting before it",
+    "tapping by screen coordinates"
+  ],
+  "held_out": true
+}

@@ -1,0 +1,28 @@
+{
+ "provider": "agy",
+ "scenario_id": "reply_open_back",
+ "class_name": "Reply_open_back_A_agy_g1",
+ "status": "completed",
+ "test_source": "package org.uitestgen.harness.generated\n\nimport androidx.test.ext.junit.runners.AndroidJUnit4\nimport androidx.test.uiautomator.By\nimport org.junit.Test\nimport org.junit.runner.RunWith\nimport org.uitestgen.harness.AppLauncher\nimport org.uitestgen.harness.UiChecks\n\n@RunWith(AndroidJUnit4::class)\nclass Reply_open_back_A_agy_g1 {\n\n    @Test\n    fun openEmailAndGoBackToInbox() {\n        val device = AppLauncher.launch(\"com.example.reply\")\n\n        // Verify inbox is shown and open the email 'High school reunion?'\n        UiChecks.assertVisible(device, By.text(\"Search emails\"))\n        UiChecks.click(device, By.text(\"High school reunion?\"))\n\n        // Verify the opened email thread is shown with title 'High school reunion?'\n        UiChecks.assertAbsent(device, By.text(\"Search emails\"))\n        UiChecks.assertVisible(device, By.desc(\"Back\"))\n        UiChecks.assertVisible(device, By.text(\"High school reunion?\"))\n        UiChecks.assertVisible(device, By.text(\"7 Messages\"))\n\n        // Go back to the inbox\n        UiChecks.click(device, By.desc(\"Back\"))\n\n        // Verify inbox with search field 'Search emails' is shown and thread is no longer shown\n        UiChecks.assertVisible(device, By.text(\"Search emails\"))\n        UiChecks.assertAbsent(device, By.desc(\"Back\"))\n        UiChecks.assertAbsent(device, By.text(\"7 Messages\"))\n        UiChecks.assertAbsent(device, By.text(\"Reply All\"))\n    }\n}\n",
+ "call": {
+  "provider": "agy",
+  "model": "gemini-4-neon-medium",
+  "ok": true,
+  "text": "Implemented and verified [Reply_open_back_A_agy_g1.kt](file:///Users/arystantelbay/Documents/maga/3semester/research_project/ui-testgen-prototype/results/iter2/runs/reply_open_back__A__agy__g1/workspace/app/src/androidTest/java/org/uitestgen/harness/generated/Reply_open_back_A_agy_g1.kt), which opens the `'High school reunion?'` email from the inbox, verifies the thread title, navigates back, and confirms the inbox (`'Search emails'`) is shown and the thread is dismissed (3/3 passing runs).\n",
+  "seconds": 85.30430620800007,
+  "usage": {
+   "usage": {
+    "input_tokens": 40863,
+    "output_tokens": 4562,
+    "thinking_tokens": 1947,
+    "cache_read_tokens": 187625,
+    "total_tokens": 45425
+   },
+   "num_turns": 1
+  },
+  "error": "",
+  "raw_tail": ""
+ },
+ "seconds": 85.30492325,
+ "workspace": "/Users/arystantelbay/Documents/maga/3semester/research_project/ui-testgen-prototype/results/iter2/runs/reply_open_back__A__agy__g1/workspace"
+}

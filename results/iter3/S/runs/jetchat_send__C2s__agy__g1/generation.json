@@ -1,0 +1,355 @@
+{
+ "method": "C2s",
+ "provider": "agy",
+ "scenario_id": "jetchat_send",
+ "status": "completed",
+ "ir": {
+  "ir_version": 2,
+  "scenario_id": "jetchat_send",
+  "app": "com.example.compose.jetchat",
+  "checkpoints": [
+   {
+    "id": "E1",
+    "expected": "The chat 'composers' is open before the message is sent."
+   },
+   {
+    "id": "E2",
+    "expected": "After sending, the conversation shows the message 'Hello from the pilot'."
+   }
+  ],
+  "steps": [
+   {
+    "say": "Verify the 'composers' chat is open",
+    "type": "assert_visible",
+    "target": {
+     "text": "composers"
+    },
+    "checkpoint": "E1",
+    "kind": "invariant"
+   },
+   {
+    "say": "Type 'Hello from the pilot' into the message field",
+    "type": "replace_text",
+    "target": {
+     "class_name": "android.widget.EditText",
+     "has_descendant": {
+      "content_desc": "Text input"
+     }
+    },
+    "value": "Hello from the pilot"
+   },
+   {
+    "say": "Tap the Send button",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Send"
+     }
+    }
+   },
+   {
+    "say": "Verify the conversation shows the message 'Hello from the pilot'",
+    "type": "assert_visible",
+    "target": {
+     "text": "Hello from the pilot",
+     "class_name": "android.widget.TextView"
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "step_no": 1,
+   "snapshot_ms": 901.4072499999202,
+   "screen_nodes": 106,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Verify the 'composers' chat is open\", \"type\": \"assert_visible\", \"target\": {\"text\": \"composers\"}, \"checkpoint\": \"E1\", \"kind\": \"invariant\"}}\n",
+      "seconds": 10.674002416999883,
+      "usage": {
+       "usage": {
+        "input_tokens": 10872,
+        "output_tokens": 789,
+        "thinking_tokens": 740,
+        "cache_read_tokens": 0,
+        "total_tokens": 11661
+       },
+       "num_turns": 1,
+       "cumulative": {
+        "input_tokens": 10872,
+        "output_tokens": 789,
+        "thinking_tokens": 740,
+        "cache_read_tokens": 0,
+        "total_tokens": 11661
+       },
+       "session_turn": 0
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify the 'composers' chat is open",
+      "type": "assert_visible",
+      "target": {
+       "text": "composers"
+      },
+      "checkpoint": "E1",
+      "kind": "invariant"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Verify the 'composers' chat is open",
+    "type": "assert_visible",
+    "target": {
+     "text": "composers"
+    },
+    "checkpoint": "E1",
+    "kind": "invariant"
+   }
+  },
+  {
+   "step_no": 2,
+   "snapshot_ms": 834.7007910001594,
+   "screen_nodes": 106,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Type 'Hello from the pilot' into the message field\", \"type\": \"replace_text\", \"target\": {\"class_name\": \"android.widget.EditText\", \"has_descendant\": {\"content_desc\": \"Text input\"}}, \"value\": \"Hello from the pilot\"}}\n",
+      "seconds": 8.427513291999958,
+      "usage": {
+       "usage": {
+        "input_tokens": 2049,
+        "output_tokens": 555,
+        "thinking_tokens": 487,
+        "cache_read_tokens": 10873,
+        "total_tokens": 2604
+       },
+       "num_turns": 2,
+       "cumulative": {
+        "input_tokens": 12921,
+        "output_tokens": 1344,
+        "thinking_tokens": 1227,
+        "cache_read_tokens": 10873,
+        "total_tokens": 14265
+       },
+       "session_turn": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Type 'Hello from the pilot' into the message field",
+      "type": "replace_text",
+      "target": {
+       "class_name": "android.widget.EditText",
+       "has_descendant": {
+        "content_desc": "Text input"
+       }
+      },
+      "value": "Hello from the pilot"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Type 'Hello from the pilot' into the message field",
+    "type": "replace_text",
+    "target": {
+     "class_name": "android.widget.EditText",
+     "has_descendant": {
+      "content_desc": "Text input"
+     }
+    },
+    "value": "Hello from the pilot"
+   }
+  },
+  {
+   "step_no": 3,
+   "snapshot_ms": 909.0806669998983,
+   "screen_nodes": 239,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Tap the Send button\", \"type\": \"tap\", \"target\": {\"clickable\": true, \"has_descendant\": {\"content_desc\": \"Send\"}}}}\n\n",
+      "seconds": 7.73986641700003,
+      "usage": {
+       "usage": {
+        "input_tokens": 3019,
+        "output_tokens": 335,
+        "thinking_tokens": 289,
+        "cache_read_tokens": 11662,
+        "total_tokens": 3354
+       },
+       "num_turns": 3,
+       "cumulative": {
+        "input_tokens": 15940,
+        "output_tokens": 1679,
+        "thinking_tokens": 1516,
+        "cache_read_tokens": 22535,
+        "total_tokens": 17619
+       },
+       "session_turn": 2
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Tap the Send button",
+      "type": "tap",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "content_desc": "Send"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Tap the Send button",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Send"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 4,
+   "snapshot_ms": 896.8695000000935,
+   "screen_nodes": 241,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Verify the conversation shows the message 'Hello from the pilot'\", \"type\": \"assert_visible\", \"target\": {\"class_name\": \"android.widget.TextView\", \"text\": \"Hello from the pilot\"}, \"checkpoint\": \"E2\", \"kind\": \"result\"}}\n",
+      "seconds": 10.608236083000065,
+      "usage": {
+       "usage": {
+        "input_tokens": 2761,
+        "output_tokens": 642,
+        "thinking_tokens": 576,
+        "cache_read_tokens": 13478,
+        "total_tokens": 3403
+       },
+       "num_turns": 4,
+       "cumulative": {
+        "input_tokens": 18701,
+        "output_tokens": 2321,
+        "thinking_tokens": 2092,
+        "cache_read_tokens": 36013,
+        "total_tokens": 21022
+       },
+       "session_turn": 3
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify the conversation shows the message 'Hello from the pilot'",
+      "type": "assert_visible",
+      "target": {
+       "text": "Hello from the pilot",
+       "class_name": "android.widget.TextView"
+      },
+      "checkpoint": "E2",
+      "kind": "result"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Verify the conversation shows the message 'Hello from the pilot'",
+    "type": "assert_visible",
+    "target": {
+     "text": "Hello from the pilot",
+     "class_name": "android.widget.TextView"
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   }
+  },
+  {
+   "step_no": 5,
+   "snapshot_ms": 938.6697920001552,
+   "screen_nodes": 241,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"done\": true}\n",
+      "seconds": 6.549775416999864,
+      "usage": {
+       "usage": {
+        "input_tokens": 3159,
+        "output_tokens": 125,
+        "thinking_tokens": 119,
+        "cache_read_tokens": 15014,
+        "total_tokens": 3284
+       },
+       "num_turns": 5,
+       "cumulative": {
+        "input_tokens": 21860,
+        "output_tokens": 2446,
+        "thinking_tokens": 2211,
+        "cache_read_tokens": 51027,
+        "total_tokens": 24306
+       },
+       "session_turn": 4
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": null,
+     "verdict": "done",
+     "diagnostic": null
+    }
+   ],
+   "accepted": null
+  }
+ ],
+ "seconds": 59.0571547080001,
+ "llm_calls": 5,
+ "repairs": 0,
+ "rejected": {
+  "invalid": 0,
+  "non_discriminating": 0,
+  "done_rejected": 0,
+  "parse_error": 0,
+  "value_changed": 0
+ }
+}

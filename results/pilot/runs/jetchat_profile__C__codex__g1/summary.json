@@ -1,0 +1,100 @@
+{
+ "run_id": "jetchat_profile__C__codex__g1",
+ "scenario_id": "jetchat_profile",
+ "package": "com.example.compose.jetchat",
+ "method": "C",
+ "provider": "codex",
+ "model": "gpt-6.2-sol",
+ "generation_status": "completed",
+ "generation": {
+  "seconds": 75.118618083,
+  "llm_calls": 6,
+  "repairs": 0,
+  "usage": [
+   {
+    "usage": {
+     "input_tokens": 21489,
+     "cached_input_tokens": 19584,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 37,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 21263,
+     "cached_input_tokens": 13696,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 44,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 21287,
+     "cached_input_tokens": 19584,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 38,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 21332,
+     "cached_input_tokens": 19584,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 34,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 21367,
+     "cached_input_tokens": 13696,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 49,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 21419,
+     "cached_input_tokens": 19584,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 9,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   }
+  ],
+  "error": ""
+ },
+ "build_ok": true,
+ "build_seconds": 0.770990582999957,
+ "runs": [
+  {
+   "outcome": "pass",
+   "seconds": 3.819512042000042,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 4.417085999999927,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 4.649090708000131,
+   "message": ""
+  }
+ ],
+ "repeats_planned": 3,
+ "started_utc": "2026-12-15T08:26:46+00:00",
+ "finished_utc": "2026-12-15T08:28:15+00:00",
+ "code_commit": "163c1d5-dirty"
+}

@@ -1,0 +1,113 @@
+{
+ "run_id": "jetchat_info__A__claude__g1",
+ "scenario_id": "jetchat_info",
+ "package": "com.example.compose.jetchat",
+ "method": "A",
+ "provider": "claude",
+ "model": "claude-opus-5-5",
+ "generation_status": "completed",
+ "generation": {
+  "seconds": 51.245782167000016,
+  "llm_calls": 1,
+  "repairs": null,
+  "usage": [
+   {
+    "usage": {
+     "input_tokens": 10,
+     "cache_creation_input_tokens": 11968,
+     "cache_read_input_tokens": 163483,
+     "output_tokens": 2090,
+     "output_tokens_details": {
+      "thinking_tokens": 84
+     },
+     "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+     },
+     "service_tier": "standard",
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 11968,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "inference_geo": "global",
+     "iterations": [
+      {
+       "input_tokens": 2,
+       "output_tokens": 128,
+       "cache_read_input_tokens": 36316,
+       "cache_creation_input_tokens": 184,
+       "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 184
+       },
+       "type": "message"
+      }
+     ],
+     "speed": "standard",
+     "fallback_credit": null
+    },
+    "modelUsage": {
+     "claude-haiku-5-5": {
+      "inputTokens": 1868,
+      "outputTokens": 32,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 0,
+      "webSearchRequests": 0,
+      "costUSD": 0.00020280000000000002,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 0,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 0,
+      "canonicalModel": "claude-haiku-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+     },
+     "claude-opus-5-5": {
+      "inputTokens": 10,
+      "outputTokens": 2090,
+      "cacheReadInputTokens": 163483,
+      "cacheCreationInputTokens": 11968,
+      "webSearchRequests": 0,
+      "costUSD": 0.1702806,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 84,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 11968,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+     }
+    },
+    "num_turns": 5,
+    "total_cost_usd": 0.1704834
+   }
+  ],
+  "error": "success"
+ },
+ "build_ok": true,
+ "build_seconds": 0.8580367499999966,
+ "runs": [
+  {
+   "outcome": "pass",
+   "seconds": 5.037210875000028,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 5.0420659579999665,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 5.641614957999991,
+   "message": ""
+  }
+ ],
+ "repeats_planned": 3,
+ "started_utc": "2026-12-16T10:54:53+00:00",
+ "finished_utc": "2026-12-16T10:56:02+00:00",
+ "code_commit": "25ac6c5",
+ "screen_format": null
+}

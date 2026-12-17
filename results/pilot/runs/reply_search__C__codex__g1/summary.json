@@ -1,0 +1,110 @@
+{
+ "run_id": "reply_search__C__codex__g1",
+ "scenario_id": "reply_search",
+ "package": "com.example.reply",
+ "method": "C",
+ "provider": "codex",
+ "model": "gpt-6.2-sol",
+ "generation_status": "completed",
+ "generation": {
+  "seconds": 92.04215991599995,
+  "llm_calls": 7,
+  "repairs": 0,
+  "usage": [
+   {
+    "usage": {
+     "input_tokens": 21600,
+     "cached_input_tokens": 7296,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 144,
+     "reasoning_output_tokens": 97
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 21175,
+     "cached_input_tokens": 19584,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 68,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 21256,
+     "cached_input_tokens": 13696,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 151,
+     "reasoning_output_tokens": 109
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 21304,
+     "cached_input_tokens": 19584,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 42,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 21350,
+     "cached_input_tokens": 13696,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 46,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 21660,
+     "cached_input_tokens": 13696,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 42,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 21709,
+     "cached_input_tokens": 13696,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 9,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   }
+  ],
+  "error": ""
+ },
+ "build_ok": true,
+ "build_seconds": 0.8954982080001628,
+ "runs": [
+  {
+   "outcome": "pass",
+   "seconds": 6.479281791999938,
+   "message": ""
+  },
+  {
+   "outcome": "fail",
+   "seconds": 5.268851041000062,
+   "message": "java.lang.AssertionError: expected exactly one match for BySelector [TEXT='\\QBonjour from Paris\\E'] expected:<1> but was:<2>\n\tat org.junit.Assert.fail(Assert.java:89)\n\tat org.junit.Assert.failNotEquals(Assert.java:835)\n\tat org.junit.Assert.assertEquals(Assert.java:120)\n\tat org.uitestgen.harness.UiChecks.one(UiChecks.kt:20)\n\tat org.uitestgen.harness.UiChecks.assertText(UiChecks.kt:30)\n\tat org.uitestgen.harness.UiChecks.assertText$default(UiChecks.kt:29)\n\tat org.uitestgen.harness.generated.Reply_search_C_codex_g1.scenario(Reply_search_C_codex_g1.kt:32)"
+  },
+  {
+   "outcome": "pass",
+   "seconds": 5.146413707999955,
+   "message": ""
+  }
+ ],
+ "repeats_planned": 3,
+ "started_utc": "2026-12-15T08:23:21+00:00",
+ "finished_utc": "2026-12-15T08:25:11+00:00",
+ "code_commit": "163c1d5-dirty"
+}

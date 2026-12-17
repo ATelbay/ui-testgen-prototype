@@ -1,0 +1,28 @@
+{
+ "provider": "codex",
+ "scenario_id": "jetchat_send",
+ "class_name": "Jetchat_send_A_codex_g1",
+ "status": "completed",
+ "test_source": "package org.uitestgen.harness.generated\n\nimport androidx.test.ext.junit.runners.AndroidJUnit4\nimport androidx.test.uiautomator.By\nimport org.junit.Assert.assertFalse\nimport org.junit.Test\nimport org.junit.runner.RunWith\nimport org.uitestgen.harness.AppLauncher\nimport org.uitestgen.harness.UiChecks\n\n@RunWith(AndroidJUnit4::class)\nclass Jetchat_send_A_codex_g1 {\n    @Test\n    fun sendsMessageInComposersChat() {\n        val packageName = \"com.example.compose.jetchat\"\n        val message = \"Hello from the pilot\"\n        val device = AppLauncher.launch(packageName)\n\n        val chatTitle = By.pkg(packageName).text(\"composers\")\n            .hasParent(By.hasChild(By.desc(\"Open navigation drawer\")))\n        UiChecks.assertVisible(device, chatTitle)\n\n        val conversationMessage = By.pkg(packageName)\n            .clazz(\"android.widget.TextView\").text(message)\n        assertFalse(\"The message is already in the conversation\", device.hasObject(conversationMessage))\n\n        val messageField = By.pkg(packageName).clazz(\"android.widget.EditText\")\n            .hasChild(By.desc(\"Text input\"))\n        UiChecks.one(device, messageField).text = message\n\n        val sendButton = By.pkg(packageName).clickable(true).enabled(true)\n            .hasChild(By.desc(\"Send\"))\n        UiChecks.one(device, sendButton).click()\n\n        UiChecks.assertVisible(device, conversationMessage)\n    }\n}\n",
+ "call": {
+  "provider": "codex",
+  "model": "gpt-6.2-sol",
+  "ok": true,
+  "text": "Added [Jetchat_send_A_codex_g1.kt](/Users/arystantelbay/Documents/maga/3semester/research_project/ui-testgen-prototype/results/pilot/runs/jetchat_send__A__codex__g1/workspace/app/src/androidTest/java/org/uitestgen/harness/generated/Jetchat_send_A_codex_g1.kt). It verifies `composers` is open before sending and “Hello from the pilot” appears afterward. All three clean-state emulator runs passed.",
+  "seconds": 112.68867208299991,
+  "usage": {
+   "usage": {
+    "input_tokens": 482141,
+    "cached_input_tokens": 460490,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 2932,
+    "reasoning_output_tokens": 386
+   },
+   "turns": 1
+  },
+  "error": "",
+  "raw_tail": ""
+ },
+ "seconds": 112.69041533299992,
+ "workspace": "/Users/arystantelbay/Documents/maga/3semester/research_project/ui-testgen-prototype/results/pilot/runs/jetchat_send__A__codex__g1/workspace"
+}

@@ -1,0 +1,339 @@
+{
+ "method": "C",
+ "provider": "codex",
+ "scenario_id": "jetchat_emoji",
+ "status": "completed",
+ "ir": {
+  "ir_version": 1,
+  "scenario_id": "jetchat_emoji",
+  "app": "com.example.compose.jetchat",
+  "steps": [
+   {
+    "say": "In the 'composers' chat, open the emoji selector.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Show Emoji selector"
+     }
+    }
+   },
+   {
+    "say": "After opening it, the emoji selector is shown.",
+    "type": "assert_visible",
+    "target": {
+     "content_desc": "Emoji selector"
+    }
+   },
+   {
+    "say": "Choose the emoji 😀.",
+    "type": "tap",
+    "target": {
+     "text": "😀",
+     "clickable": true
+    }
+   },
+   {
+    "say": "Send 😀 as a message.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Send"
+     }
+    }
+   },
+   {
+    "say": "After sending, the conversation shows a new message '😀'.",
+    "type": "assert_visible",
+    "target": {
+     "text": "😀",
+     "class_name": "android.widget.TextView"
+    }
+   }
+  ]
+ },
+ "steps": [
+  {
+   "step_no": 1,
+   "snapshot_ms": 2088.9621249999946,
+   "screen_nodes": 75,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"In the 'composers' chat, open the emoji selector.\",\"type\":\"tap\",\"target\":{\"clickable\":true,\"has_descendant\":{\"content_desc\":\"Show Emoji selector\"}}}}",
+      "seconds": 7.836175832999999,
+      "usage": {
+       "usage": {
+        "input_tokens": 22655,
+        "cached_input_tokens": 13952,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 46,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "In the 'composers' chat, open the emoji selector.",
+      "type": "tap",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "content_desc": "Show Emoji selector"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "In the 'composers' chat, open the emoji selector.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Show Emoji selector"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 2,
+   "snapshot_ms": 2004.409833000011,
+   "screen_nodes": 120,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"After opening it, the emoji selector is shown.\",\"type\":\"assert_visible\",\"target\":{\"content_desc\":\"Emoji selector\"}}}",
+      "seconds": 6.182472125000004,
+      "usage": {
+       "usage": {
+        "input_tokens": 23496,
+        "cached_input_tokens": 13952,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 33,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "After opening it, the emoji selector is shown.",
+      "type": "assert_visible",
+      "target": {
+       "content_desc": "Emoji selector"
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "After opening it, the emoji selector is shown.",
+    "type": "assert_visible",
+    "target": {
+     "content_desc": "Emoji selector"
+    }
+   }
+  },
+  {
+   "step_no": 3,
+   "snapshot_ms": 2041.9700420000026,
+   "screen_nodes": 120,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Choose the emoji 😀.\",\"type\":\"tap\",\"target\":{\"text\":\"😀\",\"clickable\":true}}}",
+      "seconds": 6.856682707999994,
+      "usage": {
+       "usage": {
+        "input_tokens": 20540,
+        "cached_input_tokens": 13952,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 30,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Choose the emoji 😀.",
+      "type": "tap",
+      "target": {
+       "text": "😀",
+       "clickable": true
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Choose the emoji 😀.",
+    "type": "tap",
+    "target": {
+     "text": "😀",
+     "clickable": true
+    }
+   }
+  },
+  {
+   "step_no": 4,
+   "snapshot_ms": 2082.9352499999914,
+   "screen_nodes": 119,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Send 😀 as a message.\",\"type\":\"tap\",\"target\":{\"clickable\":true,\"has_descendant\":{\"content_desc\":\"Send\"}}}}",
+      "seconds": 6.326527916999964,
+      "usage": {
+       "usage": {
+        "input_tokens": 23552,
+        "cached_input_tokens": 20608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 36,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Send 😀 as a message.",
+      "type": "tap",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "content_desc": "Send"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Send 😀 as a message.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Send"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 5,
+   "snapshot_ms": 2014.886792000027,
+   "screen_nodes": 76,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"After sending, the conversation shows a new message '😀'.\",\"type\":\"assert_visible\",\"target\":{\"text\":\"😀\",\"class_name\":\"android.widget.TextView\"}}}",
+      "seconds": 6.647141207999994,
+      "usage": {
+       "usage": {
+        "input_tokens": 22833,
+        "cached_input_tokens": 20608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 42,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "After sending, the conversation shows a new message '😀'.",
+      "type": "assert_visible",
+      "target": {
+       "text": "😀",
+       "class_name": "android.widget.TextView"
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "After sending, the conversation shows a new message '😀'.",
+    "type": "assert_visible",
+    "target": {
+     "text": "😀",
+     "class_name": "android.widget.TextView"
+    }
+   }
+  },
+  {
+   "step_no": 6,
+   "snapshot_ms": 2034.2427500000326,
+   "screen_nodes": 76,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"done\":true}",
+      "seconds": 6.157600584000022,
+      "usage": {
+       "usage": {
+        "input_tokens": 22877,
+        "cached_input_tokens": 20608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": null,
+     "verdict": "done",
+     "diagnostic": null
+    }
+   ],
+   "accepted": null
+  }
+ ],
+ "seconds": 63.429627874999994,
+ "llm_calls": 6,
+ "repairs": 0
+}

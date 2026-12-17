@@ -8,22 +8,47 @@ Project, автор — Тельбай Арыстан (7M06101 Software Engineer
 
 ## Состояние
 
-Реализован первый модуль будущего фреймворка — проверка локаторов
-(Selector Validator) по дампу UIAutomator:
+Реализована минимальная рабочая цепочка фреймворка (НИРМ 3, декабрь 2026):
+сценарий на естественном языке → пошаговое планирование моделью в Test IR →
+проверка каждого локатора по снимку текущего экрана с исправлением по
+диагностике → класс UIAutomator → сборка и запуск против установленного приложения.
 
-- `src/uitestgen/snapshot.py` — разбор XML-дампа в плоский список элементов;
-- `src/uitestgen/validator.py` — проверка локатора: элемент найден
-  однозначно (`found`), найдено несколько элементов (`ambiguous`) или ни одного (`absent`).
-  Две реализации: `NaiveValidator` (полный обход дерева) и `IndexedValidator` (хеш-индексы);
-- `src/uitestgen/workload.py` — детерминированная нагрузка для бенчмарка.
+- `src/uitestgen/snapshot.py`, `validator.py` — разбор дампа UIAutomator и проверка
+  локатора (`found` / `ambiguous` / `absent`), реализации `naive` и `indexed`;
+- `locator.py` — локаторы Test IR с якорем по метке (`clickable` + `has_descendant`,
+  семантика UIAutomator `hasDescendant`) и диагностика для исправления;
+- `ir.py` — Test IR v1 (`tap`, `replace_text`, `assert_visible`, `assert_text`, `back`);
+- `emit_uiautomator.py` — генерация класса Kotlin UIAutomator (ровно одно совпадение на поиск);
+- `device.py`, `runner.py` — adb, сборка и запуск тестов в `harness/`;
+- `planner.py` — пошаговый планировщик методов B (без проверки) и C (с проверкой);
+- `llm.py`, `agent.py` — модели через CLI (Claude Code, Codex, agy) и метод A (кодинг-агент).
 
-Генерация Test IR, обращения к LLM и раннеры (Compose UI Test, UIAutomator)
-ещё не реализованы. Их планируется добавить в следующих версиях.
+Не реализованы генератор Compose UI Test, реляционные локаторы, прокрутка и
+снятие иерархии всех окон.
+
+## Пилот НИРМ 3
+
+Протокол и сценарии: `data/pilot/` (предрегистрация — коммит `f4111f7`, поправка —
+`f802c0e`). Запуск и анализ:
+
+```bash
+python scripts/run_pilot.py --methods A,B,C --providers claude,codex,agy
+python analysis/pilot_metrics.py
+python analysis/audit_packet.py        # пакет для аудита без указания метода
+python scripts/probe_validator.py      # сверка валидатора с UiDevice.findObjects
+```
+
+Результаты: `results/pilot/` (27 генераций, аудит GPT-6.3 Astra), `results/pilot_v2/`
+(повторный прогон B/C после поправки формата описания экрана), `results/analysis/probe/`.
+Нужны эмулятор с установленными Reply и Jetchat из `android/compose-samples`
+(коммит `924e1b5`), JDK 17 и вход в CLI провайдеров. Рабочие папки и полные
+транскрипты агентов в репозиторий не входят.
 
 ## Структура
 
 ```text
 src/uitestgen/        исходный код прототипа
+harness/              Android-проект для сборки и запуска тестов UIAutomator
 tests/                модульные, регрессионный и smoke-тесты (unittest)
 benchmarks/           снятие дампов (adb), микробенчмарк, профилирование
 data/snapshots/       8 реальных дампов экранов Settings (Android 17, эмулятор)

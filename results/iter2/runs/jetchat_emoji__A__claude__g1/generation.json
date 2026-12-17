@@ -1,0 +1,90 @@
+{
+ "provider": "claude",
+ "scenario_id": "jetchat_emoji",
+ "class_name": "Jetchat_emoji_A_claude_g1",
+ "status": "completed",
+ "test_source": "package org.uitestgen.harness.generated\n\nimport androidx.test.ext.junit.runners.AndroidJUnit4\nimport androidx.test.uiautomator.By\nimport androidx.test.uiautomator.UiDevice\nimport androidx.test.uiautomator.Until\nimport org.junit.Assert.assertEquals\nimport org.junit.Assert.assertNotNull\nimport org.junit.Assert.assertTrue\nimport org.junit.Test\nimport org.junit.runner.RunWith\nimport org.uitestgen.harness.AppLauncher\n\n@RunWith(AndroidJUnit4::class)\nclass Jetchat_emoji_A_claude_g1 {\n\n    private val pkg = \"com.example.compose.jetchat\"\n    private val emoji = \"😀\" // 😀\n    private val timeout = 5_000L\n\n    @Test\n    fun sendEmojiInComposersChat() {\n        val device: UiDevice = AppLauncher.launch(pkg)\n\n        // We are in the 'composers' chat\n        assertNotNull(\n            \"composers chat not shown\",\n            device.wait(Until.findObject(By.pkg(pkg).text(\"composers\")), timeout)\n        )\n        val before = device.findObjects(By.pkg(pkg).text(emoji)).size\n\n        // Open the emoji selector\n        val emojiButton = device.wait(Until.findObject(By.pkg(pkg).desc(\"Show Emoji selector\")), timeout)\n        assertNotNull(\"emoji selector button not found\", emojiButton)\n        emojiButton.click()\n\n        // Expected: emoji selector is shown\n        val selector = device.wait(Until.findObject(By.pkg(pkg).desc(\"Emoji selector\")), timeout)\n        assertNotNull(\"emoji selector not shown\", selector)\n\n        // Choose 😀\n        val emojiItem = selector.wait(Until.findObject(By.text(emoji)), timeout)\n        assertNotNull(\"emoji 😀 not found in selector\", emojiItem)\n        emojiItem.click()\n\n        // Send\n        val send = device.wait(Until.findObject(By.pkg(pkg).desc(\"Send\")), timeout)\n        assertNotNull(\"send button not found\", send)\n        send.click()\n\n        // Selector closes after sending; the input field is cleared\n        assertTrue(\n            \"emoji selector still shown after sending\",\n            device.wait(Until.gone(By.pkg(pkg).desc(\"Emoji selector\")), timeout)\n        )\n        device.waitForIdle()\n\n        // Expected: conversation shows a new message '😀'\n        assertNotNull(\n            \"message 😀 not shown\",\n            device.wait(Until.findObject(By.pkg(pkg).text(emoji)), timeout)\n        )\n        val input = device.findObject(By.pkg(pkg).clazz(\"android.widget.EditText\"))\n        if (input != null) {\n            assertTrue(\"input still contains emoji\", input.text == null || !input.text.contains(emoji))\n        }\n        val after = device.findObjects(By.pkg(pkg).text(emoji)).size\n        assertEquals(\"expected exactly one new 😀 message\", before + 1, after)\n    }\n}\n",
+ "call": {
+  "provider": "claude",
+  "model": "claude-opus-5-5",
+  "ok": true,
+  "text": "`Jetchat_emoji_A_claude_g1` passed 3 out of 3 runs, with app data cleared before each run. It opens the emoji selector in the composers chat and checks that the selector is shown, then picks 😀 and sends it, and checks that the conversation now shows exactly one new 😀 message.",
+  "seconds": 70.94515404200001,
+  "usage": {
+   "usage": {
+    "input_tokens": 18,
+    "cache_creation_input_tokens": 16537,
+    "cache_read_input_tokens": 316452,
+    "output_tokens": 3445,
+    "output_tokens_details": {
+     "thinking_tokens": 387
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 16537,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 104,
+      "cache_read_input_tokens": 40690,
+      "cache_creation_input_tokens": 379,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 379
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "modelUsage": {
+    "claude-haiku-5-5": {
+     "inputTokens": 1871,
+     "outputTokens": 34,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 0,
+     "webSearchRequests": 0,
+     "costUSD": 0.00020410000000000003,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 0,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 0,
+     "canonicalModel": "claude-haiku-5-5",
+     "provider": "firstParty",
+     "costBasis": "list"
+    },
+    "claude-opus-5-5": {
+     "inputTokens": 18,
+     "outputTokens": 3445,
+     "cacheReadInputTokens": 316452,
+     "cacheCreationInputTokens": 16537,
+     "webSearchRequests": 0,
+     "costUSD": 0.26455839999999997,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 387,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 16537,
+     "canonicalModel": "claude-opus-5-5",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "num_turns": 9,
+   "total_cost_usd": 0.26476249999999996
+  },
+  "error": "success",
+  "raw_tail": ""
+ },
+ "seconds": 70.9464395,
+ "workspace": "/Users/arystantelbay/Documents/maga/3semester/research_project/ui-testgen-prototype/results/iter2/runs/jetchat_emoji__A__claude__g1/workspace"
+}

@@ -1,0 +1,287 @@
+{
+ "method": "B",
+ "provider": "codex",
+ "scenario_id": "jetchat_send",
+ "status": "completed",
+ "ir": {
+  "ir_version": 1,
+  "scenario_id": "jetchat_send",
+  "app": "com.example.compose.jetchat",
+  "steps": [
+   {
+    "say": "Confirm that the 'composers' chat is open before sending the message.",
+    "type": "assert_visible",
+    "target": {
+     "text": "composers"
+    }
+   },
+   {
+    "say": "Type 'Hello from the pilot' into the message field.",
+    "type": "replace_text",
+    "target": {
+     "class_name": "android.widget.EditText",
+     "has_descendant": {
+      "content_desc": "Text input"
+     }
+    },
+    "value": "Hello from the pilot"
+   },
+   {
+    "say": "Send the message 'Hello from the pilot'.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Send"
+     }
+    }
+   },
+   {
+    "say": "Confirm that the conversation shows 'Hello from the pilot' after sending.",
+    "type": "assert_visible",
+    "target": {
+     "text": "Hello from the pilot"
+    }
+   }
+  ]
+ },
+ "steps": [
+  {
+   "step_no": 1,
+   "snapshot_ms": 2086.459999999988,
+   "screen_nodes": 75,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Confirm that the 'composers' chat is open before sending the message.\",\"type\":\"assert_visible\",\"target\":{\"text\":\"composers\"}}}",
+      "seconds": 8.305239374999928,
+      "usage": {
+       "usage": {
+        "input_tokens": 21492,
+        "cached_input_tokens": 19584,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 39,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Confirm that the 'composers' chat is open before sending the message.",
+      "type": "assert_visible",
+      "target": {
+       "text": "composers"
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found",
+      "matches": 1
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Confirm that the 'composers' chat is open before sending the message.",
+    "type": "assert_visible",
+    "target": {
+     "text": "composers"
+    }
+   }
+  },
+  {
+   "step_no": 2,
+   "snapshot_ms": 2071.4283749998685,
+   "screen_nodes": 75,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Type 'Hello from the pilot' into the message field.\",\"type\":\"replace_text\",\"target\":{\"class_name\":\"android.widget.EditText\",\"has_descendant\":{\"content_desc\":\"Text input\"}},\"value\":\"Hello from the pilot\"}}",
+      "seconds": 8.552965666000091,
+      "usage": {
+       "usage": {
+        "input_tokens": 21526,
+        "cached_input_tokens": 19584,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 54,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Type 'Hello from the pilot' into the message field.",
+      "type": "replace_text",
+      "target": {
+       "class_name": "android.widget.EditText",
+       "has_descendant": {
+        "content_desc": "Text input"
+       }
+      },
+      "value": "Hello from the pilot"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found",
+      "matches": 1
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Type 'Hello from the pilot' into the message field.",
+    "type": "replace_text",
+    "target": {
+     "class_name": "android.widget.EditText",
+     "has_descendant": {
+      "content_desc": "Text input"
+     }
+    },
+    "value": "Hello from the pilot"
+   }
+  },
+  {
+   "step_no": 3,
+   "snapshot_ms": 2055.3439999998773,
+   "screen_nodes": 69,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Send the message 'Hello from the pilot'.\",\"type\":\"tap\",\"target\":{\"clickable\":true,\"has_descendant\":{\"content_desc\":\"Send\"}}}}",
+      "seconds": 9.64159395799993,
+      "usage": {
+       "usage": {
+        "input_tokens": 21554,
+        "cached_input_tokens": 13696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 40,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Send the message 'Hello from the pilot'.",
+      "type": "tap",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "content_desc": "Send"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found",
+      "matches": 1
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Send the message 'Hello from the pilot'.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Send"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 4,
+   "snapshot_ms": 2046.6536670001005,
+   "screen_nodes": 67,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Confirm that the conversation shows 'Hello from the pilot' after sending.\",\"type\":\"assert_visible\",\"target\":{\"text\":\"Hello from the pilot\"}}}",
+      "seconds": 8.74121591700009,
+      "usage": {
+       "usage": {
+        "input_tokens": 21578,
+        "cached_input_tokens": 13696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 38,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Confirm that the conversation shows 'Hello from the pilot' after sending.",
+      "type": "assert_visible",
+      "target": {
+       "text": "Hello from the pilot"
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found",
+      "matches": 1
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Confirm that the conversation shows 'Hello from the pilot' after sending.",
+    "type": "assert_visible",
+    "target": {
+     "text": "Hello from the pilot"
+    }
+   }
+  },
+  {
+   "step_no": 5,
+   "snapshot_ms": 2054.9903749999885,
+   "screen_nodes": 67,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"done\":true}",
+      "seconds": 8.418650584000034,
+      "usage": {
+       "usage": {
+        "input_tokens": 21622,
+        "cached_input_tokens": 13696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": null,
+     "verdict": "done",
+     "diagnostic": null
+    }
+   ],
+   "accepted": null
+  }
+ ],
+ "seconds": 64.358029666,
+ "llm_calls": 5,
+ "repairs": 0
+}

@@ -1,0 +1,660 @@
+{
+ "method": "C",
+ "provider": "claude",
+ "scenario_id": "jetchat_emoji",
+ "status": "completed",
+ "ir": {
+  "ir_version": 1,
+  "scenario_id": "jetchat_emoji",
+  "app": "com.example.compose.jetchat",
+  "steps": [
+   {
+    "say": "open the emoji selector",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Show Emoji selector"
+     }
+    }
+   },
+   {
+    "say": "After opening it, the emoji selector is shown.",
+    "type": "assert_visible",
+    "target": {
+     "content_desc": "Emoji selector"
+    }
+   },
+   {
+    "say": "choose the emoji 😀",
+    "type": "tap",
+    "target": {
+     "text": "😀"
+    }
+   },
+   {
+    "say": "send it as a message",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Send"
+     }
+    }
+   },
+   {
+    "say": "After sending, the conversation shows a new message '😀'.",
+    "type": "assert_visible",
+    "target": {
+     "text": "😀",
+     "class_name": "android.widget.TextView"
+    }
+   }
+  ]
+ },
+ "steps": [
+  {
+   "step_no": 1,
+   "snapshot_ms": 2083.6642500000835,
+   "screen_nodes": 75,
+   "attempts": [
+    {
+     "call": {
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"open the emoji selector\", \"type\": \"tap\", \"target\": {\"clickable\": true, \"has_descendant\": {\"content_desc\": \"Show Emoji selector\"}}}}",
+      "seconds": 2.7663802089998626,
+      "usage": {
+       "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 4482,
+        "cache_read_input_tokens": 649,
+        "output_tokens": 65,
+        "output_tokens_details": {
+         "thinking_tokens": 0
+        },
+        "server_tool_use": {
+         "web_search_requests": 0,
+         "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+         "ephemeral_1h_input_tokens": 4482,
+         "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+         {
+          "input_tokens": 2,
+          "output_tokens": 65,
+          "cache_read_input_tokens": 649,
+          "cache_creation_input_tokens": 4482,
+          "cache_creation": {
+           "ephemeral_5m_input_tokens": 0,
+           "ephemeral_1h_input_tokens": 4482
+          },
+          "type": "message"
+         }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+       },
+       "modelUsage": {
+        "claude-opus-5-5": {
+         "inputTokens": 2,
+         "outputTokens": 65,
+         "cacheReadInputTokens": 649,
+         "cacheCreationInputTokens": 4482,
+         "webSearchRequests": 0,
+         "costUSD": 0.0372938,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 0,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 4482,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "num_turns": 1,
+       "total_cost_usd": 0.0372938
+      },
+      "error": "success",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "open the emoji selector",
+      "type": "tap",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "content_desc": "Show Emoji selector"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "open the emoji selector",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Show Emoji selector"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 2,
+   "snapshot_ms": 2084.598790999962,
+   "screen_nodes": 120,
+   "attempts": [
+    {
+     "call": {
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"After opening it, the emoji selector is shown.\", \"type\": \"assert_visible\", \"target\": {\"content_desc\": \"Emoji selector\"}}}",
+      "seconds": 2.6454170419999627,
+      "usage": {
+       "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5641,
+        "cache_read_input_tokens": 649,
+        "output_tokens": 58,
+        "output_tokens_details": {
+         "thinking_tokens": 0
+        },
+        "server_tool_use": {
+         "web_search_requests": 0,
+         "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+         "ephemeral_1h_input_tokens": 5641,
+         "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+         {
+          "input_tokens": 2,
+          "output_tokens": 58,
+          "cache_read_input_tokens": 649,
+          "cache_creation_input_tokens": 5641,
+          "cache_creation": {
+           "ephemeral_5m_input_tokens": 0,
+           "ephemeral_1h_input_tokens": 5641
+          },
+          "type": "message"
+         }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+       },
+       "modelUsage": {
+        "claude-opus-5-5": {
+         "inputTokens": 2,
+         "outputTokens": 58,
+         "cacheReadInputTokens": 649,
+         "cacheCreationInputTokens": 5641,
+         "webSearchRequests": 0,
+         "costUSD": 0.0464258,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 0,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 5641,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "num_turns": 1,
+       "total_cost_usd": 0.0464258
+      },
+      "error": "success",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "After opening it, the emoji selector is shown.",
+      "type": "assert_visible",
+      "target": {
+       "content_desc": "Emoji selector"
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "After opening it, the emoji selector is shown.",
+    "type": "assert_visible",
+    "target": {
+     "content_desc": "Emoji selector"
+    }
+   }
+  },
+  {
+   "step_no": 3,
+   "snapshot_ms": 2076.5713749999577,
+   "screen_nodes": 120,
+   "attempts": [
+    {
+     "call": {
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"choose the emoji 😀\", \"type\": \"tap\", \"target\": {\"text\": \"😀\"}}}",
+      "seconds": 2.583826541999997,
+      "usage": {
+       "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5695,
+        "cache_read_input_tokens": 649,
+        "output_tokens": 42,
+        "output_tokens_details": {
+         "thinking_tokens": 0
+        },
+        "server_tool_use": {
+         "web_search_requests": 0,
+         "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+         "ephemeral_1h_input_tokens": 5695,
+         "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+         {
+          "input_tokens": 2,
+          "output_tokens": 42,
+          "cache_read_input_tokens": 649,
+          "cache_creation_input_tokens": 5695,
+          "cache_creation": {
+           "ephemeral_5m_input_tokens": 0,
+           "ephemeral_1h_input_tokens": 5695
+          },
+          "type": "message"
+         }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+       },
+       "modelUsage": {
+        "claude-haiku-5-5": {
+         "inputTokens": 4080,
+         "outputTokens": 20,
+         "cacheReadInputTokens": 0,
+         "cacheCreationInputTokens": 0,
+         "webSearchRequests": 0,
+         "costUSD": 0.0004180000000000001,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 0,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 0,
+         "canonicalModel": "claude-haiku-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        },
+        "claude-opus-5-5": {
+         "inputTokens": 2,
+         "outputTokens": 42,
+         "cacheReadInputTokens": 649,
+         "cacheCreationInputTokens": 5695,
+         "webSearchRequests": 0,
+         "costUSD": 0.046537800000000004,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 0,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 5695,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "num_turns": 1,
+       "total_cost_usd": 0.046955800000000006
+      },
+      "error": "success",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "choose the emoji 😀",
+      "type": "tap",
+      "target": {
+       "text": "😀"
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "choose the emoji 😀",
+    "type": "tap",
+    "target": {
+     "text": "😀"
+    }
+   }
+  },
+  {
+   "step_no": 4,
+   "snapshot_ms": 2091.161083000088,
+   "screen_nodes": 119,
+   "attempts": [
+    {
+     "call": {
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"send it as a message\", \"type\": \"tap\", \"target\": {\"clickable\": true, \"has_descendant\": {\"content_desc\": \"Send\"}}}}",
+      "seconds": 2.664076457999954,
+      "usage": {
+       "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5717,
+        "cache_read_input_tokens": 649,
+        "output_tokens": 57,
+        "output_tokens_details": {
+         "thinking_tokens": 0
+        },
+        "server_tool_use": {
+         "web_search_requests": 0,
+         "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+         "ephemeral_1h_input_tokens": 5717,
+         "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+         {
+          "input_tokens": 2,
+          "output_tokens": 57,
+          "cache_read_input_tokens": 649,
+          "cache_creation_input_tokens": 5717,
+          "cache_creation": {
+           "ephemeral_5m_input_tokens": 0,
+           "ephemeral_1h_input_tokens": 5717
+          },
+          "type": "message"
+         }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+       },
+       "modelUsage": {
+        "claude-haiku-5-5": {
+         "inputTokens": 4096,
+         "outputTokens": 20,
+         "cacheReadInputTokens": 0,
+         "cacheCreationInputTokens": 0,
+         "webSearchRequests": 0,
+         "costUSD": 0.0004196,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 0,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 0,
+         "canonicalModel": "claude-haiku-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        },
+        "claude-opus-5-5": {
+         "inputTokens": 2,
+         "outputTokens": 57,
+         "cacheReadInputTokens": 649,
+         "cacheCreationInputTokens": 5717,
+         "webSearchRequests": 0,
+         "costUSD": 0.0470138,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 0,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 5717,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "num_turns": 1,
+       "total_cost_usd": 0.0474334
+      },
+      "error": "success",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "send it as a message",
+      "type": "tap",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "content_desc": "Send"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "send it as a message",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Send"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 5,
+   "snapshot_ms": 2050.6781670001146,
+   "screen_nodes": 76,
+   "attempts": [
+    {
+     "call": {
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"After sending, the conversation shows a new message '😀'.\", \"type\": \"assert_visible\", \"target\": {\"text\": \"😀\", \"class_name\": \"android.widget.TextView\"}}}",
+      "seconds": 2.9002476670000306,
+      "usage": {
+       "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 4704,
+        "cache_read_input_tokens": 649,
+        "output_tokens": 119,
+        "output_tokens_details": {
+         "thinking_tokens": 50
+        },
+        "server_tool_use": {
+         "web_search_requests": 0,
+         "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+         "ephemeral_1h_input_tokens": 4704,
+         "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+         {
+          "input_tokens": 2,
+          "output_tokens": 119,
+          "cache_read_input_tokens": 649,
+          "cache_creation_input_tokens": 4704,
+          "cache_creation": {
+           "ephemeral_5m_input_tokens": 0,
+           "ephemeral_1h_input_tokens": 4704
+          },
+          "type": "message"
+         }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+       },
+       "modelUsage": {
+        "claude-haiku-5-5": {
+         "inputTokens": 3084,
+         "outputTokens": 18,
+         "cacheReadInputTokens": 0,
+         "cacheCreationInputTokens": 0,
+         "webSearchRequests": 0,
+         "costUSD": 0.0003174,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 0,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 0,
+         "canonicalModel": "claude-haiku-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        },
+        "claude-opus-5-5": {
+         "inputTokens": 2,
+         "outputTokens": 119,
+         "cacheReadInputTokens": 649,
+         "cacheCreationInputTokens": 4704,
+         "webSearchRequests": 0,
+         "costUSD": 0.0401498,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 50,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 4704,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "num_turns": 1,
+       "total_cost_usd": 0.0404672
+      },
+      "error": "success",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "After sending, the conversation shows a new message '😀'.",
+      "type": "assert_visible",
+      "target": {
+       "text": "😀",
+       "class_name": "android.widget.TextView"
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "After sending, the conversation shows a new message '😀'.",
+    "type": "assert_visible",
+    "target": {
+     "text": "😀",
+     "class_name": "android.widget.TextView"
+    }
+   }
+  },
+  {
+   "step_no": 6,
+   "snapshot_ms": 2014.6170829998482,
+   "screen_nodes": 76,
+   "attempts": [
+    {
+     "call": {
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "ok": true,
+      "text": "{\"done\": true}",
+      "seconds": 2.350412833000064,
+      "usage": {
+       "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 4766,
+        "cache_read_input_tokens": 649,
+        "output_tokens": 40,
+        "output_tokens_details": {
+         "thinking_tokens": 32
+        },
+        "server_tool_use": {
+         "web_search_requests": 0,
+         "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+         "ephemeral_1h_input_tokens": 4766,
+         "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+         {
+          "input_tokens": 2,
+          "output_tokens": 40,
+          "cache_read_input_tokens": 649,
+          "cache_creation_input_tokens": 4766,
+          "cache_creation": {
+           "ephemeral_5m_input_tokens": 0,
+           "ephemeral_1h_input_tokens": 4766
+          },
+          "type": "message"
+         }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+       },
+       "modelUsage": {
+        "claude-opus-5-5": {
+         "inputTokens": 2,
+         "outputTokens": 40,
+         "cacheReadInputTokens": 649,
+         "cacheCreationInputTokens": 4766,
+         "webSearchRequests": 0,
+         "costUSD": 0.039065800000000005,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 32,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 4766,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "num_turns": 1,
+       "total_cost_usd": 0.039065800000000005
+      },
+      "error": "success",
+      "raw_tail": ""
+     },
+     "step": null,
+     "verdict": "done",
+     "diagnostic": null
+    }
+   ],
+   "accepted": null
+  }
+ ],
+ "seconds": 39.460733708000134,
+ "llm_calls": 6,
+ "repairs": 0
+}

@@ -1,0 +1,28 @@
+run_id,scenario,method,provider,generation_status,build_ok,passes,planned,audit_ok,passes_audited,gen_seconds,llm_calls,repairs,tokens_input,tokens_cached,tokens_output,outcomes
+jetchat_send__C__codex__g1,jetchat_send,C,codex,completed,True,3,3,False,0,61.8,5,0,107802,68480,191,pass pass pass
+jetchat_send__B__claude__g1,jetchat_send,B,claude,completed,True,3,3,False,0,34.5,5,0,29216,3245,657,pass pass pass
+jetchat_send__A__claude__g1,jetchat_send,A,claude,completed,True,3,3,True,3,44.4,1,,177014,161619,2396,pass pass pass
+reply_search__C__agy__g1,reply_search,C,agy,completed,True,1,3,False,0,93.1,7,0,71347,0,5279,pass fail fail
+reply_search__A__codex__g1,reply_search,A,codex,completed,True,1,3,True,1,118.2,1,,547700,523126,3350,pass fail fail
+jetchat_profile__C__claude__g1,jetchat_profile,C,claude,completed,True,3,3,True,3,39.5,6,0,38885,3894,503,pass pass pass
+jetchat_profile__B__agy__g1,jetchat_profile,B,agy,completed,True,3,3,True,3,77.0,6,0,60710,0,4151,pass pass pass
+jetchat_send__A__codex__g1,jetchat_send,A,codex,completed,True,3,3,True,3,112.7,1,,482141,460490,2932,pass pass pass
+jetchat_send__C__claude__g1,jetchat_send,C,claude,completed,True,3,3,False,0,35.1,5,0,29200,3245,497,pass pass pass
+reply_search__B__codex__g1,reply_search,B,codex,completed,True,1,3,False,0,84.6,7,0,150197,101760,305,fail pass fail
+jetchat_send__A__agy__g1,jetchat_send,A,agy,completed,True,3,3,True,3,106.7,1,,196941,139984,4794,pass pass pass
+reply_search__A__claude__g1,reply_search,A,claude,completed,True,3,3,True,3,124.0,1,,268232,249078,3802,pass pass pass
+jetchat_profile__A__codex__g1,jetchat_profile,A,codex,completed,True,3,3,True,3,98.2,1,,487320,465377,2450,pass pass pass
+jetchat_send__B__agy__g1,jetchat_send,B,agy,completed,True,3,3,False,0,63.6,5,0,51782,0,3002,pass pass pass
+reply_search__C__claude__g1,reply_search,C,claude,completed,True,3,3,False,0,62.0,9,2,65167,5841,2824,pass pass pass
+jetchat_send__B__codex__g1,jetchat_send,B,codex,completed,True,3,3,False,0,64.4,5,0,107772,80256,180,pass pass pass
+jetchat_profile__A__agy__g1,jetchat_profile,A,agy,completed,True,3,3,True,3,106.8,1,,166432,135419,4325,pass pass pass
+jetchat_send__C__agy__g1,jetchat_send,C,agy,completed,True,3,3,False,0,61.5,5,0,51826,0,2602,pass pass pass
+reply_search__C__codex__g1,reply_search,C,codex,completed,True,2,3,False,0,92.0,7,0,150054,101248,502,pass fail pass
+jetchat_profile__B__codex__g1,jetchat_profile,B,codex,completed,True,3,3,True,3,71.5,6,0,128155,81664,240,pass pass pass
+reply_search__B__claude__g1,reply_search,B,claude,unresolved,False,0,3,False,0,8.0,1,0,4951,649,66,
+jetchat_profile__C__codex__g1,jetchat_profile,C,codex,completed,True,3,3,True,3,75.1,6,0,128157,105728,211,pass pass pass
+jetchat_profile__C__agy__g1,jetchat_profile,C,agy,completed,True,3,3,True,3,73.4,6,0,60640,0,3709,pass pass pass
+reply_search__B__agy__g1,reply_search,B,agy,unresolved,False,0,3,False,0,33.5,2,0,20343,0,2125,
+jetchat_profile__A__claude__g1,jetchat_profile,A,claude,completed,True,3,3,True,3,65.1,1,,245072,230704,2381,pass pass pass
+jetchat_profile__B__claude__g1,jetchat_profile,B,claude,completed,True,3,3,True,3,38.8,6,0,39061,3894,475,pass pass pass
+reply_search__A__agy__g1,reply_search,A,agy,completed,True,3,3,True,3,163.0,1,,445254,386085,7733,pass pass pass

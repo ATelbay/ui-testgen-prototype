@@ -1,0 +1,91 @@
+{
+ "run_id": "jetchat_info__C__agy__g1",
+ "scenario_id": "jetchat_info",
+ "package": "com.example.compose.jetchat",
+ "method": "C",
+ "provider": "agy",
+ "model": "gemini-4-neon-medium",
+ "generation_status": "completed",
+ "generation": {
+  "seconds": 64.60388216599995,
+  "llm_calls": 5,
+  "repairs": 0,
+  "usage": [
+   {
+    "usage": {
+     "input_tokens": 10681,
+     "output_tokens": 576,
+     "thinking_tokens": 534,
+     "cache_read_tokens": 0,
+     "total_tokens": 11257
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 9923,
+     "output_tokens": 936,
+     "thinking_tokens": 896,
+     "cache_read_tokens": 0,
+     "total_tokens": 10859
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 9956,
+     "output_tokens": 396,
+     "thinking_tokens": 357,
+     "cache_read_tokens": 0,
+     "total_tokens": 10352
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 10799,
+     "output_tokens": 677,
+     "thinking_tokens": 631,
+     "cache_read_tokens": 0,
+     "total_tokens": 11476
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 10842,
+     "output_tokens": 353,
+     "thinking_tokens": 347,
+     "cache_read_tokens": 0,
+     "total_tokens": 11195
+    },
+    "num_turns": 1
+   }
+  ],
+  "error": ""
+ },
+ "build_ok": true,
+ "build_seconds": 0.7759119170000304,
+ "runs": [
+  {
+   "outcome": "pass",
+   "seconds": 5.080405291000034,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 5.085105999999996,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 5.123436916999935,
+   "message": ""
+  }
+ ],
+ "repeats_planned": 3,
+ "started_utc": "2026-12-16T11:00:25+00:00",
+ "finished_utc": "2026-12-16T11:01:46+00:00",
+ "code_commit": "25ac6c5",
+ "screen_format": 2
+}

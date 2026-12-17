@@ -1,0 +1,108 @@
+{
+ "run_id": "jetchat_emoji__B2__codex__g1",
+ "scenario_id": "jetchat_emoji",
+ "package": "com.example.compose.jetchat",
+ "method": "B2",
+ "provider": "codex",
+ "model": "gpt-6.2-sol",
+ "generation_status": "completed",
+ "generation": {
+  "seconds": 61.12829995799996,
+  "llm_calls": 6,
+  "repairs": 0,
+  "usage": [
+   {
+    "usage": {
+     "input_tokens": 19824,
+     "cached_input_tokens": 13952,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 48,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 23676,
+     "cached_input_tokens": 13952,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 40,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 23725,
+     "cached_input_tokens": 7296,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 42,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 23754,
+     "cached_input_tokens": 13952,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 49,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 23000,
+     "cached_input_tokens": 13952,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 108,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 23080,
+     "cached_input_tokens": 20608,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 9,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   }
+  ],
+  "error": "",
+  "rejected": {
+   "invalid": 0,
+   "non_discriminating": 0,
+   "done_rejected": 0,
+   "parse_error": 0,
+   "value_changed": 0
+  }
+ },
+ "build_ok": true,
+ "build_seconds": 0.8050701659999504,
+ "runs": [
+  {
+   "outcome": "fail",
+   "seconds": 10.052071458,
+   "message": "java.lang.AssertionError: expected exactly one match for BySelector [CLASS='\\Qandroid.widget.TextView\\E', PKG='\\Qcom.example.compose.jetchat\\E', TEXT='\\Q😀\\E', ANCESTOR='[CLASS='\\Qandroid.view.View\\E', CHILD='[TEXT='\\QToday\\E']']'] expected:<1> but was:<0>\n\tat org.junit.Assert.fail(Assert.java:89)\n\tat org.junit.Assert.failNotEquals(Assert.java:835)\n\tat org.junit.Assert.assertEquals(Assert.java:120)\n\tat org.uitestgen.harness.UiChecks.oneStable(UiChecks.kt:45)\n\tat org.uitestgen.harness.UiChecks.assertVisible$lambda$1(UiChecks.kt:63)\n\tat org.uitestgen.harness.UiChecks$$ExternalSyntheticLambda1.invoke(D8$$SyntheticClass:0)\n\tat org.uitestgen.harness.UiChecks.staleSafe(UiChecks.kt:53)\n\tat org.uitestgen.harness.UiChecks.assertVisible(UiChecks.kt:63)\n\tat org.uitestgen.harness.UiChecks.assertVisible$default(UiChecks.kt:62)\n\tat org.uitestgen.harness.generated.Jetchat_emoji_B2_codex_g1.scenario(Jetchat_emoji_B2_codex_g1.kt:32)"
+  },
+  {
+   "outcome": "fail",
+   "seconds": 9.471177540999975,
+   "message": "java.lang.AssertionError: expected exactly one match for BySelector [CLASS='\\Qandroid.widget.TextView\\E', PKG='\\Qcom.example.compose.jetchat\\E', TEXT='\\Q😀\\E', ANCESTOR='[CLASS='\\Qandroid.view.View\\E', CHILD='[TEXT='\\QToday\\E']']'] expected:<1> but was:<0>\n\tat org.junit.Assert.fail(Assert.java:89)\n\tat org.junit.Assert.failNotEquals(Assert.java:835)\n\tat org.junit.Assert.assertEquals(Assert.java:120)\n\tat org.uitestgen.harness.UiChecks.oneStable(UiChecks.kt:45)\n\tat org.uitestgen.harness.UiChecks.assertVisible$lambda$1(UiChecks.kt:63)\n\tat org.uitestgen.harness.UiChecks$$ExternalSyntheticLambda1.invoke(D8$$SyntheticClass:0)\n\tat org.uitestgen.harness.UiChecks.staleSafe(UiChecks.kt:53)\n\tat org.uitestgen.harness.UiChecks.assertVisible(UiChecks.kt:63)\n\tat org.uitestgen.harness.UiChecks.assertVisible$default(UiChecks.kt:62)\n\tat org.uitestgen.harness.generated.Jetchat_emoji_B2_codex_g1.scenario(Jetchat_emoji_B2_codex_g1.kt:32)"
+  },
+  {
+   "outcome": "fail",
+   "seconds": 10.086396584,
+   "message": "java.lang.AssertionError: expected exactly one match for BySelector [CLASS='\\Qandroid.widget.TextView\\E', PKG='\\Qcom.example.compose.jetchat\\E', TEXT='\\Q😀\\E', ANCESTOR='[CLASS='\\Qandroid.view.View\\E', CHILD='[TEXT='\\QToday\\E']']'] expected:<1> but was:<0>\n\tat org.junit.Assert.fail(Assert.java:89)\n\tat org.junit.Assert.failNotEquals(Assert.java:835)\n\tat org.junit.Assert.assertEquals(Assert.java:120)\n\tat org.uitestgen.harness.UiChecks.oneStable(UiChecks.kt:45)\n\tat org.uitestgen.harness.UiChecks.assertVisible$lambda$1(UiChecks.kt:63)\n\tat org.uitestgen.harness.UiChecks$$ExternalSyntheticLambda1.invoke(D8$$SyntheticClass:0)\n\tat org.uitestgen.harness.UiChecks.staleSafe(UiChecks.kt:53)\n\tat org.uitestgen.harness.UiChecks.assertVisible(UiChecks.kt:63)\n\tat org.uitestgen.harness.UiChecks.assertVisible$default(UiChecks.kt:62)\n\tat org.uitestgen.harness.generated.Jetchat_emoji_B2_codex_g1.scenario(Jetchat_emoji_B2_codex_g1.kt:32)"
+  }
+ ],
+ "repeats_planned": 3,
+ "started_utc": "2026-12-16T10:32:00+00:00",
+ "finished_utc": "2026-12-16T10:33:32+00:00",
+ "code_commit": "25ac6c5",
+ "screen_format": null
+}

@@ -1,0 +1,51 @@
+{
+ "run_id": "reply_open_back__A__codex__g1",
+ "scenario_id": "reply_open_back",
+ "package": "com.example.reply",
+ "method": "A",
+ "provider": "codex",
+ "model": "gpt-6.2-sol",
+ "generation_status": "completed",
+ "generation": {
+  "seconds": 158.517160709,
+  "llm_calls": 1,
+  "repairs": null,
+  "usage": [
+   {
+    "usage": {
+     "input_tokens": 751365,
+     "cached_input_tokens": 714508,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 4808,
+     "reasoning_output_tokens": 1386
+    },
+    "turns": 1
+   }
+  ],
+  "error": ""
+ },
+ "build_ok": true,
+ "build_seconds": 0.8828587920000075,
+ "runs": [
+  {
+   "outcome": "pass",
+   "seconds": 3.9112996670000086,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 3.792795584000004,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 3.7912936249999802,
+   "message": ""
+  }
+ ],
+ "repeats_planned": 3,
+ "started_utc": "2026-12-16T10:44:06+00:00",
+ "finished_utc": "2026-12-16T10:46:57+00:00",
+ "code_commit": "25ac6c5",
+ "screen_format": null
+}

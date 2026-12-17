@@ -1,0 +1,51 @@
+{
+ "run_id": "jetchat_info__A__codex__g1",
+ "scenario_id": "jetchat_info",
+ "package": "com.example.compose.jetchat",
+ "method": "A",
+ "provider": "codex",
+ "model": "gpt-6.2-sol",
+ "generation_status": "completed",
+ "generation": {
+  "seconds": 90.22947554199999,
+  "llm_calls": 1,
+  "repairs": null,
+  "usage": [
+   {
+    "usage": {
+     "input_tokens": 421842,
+     "cached_input_tokens": 400841,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 2304,
+     "reasoning_output_tokens": 419
+    },
+    "turns": 1
+   }
+  ],
+  "error": ""
+ },
+ "build_ok": true,
+ "build_seconds": 0.8745662499999298,
+ "runs": [
+  {
+   "outcome": "pass",
+   "seconds": 5.272158416000025,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 5.098231374999955,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 5.046965541000077,
+   "message": ""
+  }
+ ],
+ "repeats_planned": 3,
+ "started_utc": "2026-12-16T10:51:42+00:00",
+ "finished_utc": "2026-12-16T10:53:29+00:00",
+ "code_commit": "25ac6c5",
+ "screen_format": null
+}

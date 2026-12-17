@@ -1,0 +1,122 @@
+[
+ {
+  "locator": {
+   "text": "Taylor Brooks"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "text": "Senior Android Dev at Openlane"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "text": "Display name"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "text": "taylor"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "text": "Status"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "text": "Away"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "text": "Twitter"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "text": "twitter.com/taylorbrookscodes"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "text": "Timezone"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "text": "12:25 AM local time (Eastern Daylight Time)"
+  },
+  "validator": "found",
+  "validator_matches": 1,
+  "uiautomator_count": 1
+ },
+ {
+  "locator": {
+   "text": "Taylor Brooks (absent)"
+  },
+  "validator": "absent",
+  "validator_matches": 0,
+  "uiautomator_count": 0
+ },
+ {
+  "locator": {
+   "text": "Senior Android Dev at Openlane (absent)"
+  },
+  "validator": "absent",
+  "validator_matches": 0,
+  "uiautomator_count": 0
+ },
+ {
+  "locator": {
+   "text": "Display name (absent)"
+  },
+  "validator": "absent",
+  "validator_matches": 0,
+  "uiautomator_count": 0
+ },
+ {
+  "locator": {
+   "text": "taylor (absent)"
+  },
+  "validator": "absent",
+  "validator_matches": 0,
+  "uiautomator_count": 0
+ },
+ {
+  "locator": {
+   "text": "Status (absent)"
+  },
+  "validator": "absent",
+  "validator_matches": 0,
+  "uiautomator_count": 0
+ }
+]

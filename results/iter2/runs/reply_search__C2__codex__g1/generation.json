@@ -1,0 +1,449 @@
+{
+ "method": "C2",
+ "provider": "codex",
+ "scenario_id": "reply_search",
+ "status": "completed",
+ "ir": {
+  "ir_version": 2,
+  "scenario_id": "reply_search",
+  "app": "com.example.reply",
+  "checkpoints": [
+   {
+    "id": "E1",
+    "expected": "The search results contain the email 'Bonjour from Paris' from Allison Trabucco."
+   },
+   {
+    "id": "E2",
+    "expected": "The opened email thread has the title 'Bonjour from Paris'."
+   }
+  ],
+  "steps": [
+   {
+    "say": "Tap the Search emails field.",
+    "type": "tap",
+    "target": {
+     "class_name": "android.widget.EditText",
+     "clickable": true,
+     "has_descendant": {
+      "text": "Search emails"
+     }
+    }
+   },
+   {
+    "say": "Enter 'Bonjour' in the Search emails field.",
+    "type": "replace_text",
+    "target": {
+     "class_name": "android.widget.EditText",
+     "clickable": true,
+     "has_descendant": {
+      "text": "Search emails"
+     }
+    },
+    "value": "Bonjour"
+   },
+   {
+    "say": "Verify the search results contain 'Bonjour from Paris' from Allison Trabucco.",
+    "type": "assert_visible",
+    "target": {
+     "class_name": "android.view.View",
+     "clickable": true,
+     "has_descendants": [
+      {
+       "text": "Bonjour from Paris"
+      },
+      {
+       "text": "Allison Trabucco"
+      }
+     ]
+    },
+    "checkpoint": "E1",
+    "kind": "result"
+   },
+   {
+    "say": "Open the email 'Bonjour from Paris' from Allison Trabucco.",
+    "type": "tap",
+    "target": {
+     "class_name": "android.view.View",
+     "clickable": true,
+     "has_descendants": [
+      {
+       "text": "Bonjour from Paris"
+      },
+      {
+       "text": "Allison Trabucco"
+      }
+     ]
+    }
+   },
+   {
+    "say": "Verify the opened email thread is titled 'Bonjour from Paris'.",
+    "type": "assert_text",
+    "target": {
+     "text": "Bonjour from Paris",
+     "class_name": "android.widget.TextView",
+     "has_parent": {
+      "class_name": "android.view.View",
+      "has_descendant": {
+       "text": "7 Messages"
+      }
+     }
+    },
+    "value": "Bonjour from Paris",
+    "checkpoint": "E2",
+    "kind": "result"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "step_no": 1,
+   "snapshot_ms": 892.8586249999739,
+   "screen_nodes": 112,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Tap the Search emails field.\",\"type\":\"tap\",\"target\":{\"class_name\":\"android.widget.EditText\",\"clickable\":true,\"has_descendant\":{\"text\":\"Search emails\"}}}}",
+      "seconds": 6.541528916999994,
+      "usage": {
+       "usage": {
+        "input_tokens": 22971,
+        "cached_input_tokens": 20608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 44,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Tap the Search emails field.",
+      "type": "tap",
+      "target": {
+       "class_name": "android.widget.EditText",
+       "clickable": true,
+       "has_descendant": {
+        "text": "Search emails"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Tap the Search emails field.",
+    "type": "tap",
+    "target": {
+     "class_name": "android.widget.EditText",
+     "clickable": true,
+     "has_descendant": {
+      "text": "Search emails"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 2,
+   "snapshot_ms": 922.8922080000075,
+   "screen_nodes": 187,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Enter 'Bonjour' in the Search emails field.\",\"type\":\"replace_text\",\"target\":{\"class_name\":\"android.widget.EditText\",\"clickable\":true,\"has_descendant\":{\"text\":\"Search emails\"}},\"value\":\"Bonjour\"}}",
+      "seconds": 6.8316663749999975,
+      "usage": {
+       "usage": {
+        "input_tokens": 22264,
+        "cached_input_tokens": 13952,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 53,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Enter 'Bonjour' in the Search emails field.",
+      "type": "replace_text",
+      "target": {
+       "class_name": "android.widget.EditText",
+       "clickable": true,
+       "has_descendant": {
+        "text": "Search emails"
+       }
+      },
+      "value": "Bonjour"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Enter 'Bonjour' in the Search emails field.",
+    "type": "replace_text",
+    "target": {
+     "class_name": "android.widget.EditText",
+     "clickable": true,
+     "has_descendant": {
+      "text": "Search emails"
+     }
+    },
+    "value": "Bonjour"
+   }
+  },
+  {
+   "step_no": 3,
+   "snapshot_ms": 852.9595410000184,
+   "screen_nodes": 184,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Verify the search results contain 'Bonjour from Paris' from Allison Trabucco.\",\"type\":\"assert_visible\",\"target\":{\"class_name\":\"android.view.View\",\"clickable\":true,\"has_descendants\":[{\"text\":\"Bonjour from Paris\"},{\"text\":\"Allison Trabucco\"}]},\"checkpoint\":\"E1\",\"kind\":\"result\"}}",
+      "seconds": 7.468696749999992,
+      "usage": {
+       "usage": {
+        "input_tokens": 22361,
+        "cached_input_tokens": 20608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 74,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify the search results contain 'Bonjour from Paris' from Allison Trabucco.",
+      "type": "assert_visible",
+      "target": {
+       "class_name": "android.view.View",
+       "clickable": true,
+       "has_descendants": [
+        {
+         "text": "Bonjour from Paris"
+        },
+        {
+         "text": "Allison Trabucco"
+        }
+       ]
+      },
+      "checkpoint": "E1",
+      "kind": "result"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Verify the search results contain 'Bonjour from Paris' from Allison Trabucco.",
+    "type": "assert_visible",
+    "target": {
+     "class_name": "android.view.View",
+     "clickable": true,
+     "has_descendants": [
+      {
+       "text": "Bonjour from Paris"
+      },
+      {
+       "text": "Allison Trabucco"
+      }
+     ]
+    },
+    "checkpoint": "E1",
+    "kind": "result"
+   }
+  },
+  {
+   "step_no": 4,
+   "snapshot_ms": 891.063250000002,
+   "screen_nodes": 184,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\n  \"step\": {\n    \"say\": \"Open the email 'Bonjour from Paris' from Allison Trabucco.\",\n    \"type\": \"tap\",\n    \"target\": {\n      \"class_name\": \"android.view.View\",\n      \"clickable\": true,\n      \"has_descendants\": [\n        {\"text\": \"Bonjour from Paris\"},\n        {\"text\": \"Allison Trabucco\"}\n      ]\n    }\n  }\n}",
+      "seconds": 7.608500165999999,
+      "usage": {
+       "usage": {
+        "input_tokens": 22447,
+        "cached_input_tokens": 20608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 92,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Open the email 'Bonjour from Paris' from Allison Trabucco.",
+      "type": "tap",
+      "target": {
+       "class_name": "android.view.View",
+       "clickable": true,
+       "has_descendants": [
+        {
+         "text": "Bonjour from Paris"
+        },
+        {
+         "text": "Allison Trabucco"
+        }
+       ]
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Open the email 'Bonjour from Paris' from Allison Trabucco.",
+    "type": "tap",
+    "target": {
+     "class_name": "android.view.View",
+     "clickable": true,
+     "has_descendants": [
+      {
+       "text": "Bonjour from Paris"
+      },
+      {
+       "text": "Allison Trabucco"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step_no": 5,
+   "snapshot_ms": 874.6170420000112,
+   "screen_nodes": 112,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Verify the opened email thread is titled 'Bonjour from Paris'.\",\"type\":\"assert_text\",\"target\":{\"class_name\":\"android.widget.TextView\",\"text\":\"Bonjour from Paris\",\"has_parent\":{\"class_name\":\"android.view.View\",\"has_descendant\":{\"text\":\"7 Messages\"}}},\"value\":\"Bonjour from Paris\",\"checkpoint\":\"E2\",\"kind\":\"result\"}}",
+      "seconds": 7.6588212919999705,
+      "usage": {
+       "usage": {
+        "input_tokens": 23180,
+        "cached_input_tokens": 13952,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 78,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify the opened email thread is titled 'Bonjour from Paris'.",
+      "type": "assert_text",
+      "target": {
+       "text": "Bonjour from Paris",
+       "class_name": "android.widget.TextView",
+       "has_parent": {
+        "class_name": "android.view.View",
+        "has_descendant": {
+         "text": "7 Messages"
+        }
+       }
+      },
+      "value": "Bonjour from Paris",
+      "checkpoint": "E2",
+      "kind": "result"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Verify the opened email thread is titled 'Bonjour from Paris'.",
+    "type": "assert_text",
+    "target": {
+     "text": "Bonjour from Paris",
+     "class_name": "android.widget.TextView",
+     "has_parent": {
+      "class_name": "android.view.View",
+      "has_descendant": {
+       "text": "7 Messages"
+      }
+     }
+    },
+    "value": "Bonjour from Paris",
+    "checkpoint": "E2",
+    "kind": "result"
+   }
+  },
+  {
+   "step_no": 6,
+   "snapshot_ms": 858.9836670000182,
+   "screen_nodes": 112,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"done\":true}",
+      "seconds": 5.7129488329999845,
+      "usage": {
+       "usage": {
+        "input_tokens": 23276,
+        "cached_input_tokens": 20608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": null,
+     "verdict": "done",
+     "diagnostic": null
+    }
+   ],
+   "accepted": null
+  }
+ ],
+ "seconds": 59.42425345800001,
+ "llm_calls": 6,
+ "repairs": 0,
+ "rejected": {
+  "invalid": 0,
+  "non_discriminating": 0,
+  "done_rejected": 0,
+  "parse_error": 0,
+  "value_changed": 0
+ }
+}

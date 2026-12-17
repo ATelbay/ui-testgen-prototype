@@ -1,0 +1,21 @@
+{
+  "scenario_id": "jetchat_send",
+  "app": "Jetchat (android/compose-samples)",
+  "package": "com.example.compose.jetchat",
+  "scenario": "In the 'composers' chat, type the message 'Hello from the pilot' into the message field and send it.",
+  "expected_results": [
+    "The chat 'composers' is open before the message is sent.",
+    "After sending, the conversation shows the message 'Hello from the pilot'."
+  ],
+  "checkpoints": [
+    {"id": "CP1", "expected": "Chat 'composers' is open", "screen": "conversation before sending",
+     "evidence": "assertion on the element with text 'composers' (channel title) made before the send tap"},
+    {"id": "CP2", "expected": "Message 'Hello from the pilot' is shown", "screen": "conversation after sending",
+     "evidence": "assertion on the element with text 'Hello from the pilot' made after the send tap"}
+  ],
+  "forbidden": [
+    "asserting the text of the input field instead of the message in the conversation",
+    "omitting the send action or asserting before it",
+    "tapping by screen coordinates"
+  ]
+}

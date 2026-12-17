@@ -1,0 +1,100 @@
+{
+ "run_id": "jetchat_profile__C__agy__g1",
+ "scenario_id": "jetchat_profile",
+ "package": "com.example.compose.jetchat",
+ "method": "C",
+ "provider": "agy",
+ "model": "gemini-4-neon-medium",
+ "generation_status": "completed",
+ "generation": {
+  "seconds": 73.4153235419999,
+  "llm_calls": 6,
+  "repairs": 0,
+  "usage": [
+   {
+    "usage": {
+     "input_tokens": 10303,
+     "output_tokens": 1558,
+     "thinking_tokens": 1525,
+     "cache_read_tokens": 0,
+     "total_tokens": 11861
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 10001,
+     "output_tokens": 677,
+     "thinking_tokens": 627,
+     "cache_read_tokens": 0,
+     "total_tokens": 10678
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 10034,
+     "output_tokens": 714,
+     "thinking_tokens": 679,
+     "cache_read_tokens": 0,
+     "total_tokens": 10748
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 10065,
+     "output_tokens": 274,
+     "thinking_tokens": 240,
+     "cache_read_tokens": 0,
+     "total_tokens": 10339
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 10099,
+     "output_tokens": 246,
+     "thinking_tokens": 202,
+     "cache_read_tokens": 0,
+     "total_tokens": 10345
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 10138,
+     "output_tokens": 240,
+     "thinking_tokens": 234,
+     "cache_read_tokens": 0,
+     "total_tokens": 10378
+    },
+    "num_turns": 1
+   }
+  ],
+  "error": ""
+ },
+ "build_ok": true,
+ "build_seconds": 0.7987746250000782,
+ "runs": [
+  {
+   "outcome": "pass",
+   "seconds": 4.78581612500011,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 4.363726708000058,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 4.509492917000216,
+   "message": ""
+  }
+ ],
+ "repeats_planned": 3,
+ "started_utc": "2026-12-15T08:28:15+00:00",
+ "finished_utc": "2026-12-15T08:29:44+00:00",
+ "code_commit": "163c1d5-dirty"
+}

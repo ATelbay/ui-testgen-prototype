@@ -1,0 +1,156 @@
+{
+ "status": "repaired",
+ "ir": {
+  "ir_version": 2,
+  "scenario_id": "jetchat_send",
+  "app": "com.example.compose.jetchat",
+  "checkpoints": [
+   {
+    "id": "E1",
+    "expected": "The chat 'composers' is open before the message is sent."
+   },
+   {
+    "id": "E2",
+    "expected": "After sending, the conversation shows the message 'Hello from the pilot'."
+   }
+  ],
+  "steps": [
+   {
+    "say": "Verify that the composers chat is open before sending the message.",
+    "type": "assert_visible",
+    "target": {
+     "text": "composers",
+     "has_parent": {
+      "has_descendant": {
+       "content_desc": "Open menu"
+      }
+     }
+    },
+    "checkpoint": "E1",
+    "kind": "invariant"
+   },
+   {
+    "say": "Type 'Hello from the pilot' into the message field.",
+    "type": "replace_text",
+    "target": {
+     "class_name": "android.widget.EditText",
+     "has_descendant": {
+      "content_desc": "Text input"
+     }
+    },
+    "value": "Hello from the pilot"
+   },
+   {
+    "say": "Send the message.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Send message"
+     }
+    }
+   },
+   {
+    "say": "Verify that the conversation shows 'Hello from the pilot' after sending.",
+    "type": "assert_visible",
+    "target": {
+     "text": "Hello from the pilot",
+     "class_name": "android.widget.TextView"
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "index": 1,
+   "type": "assert_visible",
+   "trigger": "absent",
+   "method": "det",
+   "old_target": {
+    "text": "composers",
+    "has_parent": {
+     "has_descendant": {
+      "content_desc": "Open navigation drawer"
+     }
+    }
+   },
+   "new_target": {
+    "text": "composers",
+    "has_parent": {
+     "has_descendant": {
+      "content_desc": "Open menu"
+     }
+    }
+   },
+   "rename_map": {
+    "Open navigation drawer": "Open menu",
+    "Information": "Channel info",
+    "Show Emoji selector": "Emoji keyboard",
+    "Send": "Send message"
+   },
+   "paired": true,
+   "llm_calls": 0,
+   "usage": [],
+   "attempts": []
+  },
+  {
+   "index": 2,
+   "type": "replace_text",
+   "trigger": null,
+   "method": null,
+   "old_target": null,
+   "new_target": null,
+   "rename_map": {},
+   "paired": null,
+   "llm_calls": 0,
+   "usage": [],
+   "attempts": []
+  },
+  {
+   "index": 3,
+   "type": "tap",
+   "trigger": "absent",
+   "method": "det",
+   "old_target": {
+    "clickable": true,
+    "has_descendant": {
+     "content_desc": "Send"
+    }
+   },
+   "new_target": {
+    "clickable": true,
+    "has_descendant": {
+     "content_desc": "Send message"
+    }
+   },
+   "rename_map": {
+    "Open navigation drawer": "Open menu",
+    "Information": "Channel info",
+    "Show Emoji selector": "Emoji keyboard",
+    "Send": "Send message"
+   },
+   "paired": true,
+   "llm_calls": 0,
+   "usage": [],
+   "attempts": []
+  },
+  {
+   "index": 4,
+   "type": "assert_visible",
+   "trigger": null,
+   "method": null,
+   "old_target": null,
+   "new_target": null,
+   "rename_map": {},
+   "paired": null,
+   "llm_calls": 0,
+   "usage": [],
+   "attempts": []
+  }
+ ],
+ "seconds": 14.355742290999984,
+ "llm_calls": 0,
+ "error": ""
+}

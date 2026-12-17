@@ -164,7 +164,7 @@ def main(argv=None):
         "total", total["nodes"], total["actionable"], total["own"], total["label"], total["none"]))
     print("attributes over all nodes:", json.dumps(filled))
     print("unique single attributes of own-addressable elements:", json.dumps(unique_total))
-    print("written:", out.relative_to(ROOT))
+    print("written:", out)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,110 @@
+{
+ "run_id": "reply_search__B__agy__g1",
+ "scenario_id": "reply_search",
+ "package": "com.example.reply",
+ "method": "B",
+ "provider": "agy",
+ "model": "gemini-4-neon-medium",
+ "generation_status": "completed",
+ "generation": {
+  "seconds": 99.97942379199992,
+  "llm_calls": 7,
+  "repairs": 0,
+  "usage": [
+   {
+    "usage": {
+     "input_tokens": 10857,
+     "output_tokens": 1482,
+     "thinking_tokens": 1426,
+     "cache_read_tokens": 0,
+     "total_tokens": 12339
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 9983,
+     "output_tokens": 749,
+     "thinking_tokens": 686,
+     "cache_read_tokens": 0,
+     "total_tokens": 10732
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 10089,
+     "output_tokens": 993,
+     "thinking_tokens": 949,
+     "cache_read_tokens": 0,
+     "total_tokens": 11082
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 10142,
+     "output_tokens": 783,
+     "thinking_tokens": 739,
+     "cache_read_tokens": 0,
+     "total_tokens": 10925
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 10179,
+     "output_tokens": 718,
+     "thinking_tokens": 674,
+     "cache_read_tokens": 0,
+     "total_tokens": 10897
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 10799,
+     "output_tokens": 599,
+     "thinking_tokens": 558,
+     "cache_read_tokens": 0,
+     "total_tokens": 11398
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 10834,
+     "output_tokens": 311,
+     "thinking_tokens": 305,
+     "cache_read_tokens": 0,
+     "total_tokens": 11145
+    },
+    "num_turns": 1
+   }
+  ],
+  "error": ""
+ },
+ "build_ok": true,
+ "build_seconds": 0.8773851250000462,
+ "runs": [
+  {
+   "outcome": "pass",
+   "seconds": 4.911743582999861,
+   "message": ""
+  },
+  {
+   "outcome": "fail",
+   "seconds": 5.908887374999949,
+   "message": "java.lang.AssertionError: expected exactly one match for BySelector [TEXT='\\QBonjour from Paris\\E'] expected:<1> but was:<2>\n\tat org.junit.Assert.fail(Assert.java:89)\n\tat org.junit.Assert.failNotEquals(Assert.java:835)\n\tat org.junit.Assert.assertEquals(Assert.java:120)\n\tat org.uitestgen.harness.UiChecks.one(UiChecks.kt:20)\n\tat org.uitestgen.harness.UiChecks.assertVisible(UiChecks.kt:25)\n\tat org.uitestgen.harness.UiChecks.assertVisible$default(UiChecks.kt:24)\n\tat org.uitestgen.harness.generated.Reply_search_B_agy_g1.scenario(Reply_search_B_agy_g1.kt:32)"
+  },
+  {
+   "outcome": "fail",
+   "seconds": 5.337894333000122,
+   "message": "java.lang.AssertionError: expected exactly one match for BySelector [TEXT='\\QBonjour from Paris\\E'] expected:<1> but was:<2>\n\tat org.junit.Assert.fail(Assert.java:89)\n\tat org.junit.Assert.failNotEquals(Assert.java:835)\n\tat org.junit.Assert.assertEquals(Assert.java:120)\n\tat org.uitestgen.harness.UiChecks.one(UiChecks.kt:20)\n\tat org.uitestgen.harness.UiChecks.assertVisible(UiChecks.kt:25)\n\tat org.uitestgen.harness.UiChecks.assertVisible$default(UiChecks.kt:24)\n\tat org.uitestgen.harness.generated.Reply_search_B_agy_g1.scenario(Reply_search_B_agy_g1.kt:32)"
+  }
+ ],
+ "repeats_planned": 3,
+ "started_utc": "2026-12-15T08:53:46+00:00",
+ "finished_utc": "2026-12-15T08:55:43+00:00",
+ "code_commit": "f802c0e"
+}

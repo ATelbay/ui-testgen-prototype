@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Apps under test must be visible to the instrumentation to resolve their launch intents. -->
+    <queries>
+        <package android:name="com.example.reply" />
+        <package android:name="com.example.compose.jetchat" />
+        <package android:name="com.android.settings" />
+    </queries>
+
+    <application android:label="uitestgen harness" />
+</manifest>

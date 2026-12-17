@@ -1,0 +1,41 @@
+{
+  "ir_version": 1,
+  "scenario_id": "reply_debug",
+  "app": "com.example.reply",
+  "steps": [
+    {
+      "say": "Open the email 'Brunch this weekend?'",
+      "type": "tap",
+      "target": {
+        "clickable": true,
+        "has_descendant": {
+          "text": "Brunch this weekend?"
+        }
+      }
+    },
+    {
+      "say": "The thread has 7 messages",
+      "type": "assert_visible",
+      "target": {
+        "text": "7 Messages"
+      }
+    },
+    {
+      "say": "Go back to the inbox",
+      "type": "tap",
+      "target": {
+        "clickable": true,
+        "has_descendant": {
+          "content_desc": "Back"
+        }
+      }
+    },
+    {
+      "say": "The inbox shows the first email",
+      "type": "assert_visible",
+      "target": {
+        "text": "Package shipped!"
+      }
+    }
+  ]
+}

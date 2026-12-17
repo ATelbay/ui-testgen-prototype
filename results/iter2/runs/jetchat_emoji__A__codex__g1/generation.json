@@ -1,0 +1,28 @@
+{
+ "provider": "codex",
+ "scenario_id": "jetchat_emoji",
+ "class_name": "Jetchat_emoji_A_codex_g1",
+ "status": "completed",
+ "test_source": "package org.uitestgen.harness.generated\n\nimport androidx.test.ext.junit.runners.AndroidJUnit4\nimport androidx.test.uiautomator.By\nimport org.junit.Test\nimport org.junit.runner.RunWith\nimport org.uitestgen.harness.AppLauncher\nimport org.uitestgen.harness.UiChecks\n\n@RunWith(AndroidJUnit4::class)\nclass Jetchat_emoji_A_codex_g1 {\n    @Test\n    fun sendGrinningFaceInComposersChat() {\n        val device = AppLauncher.launch(\"com.example.compose.jetchat\")\n        val emoji = \"😀\"\n        val picker = By.desc(\"Emoji selector\")\n        val emojiTile = By.text(emoji).clickable(true).hasAncestor(By.desc(\"Emoji selector\"))\n        val emojiMessage = By.clazz(\"android.widget.TextView\").text(emoji).clickable(false)\n\n        UiChecks.assertVisible(device, By.text(\"composers\"))\n        UiChecks.assertAbsent(device, emojiMessage)\n\n        UiChecks.click(device, By.desc(\"Show Emoji selector\"))\n        UiChecks.assertVisible(device, picker)\n        UiChecks.click(device, emojiTile)\n        UiChecks.assertVisible(device, By.clazz(\"android.widget.EditText\").text(emoji))\n\n        UiChecks.click(device, By.desc(\"Send\"))\n        UiChecks.assertVisible(device, emojiMessage)\n    }\n}\n",
+ "call": {
+  "provider": "codex",
+  "model": "gpt-6.2-sol",
+  "ok": true,
+  "text": "`Jetchat_emoji_A_codex_g1` passed 3 of 3 fresh-data emulator runs, verifying that the emoji selector opens and a new 😀 message appears in composers. The referenced `RTK.md` was unavailable.",
+  "seconds": 93.969853833,
+  "usage": {
+   "usage": {
+    "input_tokens": 571217,
+    "cached_input_tokens": 547777,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 2302,
+    "reasoning_output_tokens": 168
+   },
+   "turns": 1
+  },
+  "error": "",
+  "raw_tail": ""
+ },
+ "seconds": 93.97133224999993,
+ "workspace": "/Users/arystantelbay/Documents/maga/3semester/research_project/ui-testgen-prototype/results/iter2/runs/jetchat_emoji__A__codex__g1/workspace"
+}

@@ -1,0 +1,50 @@
+{
+ "run_id": "jetchat_send__A__agy__g1",
+ "scenario_id": "jetchat_send",
+ "package": "com.example.compose.jetchat",
+ "method": "A",
+ "provider": "agy",
+ "model": "gemini-4-neon-medium",
+ "generation_status": "completed",
+ "generation": {
+  "seconds": 106.688149167,
+  "llm_calls": 1,
+  "repairs": null,
+  "usage": [
+   {
+    "usage": {
+     "input_tokens": 56957,
+     "output_tokens": 4794,
+     "thinking_tokens": 2351,
+     "cache_read_tokens": 139984,
+     "total_tokens": 61751
+    },
+    "num_turns": 1
+   }
+  ],
+  "error": ""
+ },
+ "build_ok": true,
+ "build_seconds": 0.933295457999975,
+ "runs": [
+  {
+   "outcome": "pass",
+   "seconds": 4.760893709000015,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 4.621704709000028,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 4.525125291999984,
+   "message": ""
+  }
+ ],
+ "repeats_planned": 3,
+ "started_utc": "2026-12-15T08:09:52+00:00",
+ "finished_utc": "2026-12-15T08:11:54+00:00",
+ "code_commit": "163c1d5-dirty"
+}

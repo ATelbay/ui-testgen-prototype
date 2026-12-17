@@ -1,0 +1,50 @@
+{
+ "run_id": "reply_search__A__codex__g1",
+ "scenario_id": "reply_search",
+ "package": "com.example.reply",
+ "method": "A",
+ "provider": "codex",
+ "model": "gpt-6.2-sol",
+ "generation_status": "completed",
+ "generation": {
+  "seconds": 118.16319804200003,
+  "llm_calls": 1,
+  "repairs": null,
+  "usage": [
+   {
+    "usage": {
+     "input_tokens": 547700,
+     "cached_input_tokens": 523126,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 3350,
+     "reasoning_output_tokens": 615
+    },
+    "turns": 1
+   }
+  ],
+  "error": ""
+ },
+ "build_ok": true,
+ "build_seconds": 0.8662262920000217,
+ "runs": [
+  {
+   "outcome": "pass",
+   "seconds": 5.428825291999999,
+   "message": ""
+  },
+  {
+   "outcome": "fail",
+   "seconds": 3.7718802919999916,
+   "message": "androidx.test.uiautomator.StaleObjectException\n\tat androidx.test.uiautomator.UiObject2.getAccessibilityNodeInfo(UiObject2.java:1042)\n\tat androidx.test.uiautomator.UiObject2.setText(UiObject2.java:1010)\n\tat org.uitestgen.harness.generated.Reply_search_A_codex_g1.searchForBonjourAndOpenMatchingThread(Reply_search_A_codex_g1.kt:24)"
+  },
+  {
+   "outcome": "fail",
+   "seconds": 3.8539076249999766,
+   "message": "androidx.test.uiautomator.StaleObjectException\n\tat androidx.test.uiautomator.UiObject2.getAccessibilityNodeInfo(UiObject2.java:1042)\n\tat androidx.test.uiautomator.UiObject2.setText(UiObject2.java:1010)\n\tat org.uitestgen.harness.generated.Reply_search_A_codex_g1.searchForBonjourAndOpenMatchingThread(Reply_search_A_codex_g1.kt:24)"
+  }
+ ],
+ "repeats_planned": 3,
+ "started_utc": "2026-12-15T08:00:31+00:00",
+ "finished_utc": "2026-12-15T08:02:44+00:00",
+ "code_commit": "163c1d5-dirty"
+}

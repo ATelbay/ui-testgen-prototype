@@ -1,0 +1,44 @@
+[
+ {
+  "name": "Jetchat",
+  "app": "Jetchat",
+  "ui_change": true,
+  "defect": null,
+  "apk_sha256": "20d3181a0b25c04f342e644681e6061195fb598738a268aba1438c10c8135878"
+ },
+ {
+  "name": "jetchat_send_noop",
+  "app": "Jetchat",
+  "ui_change": true,
+  "defect": "jetchat_send_noop",
+  "apk_sha256": "95d3520e6b2a6f2af497c7f25da833f031352184055f1f8e03e377f460778309"
+ },
+ {
+  "name": "jetchat_profile_wrong",
+  "app": "Jetchat",
+  "ui_change": true,
+  "defect": "jetchat_profile_wrong",
+  "apk_sha256": "56c381fb8dc355e66e6fb02a198cf0e1a3858309e00c61f30c1db67cecb93cf7"
+ },
+ {
+  "name": "jetchat_info_noclose",
+  "app": "Jetchat",
+  "ui_change": true,
+  "defect": "jetchat_info_noclose",
+  "apk_sha256": "1ede9e351d75c2b6595747b07b1168a608af6d545cb6e72ab47c847d846f1dc3"
+ },
+ {
+  "name": "Reply",
+  "app": "Reply",
+  "ui_change": true,
+  "defect": null,
+  "apk_sha256": "87df94e78b088605f891737c981fb63fba243e881f3d80e82d88434e62ad33a2"
+ },
+ {
+  "name": "reply_wrong_email",
+  "app": "Reply",
+  "ui_change": true,
+  "defect": "reply_wrong_email",
+  "apk_sha256": "f3e7231539769a07172c80bd6fe438bacc830fb5cf880dc1feff96af07bfc493"
+ }
+]

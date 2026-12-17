@@ -1,0 +1,174 @@
+{
+ "run_id": "jetchat_emoji__C2s__codex__g1",
+ "scenario_id": "jetchat_emoji",
+ "package": "com.example.compose.jetchat",
+ "method": "C2s",
+ "provider": "codex",
+ "model": "gpt-6.2-sol",
+ "generation_status": "completed",
+ "generation": {
+  "seconds": 69.03979012499985,
+  "llm_calls": 7,
+  "repairs": 1,
+  "usage": [
+   {
+    "usage": {
+     "input_tokens": 22811,
+     "cached_input_tokens": 13952,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 41,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1,
+    "cumulative": {
+     "input_tokens": 22811,
+     "cached_input_tokens": 13952,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 41,
+     "reasoning_output_tokens": 0
+    },
+    "session_turn": 0
+   },
+   {
+    "usage": {
+     "input_tokens": 24493,
+     "cached_input_tokens": 22808,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 40,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1,
+    "cumulative": {
+     "input_tokens": 47304,
+     "cached_input_tokens": 36760,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 81,
+     "reasoning_output_tokens": 0
+    },
+    "session_turn": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 26221,
+     "cached_input_tokens": 24490,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 43,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1,
+    "cumulative": {
+     "input_tokens": 73525,
+     "cached_input_tokens": 61250,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 124,
+     "reasoning_output_tokens": 0
+    },
+    "session_turn": 2
+   },
+   {
+    "usage": {
+     "input_tokens": 27988,
+     "cached_input_tokens": 26218,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 36,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1,
+    "cumulative": {
+     "input_tokens": 101513,
+     "cached_input_tokens": 87468,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 160,
+     "reasoning_output_tokens": 0
+    },
+    "session_turn": 3
+   },
+   {
+    "usage": {
+     "input_tokens": 28979,
+     "cached_input_tokens": 27985,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 72,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1,
+    "cumulative": {
+     "input_tokens": 130492,
+     "cached_input_tokens": 115453,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 232,
+     "reasoning_output_tokens": 0
+    },
+    "session_turn": 4
+   },
+   {
+    "usage": {
+     "input_tokens": 29402,
+     "cached_input_tokens": 28976,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 279,
+     "reasoning_output_tokens": 217
+    },
+    "turns": 1,
+    "cumulative": {
+     "input_tokens": 159894,
+     "cached_input_tokens": 144429,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 511,
+     "reasoning_output_tokens": 217
+    },
+    "session_turn": 5
+   },
+   {
+    "usage": {
+     "input_tokens": 30709,
+     "cached_input_tokens": 29399,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 9,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1,
+    "cumulative": {
+     "input_tokens": 190603,
+     "cached_input_tokens": 173828,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 520,
+     "reasoning_output_tokens": 217
+    },
+    "session_turn": 6
+   }
+  ],
+  "error": "",
+  "rejected": {
+   "invalid": 1,
+   "non_discriminating": 0,
+   "done_rejected": 0,
+   "parse_error": 0,
+   "value_changed": 0
+  }
+ },
+ "build_ok": true,
+ "build_seconds": 0.8472223750000012,
+ "runs": [
+  {
+   "outcome": "pass",
+   "seconds": 5.625914834000014,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 5.24963358299965,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 5.177301417000308,
+   "message": ""
+  }
+ ],
+ "repeats_planned": 3,
+ "started_utc": "2026-12-16T17:34:18+00:00",
+ "finished_utc": "2026-12-16T17:35:45+00:00",
+ "code_commit": "03abd8b",
+ "screen_format": null
+}

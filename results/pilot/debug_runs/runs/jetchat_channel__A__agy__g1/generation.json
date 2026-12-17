@@ -1,0 +1,28 @@
+{
+ "provider": "agy",
+ "scenario_id": "jetchat_channel",
+ "class_name": "Jetchat_channel_A_agy_g1",
+ "status": "completed",
+ "test_source": "package org.uitestgen.harness.generated\n\nimport androidx.test.ext.junit.runners.AndroidJUnit4\nimport androidx.test.uiautomator.By\nimport androidx.test.uiautomator.Until\nimport org.junit.Assert.assertTrue\nimport org.junit.Test\nimport org.junit.runner.RunWith\nimport org.uitestgen.harness.AppLauncher\nimport org.uitestgen.harness.UiChecks\n\n@RunWith(AndroidJUnit4::class)\nclass Jetchat_channel_A_agy_g1 {\n\n    @Test\n    fun switchChannelToDroidconNyc() {\n        val device = AppLauncher.launch(\"com.example.compose.jetchat\")\n\n        // Open the navigation drawer\n        UiChecks.one(device, By.desc(\"Open navigation drawer\")).click()\n        assertTrue(\n            \"Navigation drawer did not open\",\n            device.wait(Until.hasObject(By.desc(\"Close navigation menu\")), UiChecks.TIMEOUT_MS)\n        )\n\n        // Select the 'droidcon-nyc' channel\n        UiChecks.one(device, By.text(\"droidcon-nyc\")).click()\n        assertTrue(\n            \"Navigation drawer did not close after selecting channel\",\n            device.wait(Until.gone(By.desc(\"Close navigation menu\")), UiChecks.TIMEOUT_MS)\n        )\n\n        // Verify the chat header shows 'droidcon-nyc'\n        val headerWithChannel = By.hasChild(By.desc(\"Open navigation drawer\"))\n            .hasChild(By.text(\"droidcon-nyc\"))\n        UiChecks.assertVisible(device, headerWithChannel)\n        UiChecks.assertVisible(device, By.text(\"droidcon-nyc\"))\n    }\n}\n",
+ "call": {
+  "provider": "agy",
+  "model": "gemini-4-neon-medium",
+  "ok": true,
+  "text": "Implemented and verified [Jetchat_channel_A_agy_g1.kt](file:///Users/arystantelbay/Documents/maga/3semester/research_project/ui-testgen-prototype/results/pilot/debug_runs/runs/jetchat_channel__A__agy__g1/workspace/app/src/androidTest/java/org/uitestgen/harness/generated/Jetchat_channel_A_agy_g1.kt), which launches Jetchat, opens the navigation drawer, switches to `droidcon-nyc`, and verifies the chat header displays `droidcon-nyc` (3/3 clean runs passed).\n",
+  "seconds": 107.8957235,
+  "usage": {
+   "usage": {
+    "input_tokens": 65104,
+    "output_tokens": 4507,
+    "thinking_tokens": 1854,
+    "cache_read_tokens": 184352,
+    "total_tokens": 69611
+   },
+   "num_turns": 1
+  },
+  "error": "",
+  "raw_tail": ""
+ },
+ "seconds": 107.89625354200001,
+ "workspace": "results/pilot/debug_runs/runs/jetchat_channel__A__agy__g1/workspace"
+}

@@ -1,0 +1,138 @@
+{
+ "run_id": "jetchat_send__C2s__codex__g1",
+ "scenario_id": "jetchat_send",
+ "package": "com.example.compose.jetchat",
+ "method": "C2s",
+ "provider": "codex",
+ "model": "gpt-6.2-sol",
+ "generation_status": "completed",
+ "generation": {
+  "seconds": 50.95754358400001,
+  "llm_calls": 5,
+  "repairs": 0,
+  "usage": [
+   {
+    "usage": {
+     "input_tokens": 22817,
+     "cached_input_tokens": 13952,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 66,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1,
+    "cumulative": {
+     "input_tokens": 22817,
+     "cached_input_tokens": 13952,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 66,
+     "reasoning_output_tokens": 0
+    },
+    "session_turn": 0
+   },
+   {
+    "usage": {
+     "input_tokens": 23749,
+     "cached_input_tokens": 22814,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 54,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1,
+    "cumulative": {
+     "input_tokens": 46566,
+     "cached_input_tokens": 36766,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 120,
+     "reasoning_output_tokens": 0
+    },
+    "session_turn": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 24635,
+     "cached_input_tokens": 23746,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 48,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1,
+    "cumulative": {
+     "input_tokens": 71201,
+     "cached_input_tokens": 60512,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 168,
+     "reasoning_output_tokens": 0
+    },
+    "session_turn": 2
+   },
+   {
+    "usage": {
+     "input_tokens": 25555,
+     "cached_input_tokens": 24632,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 55,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1,
+    "cumulative": {
+     "input_tokens": 96756,
+     "cached_input_tokens": 85144,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 223,
+     "reasoning_output_tokens": 0
+    },
+    "session_turn": 3
+   },
+   {
+    "usage": {
+     "input_tokens": 26546,
+     "cached_input_tokens": 25552,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 9,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1,
+    "cumulative": {
+     "input_tokens": 123302,
+     "cached_input_tokens": 110696,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 232,
+     "reasoning_output_tokens": 0
+    },
+    "session_turn": 4
+   }
+  ],
+  "error": "",
+  "rejected": {
+   "invalid": 0,
+   "non_discriminating": 0,
+   "done_rejected": 0,
+   "parse_error": 0,
+   "value_changed": 0
+  }
+ },
+ "build_ok": true,
+ "build_seconds": 0.9786880000000338,
+ "runs": [
+  {
+   "outcome": "pass",
+   "seconds": 5.30833425000003,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 5.3238211670000055,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 5.124778624999976,
+   "message": ""
+  }
+ ],
+ "repeats_planned": 3,
+ "started_utc": "2026-12-16T16:58:14+00:00",
+ "finished_utc": "2026-12-16T16:59:22+00:00",
+ "code_commit": "03abd8b",
+ "screen_format": null
+}

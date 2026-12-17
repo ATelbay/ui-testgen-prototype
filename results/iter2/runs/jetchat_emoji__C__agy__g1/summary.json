@@ -1,0 +1,101 @@
+{
+ "run_id": "jetchat_emoji__C__agy__g1",
+ "scenario_id": "jetchat_emoji",
+ "package": "com.example.compose.jetchat",
+ "method": "C",
+ "provider": "agy",
+ "model": "gemini-4-neon-medium",
+ "generation_status": "completed",
+ "generation": {
+  "seconds": 70.264166042,
+  "llm_calls": 6,
+  "repairs": 0,
+  "usage": [
+   {
+    "usage": {
+     "input_tokens": 10683,
+     "output_tokens": 449,
+     "thinking_tokens": 398,
+     "cache_read_tokens": 0,
+     "total_tokens": 11132
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 11688,
+     "output_tokens": 504,
+     "thinking_tokens": 465,
+     "cache_read_tokens": 0,
+     "total_tokens": 12192
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 11724,
+     "output_tokens": 258,
+     "thinking_tokens": 225,
+     "cache_read_tokens": 0,
+     "total_tokens": 11982
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 11727,
+     "output_tokens": 393,
+     "thinking_tokens": 351,
+     "cache_read_tokens": 0,
+     "total_tokens": 12120
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 10862,
+     "output_tokens": 521,
+     "thinking_tokens": 485,
+     "cache_read_tokens": 0,
+     "total_tokens": 11383
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 10895,
+     "output_tokens": 239,
+     "thinking_tokens": 233,
+     "cache_read_tokens": 0,
+     "total_tokens": 11134
+    },
+    "num_turns": 1
+   }
+  ],
+  "error": ""
+ },
+ "build_ok": true,
+ "build_seconds": 0.8492570829999977,
+ "runs": [
+  {
+   "outcome": "pass",
+   "seconds": 5.402371915999993,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 5.248275040999999,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 5.19421808300001,
+   "message": ""
+  }
+ ],
+ "repeats_planned": 3,
+ "started_utc": "2026-12-16T10:50:14+00:00",
+ "finished_utc": "2026-12-16T10:51:42+00:00",
+ "code_commit": "25ac6c5",
+ "screen_format": 2
+}

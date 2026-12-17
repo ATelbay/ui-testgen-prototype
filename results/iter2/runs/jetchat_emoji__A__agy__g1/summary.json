@@ -1,0 +1,51 @@
+{
+ "run_id": "jetchat_emoji__A__agy__g1",
+ "scenario_id": "jetchat_emoji",
+ "package": "com.example.compose.jetchat",
+ "method": "A",
+ "provider": "agy",
+ "model": "gemini-4-neon-medium",
+ "generation_status": "completed",
+ "generation": {
+  "seconds": 120.31243425000002,
+  "llm_calls": 1,
+  "repairs": null,
+  "usage": [
+   {
+    "usage": {
+     "input_tokens": 47780,
+     "output_tokens": 5502,
+     "thinking_tokens": 2381,
+     "cache_read_tokens": 282098,
+     "total_tokens": 53282
+    },
+    "num_turns": 1
+   }
+  ],
+  "error": ""
+ },
+ "build_ok": true,
+ "build_seconds": 0.8268768339999042,
+ "runs": [
+  {
+   "outcome": "pass",
+   "seconds": 5.127077834000147,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 6.247252458000048,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 5.254038750000063,
+   "message": ""
+  }
+ ],
+ "repeats_planned": 3,
+ "started_utc": "2026-12-16T11:01:46+00:00",
+ "finished_utc": "2026-12-16T11:04:04+00:00",
+ "code_commit": "25ac6c5",
+ "screen_format": null
+}

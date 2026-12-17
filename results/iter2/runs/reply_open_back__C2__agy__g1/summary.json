@@ -1,0 +1,118 @@
+{
+ "run_id": "reply_open_back__C2__agy__g1",
+ "scenario_id": "reply_open_back",
+ "package": "com.example.reply",
+ "method": "C2",
+ "provider": "agy",
+ "model": "gemini-4-neon-medium",
+ "generation_status": "completed",
+ "generation": {
+  "seconds": 100.95238308300009,
+  "llm_calls": 7,
+  "repairs": 1,
+  "usage": [
+   {
+    "usage": {
+     "input_tokens": 11045,
+     "output_tokens": 419,
+     "thinking_tokens": 370,
+     "cache_read_tokens": 0,
+     "total_tokens": 11464
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 11146,
+     "output_tokens": 2068,
+     "thinking_tokens": 1990,
+     "cache_read_tokens": 0,
+     "total_tokens": 13214
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 11195,
+     "output_tokens": 1830,
+     "thinking_tokens": 1757,
+     "cache_read_tokens": 0,
+     "total_tokens": 13025
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 11226,
+     "output_tokens": 665,
+     "thinking_tokens": 622,
+     "cache_read_tokens": 0,
+     "total_tokens": 11891
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 11210,
+     "output_tokens": 818,
+     "thinking_tokens": 746,
+     "cache_read_tokens": 0,
+     "total_tokens": 12028
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 11277,
+     "output_tokens": 1354,
+     "thinking_tokens": 1306,
+     "cache_read_tokens": 0,
+     "total_tokens": 12631
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 11328,
+     "output_tokens": 249,
+     "thinking_tokens": 243,
+     "cache_read_tokens": 0,
+     "total_tokens": 11577
+    },
+    "num_turns": 1
+   }
+  ],
+  "error": "",
+  "rejected": {
+   "invalid": 0,
+   "non_discriminating": 0,
+   "done_rejected": 0,
+   "parse_error": 1,
+   "value_changed": 0
+  }
+ },
+ "build_ok": true,
+ "build_seconds": 0.8354684160001398,
+ "runs": [
+  {
+   "outcome": "pass",
+   "seconds": 4.050719416999982,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 3.8441913750000367,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 3.756932250000091,
+   "message": ""
+  }
+ ],
+ "repeats_planned": 3,
+ "started_utc": "2026-12-16T10:38:42+00:00",
+ "finished_utc": "2026-12-16T10:40:36+00:00",
+ "code_commit": "25ac6c5",
+ "screen_format": null
+}

@@ -1,0 +1,416 @@
+{
+ "method": "C2s",
+ "provider": "agy",
+ "scenario_id": "jetchat_info",
+ "status": "completed",
+ "ir": {
+  "ir_version": 2,
+  "scenario_id": "jetchat_info",
+  "app": "com.example.compose.jetchat",
+  "checkpoints": [
+   {
+    "id": "E1",
+    "expected": "The dialog says 'Functionality not available 🙈'."
+   },
+   {
+    "id": "E2",
+    "expected": "After closing, the dialog is no longer shown and the chat 'composers' is visible."
+   }
+  ],
+  "steps": [
+   {
+    "say": "Open channel information",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Information"
+     }
+    }
+   },
+   {
+    "say": "Verify the dialog says 'Functionality not available 🙈'",
+    "type": "assert_visible",
+    "target": {
+     "text": "Functionality not available 🙈"
+    },
+    "checkpoint": "E1",
+    "kind": "result"
+   },
+   {
+    "say": "Close the dialog",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "text": "CLOSE"
+     }
+    }
+   },
+   {
+    "say": "Verify the dialog is no longer shown",
+    "type": "assert_absent",
+    "target": {
+     "text": "Functionality not available 🙈"
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   },
+   {
+    "say": "Verify the chat 'composers' is visible",
+    "type": "assert_visible",
+    "target": {
+     "text": "composers"
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "step_no": 1,
+   "snapshot_ms": 880.6338339999797,
+   "screen_nodes": 106,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Open channel information\", \"type\": \"tap\", \"target\": {\"clickable\": true, \"has_descendant\": {\"content_desc\": \"Information\"}}}}\n",
+      "seconds": 8.259684333000024,
+      "usage": {
+       "usage": {
+        "input_tokens": 10863,
+        "output_tokens": 519,
+        "thinking_tokens": 478,
+        "cache_read_tokens": 0,
+        "total_tokens": 11382
+       },
+       "num_turns": 1,
+       "cumulative": {
+        "input_tokens": 10863,
+        "output_tokens": 519,
+        "thinking_tokens": 478,
+        "cache_read_tokens": 0,
+        "total_tokens": 11382
+       },
+       "session_turn": 0
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Open channel information",
+      "type": "tap",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "content_desc": "Information"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Open channel information",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Information"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 2,
+   "snapshot_ms": 790.8251249999978,
+   "screen_nodes": 44,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Verify the dialog says 'Functionality not available 🙈'\", \"type\": \"assert_visible\", \"target\": {\"text\": \"Functionality not available 🙈\"}, \"checkpoint\": \"E1\", \"kind\": \"result\"}}\n",
+      "seconds": 8.255055375000012,
+      "usage": {
+       "usage": {
+        "input_tokens": 2652,
+        "output_tokens": 394,
+        "thinking_tokens": 341,
+        "cache_read_tokens": 9130,
+        "total_tokens": 3046
+       },
+       "num_turns": 2,
+       "cumulative": {
+        "input_tokens": 13515,
+        "output_tokens": 913,
+        "thinking_tokens": 819,
+        "cache_read_tokens": 9130,
+        "total_tokens": 14428
+       },
+       "session_turn": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify the dialog says 'Functionality not available 🙈'",
+      "type": "assert_visible",
+      "target": {
+       "text": "Functionality not available 🙈"
+      },
+      "checkpoint": "E1",
+      "kind": "result"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Verify the dialog says 'Functionality not available 🙈'",
+    "type": "assert_visible",
+    "target": {
+     "text": "Functionality not available 🙈"
+    },
+    "checkpoint": "E1",
+    "kind": "result"
+   }
+  },
+  {
+   "step_no": 3,
+   "snapshot_ms": 859.222917000011,
+   "screen_nodes": 44,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Close the dialog\", \"type\": \"tap\", \"target\": {\"clickable\": true, \"has_descendant\": {\"text\": \"CLOSE\"}}}}\n",
+      "seconds": 5.929094874999976,
+      "usage": {
+       "usage": {
+        "input_tokens": 2896,
+        "output_tokens": 156,
+        "thinking_tokens": 114,
+        "cache_read_tokens": 9733,
+        "total_tokens": 3052
+       },
+       "num_turns": 3,
+       "cumulative": {
+        "input_tokens": 16411,
+        "output_tokens": 1069,
+        "thinking_tokens": 933,
+        "cache_read_tokens": 18863,
+        "total_tokens": 17480
+       },
+       "session_turn": 2
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Close the dialog",
+      "type": "tap",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "text": "CLOSE"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Close the dialog",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "text": "CLOSE"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 4,
+   "snapshot_ms": 870.2702919999865,
+   "screen_nodes": 106,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Verify the dialog is no longer shown\", \"type\": \"assert_absent\", \"target\": {\"text\": \"Functionality not available 🙈\"}, \"checkpoint\": \"E2\", \"kind\": \"result\"}}\n",
+      "seconds": 7.7963137920000065,
+      "usage": {
+       "usage": {
+        "input_tokens": 3547,
+        "output_tokens": 396,
+        "thinking_tokens": 318,
+        "cache_read_tokens": 10580,
+        "total_tokens": 3943
+       },
+       "num_turns": 4,
+       "cumulative": {
+        "input_tokens": 19958,
+        "output_tokens": 1465,
+        "thinking_tokens": 1251,
+        "cache_read_tokens": 29443,
+        "total_tokens": 21423
+       },
+       "session_turn": 3
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify the dialog is no longer shown",
+      "type": "assert_absent",
+      "target": {
+       "text": "Functionality not available 🙈"
+      },
+      "checkpoint": "E2",
+      "kind": "result"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "absent"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Verify the dialog is no longer shown",
+    "type": "assert_absent",
+    "target": {
+     "text": "Functionality not available 🙈"
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   }
+  },
+  {
+   "step_no": 5,
+   "snapshot_ms": 903.3033339999861,
+   "screen_nodes": 106,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Verify the chat 'composers' is visible\", \"type\": \"assert_visible\", \"target\": {\"text\": \"composers\"}, \"checkpoint\": \"E2\", \"kind\": \"result\"}}\n",
+      "seconds": 5.636255124999991,
+      "usage": {
+       "usage": {
+        "input_tokens": 3107,
+        "output_tokens": 160,
+        "thinking_tokens": 111,
+        "cache_read_tokens": 12783,
+        "total_tokens": 3267
+       },
+       "num_turns": 5,
+       "cumulative": {
+        "input_tokens": 23065,
+        "output_tokens": 1625,
+        "thinking_tokens": 1362,
+        "cache_read_tokens": 42226,
+        "total_tokens": 24690
+       },
+       "session_turn": 4
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify the chat 'composers' is visible",
+      "type": "assert_visible",
+      "target": {
+       "text": "composers"
+      },
+      "checkpoint": "E2",
+      "kind": "result"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Verify the chat 'composers' is visible",
+    "type": "assert_visible",
+    "target": {
+     "text": "composers"
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   }
+  },
+  {
+   "step_no": 6,
+   "snapshot_ms": 872.9476659999875,
+   "screen_nodes": 106,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"done\": true}\n",
+      "seconds": 5.160621332999995,
+      "usage": {
+       "usage": {
+        "input_tokens": 2998,
+        "output_tokens": 28,
+        "thinking_tokens": 22,
+        "cache_read_tokens": 14496,
+        "total_tokens": 3026
+       },
+       "num_turns": 6,
+       "cumulative": {
+        "input_tokens": 26063,
+        "output_tokens": 1653,
+        "thinking_tokens": 1384,
+        "cache_read_tokens": 56722,
+        "total_tokens": 27716
+       },
+       "session_turn": 5
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": null,
+     "verdict": "done",
+     "diagnostic": null
+    }
+   ],
+   "accepted": null
+  }
+ ],
+ "seconds": 56.633865625,
+ "llm_calls": 6,
+ "repairs": 0,
+ "rejected": {
+  "invalid": 0,
+  "non_discriminating": 0,
+  "done_rejected": 0,
+  "parse_error": 0,
+  "value_changed": 0
+ }
+}

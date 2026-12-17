@@ -1,0 +1,28 @@
+{
+ "provider": "agy",
+ "scenario_id": "jetchat_send",
+ "class_name": "Jetchat_send_A_agy_g1",
+ "status": "completed",
+ "test_source": "package org.uitestgen.harness.generated\n\nimport androidx.test.ext.junit.runners.AndroidJUnit4\nimport androidx.test.uiautomator.By\nimport androidx.test.uiautomator.Until\nimport org.junit.Assert.assertNotNull\nimport org.junit.Assert.assertTrue\nimport org.junit.Test\nimport org.junit.runner.RunWith\nimport org.uitestgen.harness.AppLauncher\nimport org.uitestgen.harness.UiChecks\n\n@RunWith(AndroidJUnit4::class)\nclass Jetchat_send_A_agy_g1 {\n\n    companion object {\n        private const val APP_PACKAGE = \"com.example.compose.jetchat\"\n        private const val CHAT_NAME = \"composers\"\n        private const val MESSAGE = \"Hello from the pilot\"\n        private const val TIMEOUT_MS = 10_000L\n    }\n\n    @Test\n    fun sendMessageInComposersChat() {\n        val device = AppLauncher.launch(APP_PACKAGE)\n\n        // Expected result 1: The chat 'composers' is open before the message is sent.\n        UiChecks.assertVisible(device, By.pkg(APP_PACKAGE).text(CHAT_NAME), TIMEOUT_MS)\n\n        // Find the message input field, focus it, and enter the message.\n        val messageInput = UiChecks.one(\n            device,\n            By.pkg(APP_PACKAGE).clazz(\"android.widget.EditText\"),\n            TIMEOUT_MS\n        )\n        messageInput.click()\n        messageInput.text = MESSAGE\n\n        // Wait for the Send button to become enabled and click it.\n        val sendButton = device.wait(\n            Until.findObject(\n                By.pkg(APP_PACKAGE)\n                    .clickable(true)\n                    .enabled(true)\n                    .hasChild(By.desc(\"Send\"))\n            ),\n            TIMEOUT_MS\n        )\n        assertNotNull(\"Send button did not become enabled after entering text\", sendButton)\n        sendButton!!.click()\n\n        // Expected result 2: After sending, the conversation shows the message 'Hello from the pilot'.\n        val sentMessage = device.wait(\n            Until.findObject(\n                By.pkg(APP_PACKAGE)\n                    .clazz(\"android.widget.TextView\")\n                    .text(MESSAGE)\n            ),\n            TIMEOUT_MS\n        )\n        assertNotNull(\"Sent message '$MESSAGE' did not appear in the conversation\", sentMessage)\n        val bounds = sentMessage!!.visibleBounds\n        assertTrue(\n            \"Sent message '$MESSAGE' has empty visible bounds: $bounds\",\n            bounds.width() > 0 && bounds.height() > 0\n        )\n    }\n}\n",
+ "call": {
+  "provider": "agy",
+  "model": "gemini-4-neon-medium",
+  "ok": true,
+  "text": "Added [Jetchat_send_A_agy_g1.kt](file:///Users/arystantelbay/Documents/maga/3semester/research_project/ui-testgen-prototype/results/pilot/runs/jetchat_send__A__agy__g1/workspace/app/src/androidTest/java/org/uitestgen/harness/generated/Jetchat_send_A_agy_g1.kt), which launches Jetchat, verifies the `composers` chat is open, sends `\"Hello from the pilot\"`, and verifies it appears in the conversation (passed 3/3 fresh runs).\n",
+  "seconds": 106.68730604099994,
+  "usage": {
+   "usage": {
+    "input_tokens": 56957,
+    "output_tokens": 4794,
+    "thinking_tokens": 2351,
+    "cache_read_tokens": 139984,
+    "total_tokens": 61751
+   },
+   "num_turns": 1
+  },
+  "error": "",
+  "raw_tail": ""
+ },
+ "seconds": 106.688149167,
+ "workspace": "/Users/arystantelbay/Documents/maga/3semester/research_project/ui-testgen-prototype/results/pilot/runs/jetchat_send__A__agy__g1/workspace"
+}

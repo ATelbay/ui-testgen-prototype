@@ -1,0 +1,124 @@
+{
+ "method": "B",
+ "provider": "agy",
+ "scenario_id": "reply_search",
+ "status": "unresolved",
+ "ir": {
+  "ir_version": 1,
+  "scenario_id": "reply_search",
+  "app": "com.example.reply",
+  "steps": [
+   {
+    "say": "Tap the search bar to search the emails",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "text": "Search emails"
+     }
+    }
+   }
+  ]
+ },
+ "steps": [
+  {
+   "step_no": 1,
+   "snapshot_ms": 2122.6863340000364,
+   "screen_nodes": 80,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Tap the search bar to search the emails\", \"type\": \"tap\", \"target\": {\"clickable\": true, \"has_descendant\": {\"text\": \"Search emails\"}}}}\n",
+      "seconds": 13.688505707999866,
+      "usage": {
+       "usage": {
+        "input_tokens": 10431,
+        "output_tokens": 1254,
+        "thinking_tokens": 1209,
+        "cache_read_tokens": 0,
+        "total_tokens": 11685
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Tap the search bar to search the emails",
+      "type": "tap",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "text": "Search emails"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found",
+      "matches": 1
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Tap the search bar to search the emails",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "text": "Search emails"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 2,
+   "snapshot_ms": 2063.1705409996357,
+   "screen_nodes": 11,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Search the emails for 'Bonjour'\", \"type\": \"replace_text\", \"target\": {\"class_name\": \"EditText\", \"clickable\": true}, \"value\": \"Bonjour\"}}\n",
+      "seconds": 10.675943207999808,
+      "usage": {
+       "usage": {
+        "input_tokens": 9912,
+        "output_tokens": 871,
+        "thinking_tokens": 825,
+        "cache_read_tokens": 0,
+        "total_tokens": 10783
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Search the emails for 'Bonjour'",
+      "type": "replace_text",
+      "target": {
+       "class_name": "EditText",
+       "clickable": true
+      },
+      "value": "Bonjour"
+     },
+     "verdict": "not_actionable_b",
+     "diagnostic": {
+      "status": "absent",
+      "matches": 0
+     }
+    }
+   ],
+   "accepted": null
+  }
+ ],
+ "seconds": 33.46056641700011,
+ "llm_calls": 2,
+ "repairs": 0
+}

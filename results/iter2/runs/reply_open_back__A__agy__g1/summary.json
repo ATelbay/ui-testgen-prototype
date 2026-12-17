@@ -1,0 +1,51 @@
+{
+ "run_id": "reply_open_back__A__agy__g1",
+ "scenario_id": "reply_open_back",
+ "package": "com.example.reply",
+ "method": "A",
+ "provider": "agy",
+ "model": "gemini-4-neon-medium",
+ "generation_status": "completed",
+ "generation": {
+  "seconds": 85.30492325,
+  "llm_calls": 1,
+  "repairs": null,
+  "usage": [
+   {
+    "usage": {
+     "input_tokens": 40863,
+     "output_tokens": 4562,
+     "thinking_tokens": 1947,
+     "cache_read_tokens": 187625,
+     "total_tokens": 45425
+    },
+    "num_turns": 1
+   }
+  ],
+  "error": ""
+ },
+ "build_ok": true,
+ "build_seconds": 0.7275865409999369,
+ "runs": [
+  {
+   "outcome": "pass",
+   "seconds": 4.310323374999825,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 3.78693245799991,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 3.882216334000077,
+   "message": ""
+  }
+ ],
+ "repeats_planned": 3,
+ "started_utc": "2026-12-16T11:04:04+00:00",
+ "finished_utc": "2026-12-16T11:05:42+00:00",
+ "code_commit": "25ac6c5",
+ "screen_format": null
+}

@@ -1,0 +1,7 @@
+scenario,method,generations,spr_raw_pct,spr_audited_pct,cvr_pct,median_gen_seconds,median_tokens_input,median_tokens_output
+jetchat_profile,B,3,100.0,100.0,100.0,69.9,61560,839
+jetchat_profile,C,3,100.0,100.0,100.0,67.1,61621,390
+jetchat_send,B,3,100.0,33.3,100.0,61.8,53609,390
+jetchat_send,C,3,100.0,100.0,100.0,60.8,53670,896
+reply_search,B,3,33.3,0.0,66.7,80.2,72883,963
+reply_search,C,3,55.6,0.0,100.0,86.5,73361,1347

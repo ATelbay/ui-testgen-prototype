@@ -1,0 +1,5 @@
+method,generations,spr_raw_pct,audit_ok,spr_audited_pct,fd_detected,fd_detected_stable,median_gen_seconds,median_tokens_output,median_tokens_uncached,median_tokens_input
+A,18,96.3,16/18,85.2,18/18,17/17,96.1,3414,24007,299055
+C1,18,92.6,6/18,33.3,17/18,14/15,64.0,904,46634,58180
+B2,18,83.3,15/18,83.3,15/15,15/15,59.1,1120,46401,64333
+C2,18,83.3,15/18,83.3,15/15,15/15,59.1,1323,54569,69038

@@ -1,0 +1,51 @@
+{
+ "run_id": "jetchat_emoji__A__codex__g1",
+ "scenario_id": "jetchat_emoji",
+ "package": "com.example.compose.jetchat",
+ "method": "A",
+ "provider": "codex",
+ "model": "gpt-6.2-sol",
+ "generation_status": "completed",
+ "generation": {
+  "seconds": 93.97133224999993,
+  "llm_calls": 1,
+  "repairs": null,
+  "usage": [
+   {
+    "usage": {
+     "input_tokens": 571217,
+     "cached_input_tokens": 547777,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 2302,
+     "reasoning_output_tokens": 168
+    },
+    "turns": 1
+   }
+  ],
+  "error": ""
+ },
+ "build_ok": true,
+ "build_seconds": 0.7874230420000004,
+ "runs": [
+  {
+   "outcome": "pass",
+   "seconds": 5.187380584000039,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 5.2784282499999335,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 5.210532833000002,
+   "message": ""
+  }
+ ],
+ "repeats_planned": 3,
+ "started_utc": "2026-12-16T10:58:34+00:00",
+ "finished_utc": "2026-12-16T11:00:25+00:00",
+ "code_commit": "25ac6c5",
+ "screen_format": null
+}

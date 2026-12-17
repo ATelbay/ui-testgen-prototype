@@ -1,0 +1,73 @@
+run_id,scenario,method,provider,generation_status,build_ok,passes,planned,audit_ok,passes_audited,gen_seconds,llm_calls,repairs,tokens_input,tokens_cached,tokens_output,outcomes,set,source,fd_eligible,fd_detected,fd_outcomes,tokens_uncached
+jetchat_emoji__A__agy__g1,jetchat_emoji,A,agy,completed,True,3,3,True,3,120.3,1,,329878,282098,5502,pass pass pass,held_out,results/iter2,True,True,fail fail fail,47780
+jetchat_emoji__A__claude__g1,jetchat_emoji,A,claude,completed,True,3,3,True,3,70.9,1,,334878,316452,3479,pass pass pass,held_out,results/iter2,True,True,fail fail fail,18426
+jetchat_emoji__A__codex__g1,jetchat_emoji,A,codex,completed,True,3,3,True,3,94.0,1,,571217,547777,2302,pass pass pass,held_out,results/iter2,True,True,fail fail fail,23440
+jetchat_emoji__C__agy__g1,jetchat_emoji,C1,agy,completed,True,3,3,False,0,70.3,6,0,67579,0,2364,pass pass pass,held_out,results/iter2,True,False,pass pass pass,67579
+jetchat_emoji__C__claude__g1,jetchat_emoji,C1,claude,completed,True,3,3,False,0,39.5,6,0,46171,3894,439,pass pass pass,held_out,results/iter2,True,True,fail fail fail,42277
+jetchat_emoji__C__codex__g1,jetchat_emoji,C1,codex,completed,True,3,3,False,0,63.4,6,0,135953,103680,196,pass pass pass,held_out,results/iter2,True,True,fail fail fail,32273
+jetchat_emoji__B2__agy__g1,jetchat_emoji,B2,agy,completed,True,0,3,False,0,82.4,6,0,68647,0,4776,fail fail fail,held_out,results/iter2,False,False,,68647
+jetchat_emoji__B2__claude__g1,jetchat_emoji,B2,claude,completed,True,0,3,False,0,35.5,6,0,48403,3894,1107,fail fail fail,held_out,results/iter2,False,False,,44509
+jetchat_emoji__B2__codex__g1,jetchat_emoji,B2,codex,completed,True,0,3,False,0,61.1,6,0,137059,83712,296,fail fail fail,held_out,results/iter2,False,False,,53347
+jetchat_emoji__C2__agy__g1,jetchat_emoji,C2,agy,unresolved,False,0,3,False,0,135.7,8,3,91210,0,11948,,held_out,results/iter2,False,False,,91210
+jetchat_emoji__C2__claude__g1,jetchat_emoji,C2,claude,unresolved,False,0,3,False,0,55.4,8,3,73706,5192,3424,,held_out,results/iter2,False,False,,68514
+jetchat_emoji__C2__codex__g1,jetchat_emoji,C2,codex,unresolved,False,0,3,False,0,70.0,8,3,183686,110976,450,,held_out,results/iter2,False,False,,72710
+jetchat_info__A__agy__g1,jetchat_info,A,agy,completed,True,3,3,True,3,69.6,1,,179965,144715,3605,pass pass pass,held_out,results/iter2,True,True,fail fail fail,35250
+jetchat_info__A__claude__g1,jetchat_info,A,claude,completed,True,3,3,True,3,51.2,1,,177329,163483,2122,pass pass pass,held_out,results/iter2,True,True,fail fail fail,13846
+jetchat_info__A__codex__g1,jetchat_info,A,codex,completed,True,3,3,True,3,90.2,1,,421842,400841,2304,pass pass pass,held_out,results/iter2,True,True,fail fail fail,21001
+jetchat_info__C__agy__g1,jetchat_info,C1,agy,completed,True,3,3,False,0,64.6,5,0,52201,0,2938,pass pass pass,held_out,results/iter2,True,True,fail fail fail,52201
+jetchat_info__C__claude__g1,jetchat_info,C1,claude,completed,True,3,3,False,0,35.5,5,0,35491,3245,913,pass pass pass,held_out,results/iter2,True,True,fail fail fail,32246
+jetchat_info__C__codex__g1,jetchat_info,C1,codex,completed,True,3,3,False,0,73.7,6,1,129488,77056,850,pass pass pass,held_out,results/iter2,True,True,fail fail fail,52432
+jetchat_info__B2__agy__g1,jetchat_info,B2,agy,completed,True,3,3,True,3,70.0,6,0,64163,0,3817,pass pass pass,held_out,results/iter2,True,True,fail fail fail,64163
+jetchat_info__B2__claude__g1,jetchat_info,B2,claude,completed,True,3,3,True,3,36.4,6,0,43805,3894,1681,pass pass pass,held_out,results/iter2,True,True,fail fail fail,39911
+jetchat_info__B2__codex__g1,jetchat_info,B2,codex,completed,True,3,3,True,3,63.0,6,0,136535,83712,597,pass pass pass,held_out,results/iter2,True,True,fail fail fail,52823
+jetchat_info__C2__agy__g1,jetchat_info,C2,agy,completed,True,3,3,True,3,80.8,6,0,64117,0,5022,pass pass pass,held_out,results/iter2,True,True,fail fail fail,64117
+jetchat_info__C2__claude__g1,jetchat_info,C2,claude,completed,True,3,3,True,3,32.9,6,0,40148,3894,1262,pass pass pass,held_out,results/iter2,True,True,fail fail fail,36254
+jetchat_info__C2__codex__g1,jetchat_info,C2,codex,completed,True,3,3,True,3,58.8,6,0,136516,90368,451,pass pass pass,held_out,results/iter2,True,True,fail fail fail,46148
+reply_open_back__A__agy__g1,reply_open_back,A,agy,completed,True,3,3,False,0,85.3,1,,228488,187625,4562,pass pass pass,held_out,results/iter2,True,True,fail fail fail,40863
+reply_open_back__A__claude__g1,reply_open_back,A,claude,completed,True,3,3,False,0,50.3,1,,219814,179060,2305,pass pass pass,held_out,results/iter2,True,True,fail fail fail,40754
+reply_open_back__A__codex__g1,reply_open_back,A,codex,completed,True,3,3,True,3,158.5,1,,751365,714508,4808,pass pass pass,held_out,results/iter2,True,True,fail fail fail,36857
+reply_open_back__C__agy__g1,reply_open_back,C1,agy,completed,True,3,3,False,0,70.3,5,0,54740,0,3589,pass pass pass,held_out,results/iter2,True,True,fail fail fail,54740
+reply_open_back__C__claude__g1,reply_open_back,C1,claude,completed,True,3,3,False,0,45.2,6,0,51361,3894,1411,pass pass pass,held_out,results/iter2,True,True,fail fail fail,47467
+reply_open_back__C__codex__g1,reply_open_back,C1,codex,completed,True,3,3,False,0,69.1,6,0,137597,97024,561,pass pass pass,held_out,results/iter2,True,True,fail fail fail,40573
+reply_open_back__B2__agy__g1,reply_open_back,B2,agy,completed,True,3,3,True,3,84.2,6,0,66573,0,5592,pass pass pass,held_out,results/iter2,True,True,fail fail fail,66573
+reply_open_back__B2__claude__g1,reply_open_back,B2,claude,completed,True,3,3,True,3,35.5,6,0,44585,3894,1133,pass pass pass,held_out,results/iter2,True,True,fail fail fail,40691
+reply_open_back__B2__codex__g1,reply_open_back,B2,codex,completed,True,3,3,True,3,65.8,6,0,138661,90368,685,pass pass pass,held_out,results/iter2,True,True,fail fail fail,48293
+reply_open_back__C2__agy__g1,reply_open_back,C2,agy,completed,True,3,3,True,3,101.0,7,1,78427,0,7403,pass pass pass,held_out,results/iter2,True,True,fail fail fail,78427
+reply_open_back__C2__claude__g1,reply_open_back,C2,claude,completed,True,3,3,True,3,35.2,6,0,45774,3894,1325,pass pass pass,held_out,results/iter2,True,True,fail fail fail,41880
+reply_open_back__C2__codex__g1,reply_open_back,C2,codex,completed,True,3,3,True,3,84.8,8,2,182202,111616,1083,pass pass pass,held_out,results/iter2,True,True,fail fail fail,70586
+jetchat_profile__A__agy__g1,jetchat_profile,A,agy,completed,True,3,3,True,3,106.8,1,,166432,135419,4325,pass pass pass,pilot,results/pilot,True,True,fail fail fail,31013
+jetchat_profile__A__claude__g1,jetchat_profile,A,claude,completed,True,3,3,True,3,65.1,1,,245072,230704,2381,pass pass pass,pilot,results/pilot,True,True,fail fail fail,14368
+jetchat_profile__A__codex__g1,jetchat_profile,A,codex,completed,True,3,3,True,3,98.2,1,,487320,465377,2450,pass pass pass,pilot,results/pilot,True,True,fail fail fail,21943
+jetchat_profile__C__agy__g1,jetchat_profile,C1,agy,completed,True,3,3,True,3,67.1,6,0,61621,0,2679,pass pass pass,pilot,results/pilot_v2,True,True,fail fail fail,61621
+jetchat_profile__C__claude__g1,jetchat_profile,C1,claude,completed,True,3,3,True,3,38.1,6,0,38315,3894,390,pass pass pass,pilot,results/pilot_v2,True,True,fail fail fail,34421
+jetchat_profile__C__codex__g1,jetchat_profile,C1,codex,completed,True,3,3,True,3,71.6,6,0,128763,87552,211,pass pass pass,pilot,results/pilot_v2,True,True,fail fail fail,41211
+jetchat_profile__B2__agy__g1,jetchat_profile,B2,agy,completed,True,3,3,True,3,65.2,6,0,62500,0,3046,pass pass pass,pilot,results/iter2,True,True,fail fail fail,62500
+jetchat_profile__B2__claude__g1,jetchat_profile,B2,claude,completed,True,3,3,True,3,32.4,6,0,35041,3894,1012,pass pass pass,pilot,results/iter2,True,True,fail fail fail,31147
+jetchat_profile__B2__codex__g1,jetchat_profile,B2,codex,completed,True,3,3,True,3,54.7,6,0,135105,110336,218,pass pass pass,pilot,results/iter2,True,True,fail fail fail,24769
+jetchat_profile__C2__agy__g1,jetchat_profile,C2,agy,completed,True,3,3,True,3,65.9,6,0,62447,0,3026,pass pass pass,pilot,results/iter2,True,True,fail fail fail,62447
+jetchat_profile__C2__claude__g1,jetchat_profile,C2,claude,completed,True,3,3,True,3,33.5,6,0,43171,3894,1322,pass pass pass,pilot,results/iter2,True,True,fail fail fail,39277
+jetchat_profile__C2__codex__g1,jetchat_profile,C2,codex,completed,True,3,3,True,3,53.6,6,0,135167,97024,245,pass pass pass,pilot,results/iter2,True,True,fail fail fail,38143
+jetchat_send__A__agy__g1,jetchat_send,A,agy,completed,True,3,3,True,3,106.7,1,,196941,139984,4794,pass pass pass,pilot,results/pilot,True,True,fail fail fail,56957
+jetchat_send__A__claude__g1,jetchat_send,A,claude,completed,True,3,3,True,3,44.4,1,,177014,161619,2396,pass pass pass,pilot,results/pilot,True,True,fail fail fail,15395
+jetchat_send__A__codex__g1,jetchat_send,A,codex,completed,True,3,3,True,3,112.7,1,,482141,460490,2932,pass pass pass,pilot,results/pilot,True,True,fail fail fail,21651
+jetchat_send__C__agy__g1,jetchat_send,C1,agy,completed,True,3,3,True,3,61.4,5,0,53670,0,2888,pass pass pass,pilot,results/pilot_v2,True,True,fail fail fail,53670
+jetchat_send__C__claude__g1,jetchat_send,C1,claude,completed,True,3,3,True,3,34.3,5,0,37617,3245,896,pass pass pass,pilot,results/pilot_v2,True,True,fail fail fail,34372
+jetchat_send__C__codex__g1,jetchat_send,C1,codex,completed,True,3,3,True,3,60.8,5,0,109013,79744,201,pass pass pass,pilot,results/pilot_v2,True,True,fail fail fail,29269
+jetchat_send__B2__agy__g1,jetchat_send,B2,agy,completed,True,3,3,True,3,59.1,5,0,54454,0,3078,pass pass pass,pilot,results/iter2,True,True,fail fail fail,54454
+jetchat_send__B2__claude__g1,jetchat_send,B2,claude,completed,True,3,3,True,3,29.8,5,0,36465,3245,900,pass pass pass,pilot,results/iter2,True,True,fail fail fail,33220
+jetchat_send__B2__codex__g1,jetchat_send,B2,codex,completed,True,3,3,True,3,52.3,5,0,114452,103040,228,pass pass pass,pilot,results/iter2,True,True,fail fail fail,11412
+jetchat_send__C2__agy__g1,jetchat_send,C2,agy,completed,True,3,3,True,3,64.0,5,0,54481,0,3344,pass pass pass,pilot,results/iter2,True,True,fail fail fail,54481
+jetchat_send__C2__claude__g1,jetchat_send,C2,claude,completed,True,3,3,True,3,28.2,5,0,27086,3245,352,pass pass pass,pilot,results/iter2,True,True,fail fail fail,23841
+jetchat_send__C2__codex__g1,jetchat_send,C2,codex,completed,True,3,3,True,3,58.0,6,1,137730,83072,339,pass pass pass,pilot,results/iter2,True,True,fail fail fail,54658
+reply_search__A__agy__g1,reply_search,A,agy,completed,True,3,3,True,3,163.0,1,,445254,386085,7733,pass pass pass,pilot,results/pilot,True,True,fail fail fail,59169
+reply_search__A__claude__g1,reply_search,A,claude,completed,True,3,3,True,3,124.0,1,,268232,249078,3802,pass pass pass,pilot,results/pilot,True,True,fail fail fail,19154
+reply_search__A__codex__g1,reply_search,A,codex,completed,True,1,3,True,1,118.2,1,,547700,523126,3350,pass fail fail,pilot,results/pilot,True,True,fail fail fail,24574
+reply_search__C__agy__g1,reply_search,C1,agy,completed,True,1,3,False,0,97.5,7,0,73361,0,5763,fail pass fail,pilot,results/pilot_v2,True,True,fail fail fail,73361
+reply_search__C__claude__g1,reply_search,C1,claude,completed,True,2,3,False,0,48.7,7,0,53422,4543,1347,fail pass pass,pilot,results/pilot_v2,True,True,fail fail fail,48879
+reply_search__C__codex__g1,reply_search,C1,codex,completed,True,2,3,False,0,86.5,7,0,151529,105728,374,fail pass pass,pilot,results/pilot_v2,True,True,fail fail fail,45801
+reply_search__B2__agy__g1,reply_search,B2,agy,completed,True,3,3,True,3,81.4,6,0,64504,0,5470,pass pass pass,pilot,results/iter2,True,True,fail fail fail,64504
+reply_search__B2__claude__g1,reply_search,B2,claude,completed,True,3,3,True,3,36.7,6,0,45338,3894,1559,pass pass pass,pilot,results/iter2,True,True,fail fail fail,41444
+reply_search__B2__codex__g1,reply_search,B2,codex,completed,True,3,3,True,3,59.1,6,0,136642,103680,362,pass pass pass,pilot,results/iter2,True,True,fail fail fail,32962
+reply_search__C2__agy__g1,reply_search,C2,agy,completed,True,3,3,True,3,80.6,6,0,64370,0,5130,pass pass pass,pilot,results/iter2,True,True,fail fail fail,64370
+reply_search__C2__claude__g1,reply_search,C2,claude,completed,True,3,3,True,3,37.0,6,0,46263,3894,1533,pass pass pass,pilot,results/iter2,True,True,fail fail fail,42369
+reply_search__C2__codex__g1,reply_search,C2,codex,completed,True,3,3,True,3,59.4,6,0,136499,110336,350,pass pass pass,pilot,results/iter2,True,True,fail fail fail,26163
