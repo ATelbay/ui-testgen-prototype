@@ -9,9 +9,10 @@ import shutil
 import subprocess
 import sys
 
-from analysis.pilot_metrics import tokens
-
 from . import device, llm, planner2, runner
+
+sys.path.insert(0, str(runner.ROOT))  # analysis/ lives next to src/, not inside the package
+from analysis.pilot_metrics import tokens  # noqa: E402
 from .emit_uiautomator import class_name_for, emit
 from .ir import TestIR
 
