@@ -1,0 +1,180 @@
+{
+ "status": "repaired",
+ "ir": {
+  "ir_version": 2,
+  "scenario_id": "reply_open_back",
+  "app": "com.example.reply",
+  "checkpoints": [
+   {
+    "id": "E1",
+    "expected": "The opened email thread has the title 'High school reunion?'."
+   },
+   {
+    "id": "E2",
+    "expected": "After going back, the inbox with the search field 'Search emails' is shown and the thread is no longer shown."
+   }
+  ],
+  "steps": [
+   {
+    "say": "Open the email 'High school reunion?' from the inbox.",
+    "type": "tap",
+    "target": {
+     "class_name": "android.view.View",
+     "clickable": true,
+     "has_descendant": {
+      "text": "High school reunion?"
+     }
+    }
+   },
+   {
+    "say": "The opened email thread has the title 'High school reunion?'.",
+    "type": "assert_visible",
+    "target": {
+     "text": "High school reunion?",
+     "class_name": "android.widget.TextView",
+     "has_parent": {
+      "class_name": "android.view.View",
+      "has_descendant": {
+       "text": "7 messages"
+      }
+     }
+    },
+    "checkpoint": "E1",
+    "kind": "result"
+   },
+   {
+    "say": "Go back to the inbox.",
+    "type": "back"
+   },
+   {
+    "say": "After going back, the inbox with the search field 'Search emails' is shown.",
+    "type": "assert_visible",
+    "target": {
+     "text": "Search emails",
+     "class_name": "android.widget.TextView"
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   },
+   {
+    "say": "The email thread is no longer shown.",
+    "type": "assert_absent",
+    "target": {
+     "text": "7 messages"
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "index": 1,
+   "type": "tap",
+   "trigger": null,
+   "method": null,
+   "old_target": null,
+   "new_target": null,
+   "rename_map": {},
+   "paired": null,
+   "llm_calls": 0,
+   "usage": [],
+   "attempts": []
+  },
+  {
+   "index": 2,
+   "type": "assert_visible",
+   "trigger": "absent",
+   "method": "det",
+   "old_target": {
+    "text": "High school reunion?",
+    "class_name": "android.widget.TextView",
+    "has_parent": {
+     "class_name": "android.view.View",
+     "has_descendant": {
+      "text": "7 Messages"
+     }
+    }
+   },
+   "new_target": {
+    "text": "High school reunion?",
+    "class_name": "android.widget.TextView",
+    "has_parent": {
+     "class_name": "android.view.View",
+     "has_descendant": {
+      "text": "7 messages"
+     }
+    }
+   },
+   "rename_map": {
+    "7 Messages": "7 messages",
+    "Google Express": "Sandra Adams",
+    "Google": "Sandra",
+    "Delivered": "Recipe to try",
+    "Your shoes should be waiting for you at home!": "Raspberry Pie: We should make this pie recipe tonight! The filling is very quick to put together.",
+    "Ali Connors": "Frank Hawkins",
+    "Ali": "Frank",
+    "I'll be in your neighborhood doing errands and was hoping to catch you for a coffee this Saturday. If you don't have anything scheduled, it would be great to see you! It feels like its been forever.\n\nIf we do get a chance to get together, remind me to tell you about Kim. She stopped over at the house to say hey to the kids and told me all about her trip to Mexico.\n\nTalk to you soon,\n\nAli": "Your update, 0.1.1, is now live on the Play Store and available for your alpha users to start testing.\n\nYour alpha testers will be automatically notified. If you'd rather send them a link directly, go to your Google Play Console and follow the instructions for obtaining an open alpha testing link."
+   },
+   "paired": true,
+   "llm_calls": 0,
+   "usage": [],
+   "attempts": []
+  },
+  {
+   "index": 3,
+   "type": "back",
+   "trigger": null,
+   "method": null,
+   "old_target": null,
+   "new_target": null,
+   "rename_map": {},
+   "paired": null,
+   "llm_calls": 0,
+   "usage": [],
+   "attempts": []
+  },
+  {
+   "index": 4,
+   "type": "assert_visible",
+   "trigger": null,
+   "method": null,
+   "old_target": null,
+   "new_target": null,
+   "rename_map": {},
+   "paired": null,
+   "llm_calls": 0,
+   "usage": [],
+   "attempts": []
+  },
+  {
+   "index": 5,
+   "type": "assert_absent",
+   "trigger": "vacuous",
+   "method": "det",
+   "old_target": {
+    "text": "7 Messages"
+   },
+   "new_target": {
+    "text": "7 messages"
+   },
+   "rename_map": {
+    "7 Messages": "7 messages",
+    "Google Express": "Sandra Adams",
+    "Google": "Sandra",
+    "Delivered": "Recipe to try",
+    "Your shoes should be waiting for you at home!": "Raspberry Pie: We should make this pie recipe tonight! The filling is very quick to put together.",
+    "Ali Connors": "Frank Hawkins",
+    "Ali": "Frank",
+    "I'll be in your neighborhood doing errands and was hoping to catch you for a coffee this Saturday. If you don't have anything scheduled, it would be great to see you! It feels like its been forever.\n\nIf we do get a chance to get together, remind me to tell you about Kim. She stopped over at the house to say hey to the kids and told me all about her trip to Mexico.\n\nTalk to you soon,\n\nAli": "Your update, 0.1.1, is now live on the Play Store and available for your alpha users to start testing.\n\nYour alpha testers will be automatically notified. If you'd rather send them a link directly, go to your Google Play Console and follow the instructions for obtaining an open alpha testing link."
+   },
+   "paired": true,
+   "llm_calls": 0,
+   "usage": [],
+   "attempts": []
+  }
+ ],
+ "seconds": 14.32637629200002,
+ "llm_calls": 0,
+ "error": ""
+}

@@ -1,0 +1,91 @@
+{
+ "run_id": "reply_open_back__C__agy__g1",
+ "scenario_id": "reply_open_back",
+ "package": "com.example.reply",
+ "method": "C",
+ "provider": "agy",
+ "model": "gemini-4-neon-medium",
+ "generation_status": "completed",
+ "generation": {
+  "seconds": 70.32197670799997,
+  "llm_calls": 5,
+  "repairs": 0,
+  "usage": [
+   {
+    "usage": {
+     "input_tokens": 10866,
+     "output_tokens": 453,
+     "thinking_tokens": 404,
+     "cache_read_tokens": 0,
+     "total_tokens": 11319
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 10892,
+     "output_tokens": 871,
+     "thinking_tokens": 830,
+     "cache_read_tokens": 0,
+     "total_tokens": 11763
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 10935,
+     "output_tokens": 873,
+     "thinking_tokens": 830,
+     "cache_read_tokens": 0,
+     "total_tokens": 11808
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 10997,
+     "output_tokens": 833,
+     "thinking_tokens": 782,
+     "cache_read_tokens": 0,
+     "total_tokens": 11830
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 11050,
+     "output_tokens": 559,
+     "thinking_tokens": 553,
+     "cache_read_tokens": 0,
+     "total_tokens": 11609
+    },
+    "num_turns": 1
+   }
+  ],
+  "error": ""
+ },
+ "build_ok": true,
+ "build_seconds": 0.7307335000000421,
+ "runs": [
+  {
+   "outcome": "pass",
+   "seconds": 3.9738714579998486,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 3.833765416999995,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 3.8254290840000067,
+   "message": ""
+  }
+ ],
+ "repeats_planned": 3,
+ "started_utc": "2026-12-16T11:05:43+00:00",
+ "finished_utc": "2026-12-16T11:07:06+00:00",
+ "code_commit": "25ac6c5",
+ "screen_format": 2
+}

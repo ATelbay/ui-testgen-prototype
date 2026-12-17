@@ -1,0 +1,112 @@
+{
+ "run_id": "jetchat_emoji__C2__agy__g1",
+ "scenario_id": "jetchat_emoji",
+ "package": "com.example.compose.jetchat",
+ "method": "C2",
+ "provider": "agy",
+ "model": "gemini-4-neon-medium",
+ "generation_status": "unresolved",
+ "generation": {
+  "seconds": 135.70723775,
+  "llm_calls": 8,
+  "repairs": 3,
+  "usage": [
+   {
+    "usage": {
+     "input_tokens": 10858,
+     "output_tokens": 664,
+     "thinking_tokens": 620,
+     "cache_read_tokens": 0,
+     "total_tokens": 11522
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 11879,
+     "output_tokens": 479,
+     "thinking_tokens": 431,
+     "cache_read_tokens": 0,
+     "total_tokens": 12358
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 11919,
+     "output_tokens": 476,
+     "thinking_tokens": 443,
+     "cache_read_tokens": 0,
+     "total_tokens": 12395
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 11924,
+     "output_tokens": 506,
+     "thinking_tokens": 465,
+     "cache_read_tokens": 0,
+     "total_tokens": 12430
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 10997,
+     "output_tokens": 2147,
+     "thinking_tokens": 2066,
+     "cache_read_tokens": 0,
+     "total_tokens": 13144
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 11302,
+     "output_tokens": 3113,
+     "thinking_tokens": 3026,
+     "cache_read_tokens": 0,
+     "total_tokens": 14415
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 11043,
+     "output_tokens": 1463,
+     "thinking_tokens": 1384,
+     "cache_read_tokens": 0,
+     "total_tokens": 12506
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 11288,
+     "output_tokens": 3100,
+     "thinking_tokens": 3016,
+     "cache_read_tokens": 0,
+     "total_tokens": 14388
+    },
+    "num_turns": 1
+   }
+  ],
+  "error": "",
+  "rejected": {
+   "invalid": 2,
+   "non_discriminating": 0,
+   "done_rejected": 0,
+   "parse_error": 2,
+   "value_changed": 0
+  }
+ },
+ "build_ok": false,
+ "build_seconds": null,
+ "runs": [],
+ "repeats_planned": 3,
+ "started_utc": "2026-12-16T10:23:45+00:00",
+ "finished_utc": "2026-12-16T10:26:00+00:00",
+ "code_commit": "25ac6c5",
+ "screen_format": null
+}

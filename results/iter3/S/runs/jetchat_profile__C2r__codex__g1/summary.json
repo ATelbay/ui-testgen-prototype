@@ -1,0 +1,108 @@
+{
+ "run_id": "jetchat_profile__C2r__codex__g1",
+ "scenario_id": "jetchat_profile",
+ "package": "com.example.compose.jetchat",
+ "method": "C2r",
+ "provider": "codex",
+ "model": "gpt-6.2-sol",
+ "generation_status": "completed",
+ "generation": {
+  "seconds": 59.36845895800002,
+  "llm_calls": 6,
+  "repairs": 0,
+  "usage": [
+   {
+    "usage": {
+     "input_tokens": 22820,
+     "cached_input_tokens": 20608,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 37,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 22406,
+     "cached_input_tokens": 13952,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 39,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 22395,
+     "cached_input_tokens": 20608,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 44,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 22442,
+     "cached_input_tokens": 20608,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 41,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 19499,
+     "cached_input_tokens": 8576,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 51,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 22552,
+     "cached_input_tokens": 20608,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 9,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   }
+  ],
+  "error": "",
+  "rejected": {
+   "invalid": 0,
+   "non_discriminating": 0,
+   "done_rejected": 0,
+   "parse_error": 0,
+   "value_changed": 0
+  }
+ },
+ "build_ok": true,
+ "build_seconds": 0.7655442080001649,
+ "runs": [
+  {
+   "outcome": "pass",
+   "seconds": 4.665333333000035,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 4.679463250000026,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 4.440268167000113,
+   "message": ""
+  }
+ ],
+ "repeats_planned": 3,
+ "started_utc": "2026-12-16T17:12:57+00:00",
+ "finished_utc": "2026-12-16T17:14:12+00:00",
+ "code_commit": "03abd8b",
+ "screen_format": null
+}

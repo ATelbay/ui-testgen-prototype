@@ -1,0 +1,9 @@
+set,method,generations,spr_raw_pct,audit_ok,spr_audited_pct,fd_detected,fd_detected_stable,median_gen_seconds,median_tokens_output,median_tokens_uncached,median_tokens_input
+held_out,A,9,100.0,7/9,77.8,9/9,9/9,85.3,3479,35250,329878
+held_out,C1,9,100.0,0/9,0.0,8/9,8/9,64.6,913,47467,54740
+held_out,B2,9,66.7,6/9,66.7,6/6,6/6,63.0,1133,52823,66573
+held_out,C2,9,66.7,6/9,66.7,6/6,6/6,70.0,1325,68514,78427
+pilot,A,9,92.6,9/9,92.6,9/9,8/8,106.8,3350,21943,268232
+pilot,C1,9,85.2,6/9,66.7,9/9,6/6,61.4,896,45801,61621
+pilot,B2,9,100.0,9/9,100.0,9/9,9/9,54.7,1012,33220,62500
+pilot,C2,9,100.0,9/9,100.0,9/9,9/9,58.0,1322,42369,62447

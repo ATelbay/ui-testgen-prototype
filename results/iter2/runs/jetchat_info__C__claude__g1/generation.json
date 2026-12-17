@@ -1,0 +1,574 @@
+{
+ "method": "C",
+ "provider": "claude",
+ "scenario_id": "jetchat_info",
+ "status": "completed",
+ "ir": {
+  "ir_version": 1,
+  "scenario_id": "jetchat_info",
+  "app": "com.example.compose.jetchat",
+  "steps": [
+   {
+    "say": "In the 'composers' chat, open the channel information",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Information"
+     }
+    }
+   },
+   {
+    "say": "The dialog says 'Functionality not available 🙈'.",
+    "type": "assert_visible",
+    "target": {
+     "text": "Functionality not available 🙈"
+    }
+   },
+   {
+    "say": "close the dialog that appears",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "text": "CLOSE"
+     }
+    }
+   },
+   {
+    "say": "After closing, the dialog is no longer shown and the chat 'composers' is visible.",
+    "type": "assert_visible",
+    "target": {
+     "text": "composers"
+    }
+   }
+  ]
+ },
+ "steps": [
+  {
+   "step_no": 1,
+   "snapshot_ms": 2086.65454100003,
+   "screen_nodes": 75,
+   "attempts": [
+    {
+     "call": {
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"In the 'composers' chat, open the channel information\", \"type\": \"tap\", \"target\": {\"clickable\": true, \"has_descendant\": {\"content_desc\": \"Information\"}}}}",
+      "seconds": 2.8719255830000066,
+      "usage": {
+       "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 4485,
+        "cache_read_input_tokens": 649,
+        "output_tokens": 67,
+        "output_tokens_details": {
+         "thinking_tokens": 0
+        },
+        "server_tool_use": {
+         "web_search_requests": 0,
+         "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+         "ephemeral_1h_input_tokens": 4485,
+         "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+         {
+          "input_tokens": 2,
+          "output_tokens": 67,
+          "cache_read_input_tokens": 649,
+          "cache_creation_input_tokens": 4485,
+          "cache_creation": {
+           "ephemeral_5m_input_tokens": 0,
+           "ephemeral_1h_input_tokens": 4485
+          },
+          "type": "message"
+         }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+       },
+       "modelUsage": {
+        "claude-haiku-5-5": {
+         "inputTokens": 2861,
+         "outputTokens": 194,
+         "cacheReadInputTokens": 0,
+         "cacheCreationInputTokens": 0,
+         "webSearchRequests": 0,
+         "costUSD": 0.00038310000000000004,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 176,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 0,
+         "canonicalModel": "claude-haiku-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        },
+        "claude-opus-5-5": {
+         "inputTokens": 2,
+         "outputTokens": 67,
+         "cacheReadInputTokens": 649,
+         "cacheCreationInputTokens": 4485,
+         "webSearchRequests": 0,
+         "costUSD": 0.037357800000000004,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 0,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 4485,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "num_turns": 1,
+       "total_cost_usd": 0.0377409
+      },
+      "error": "success",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "In the 'composers' chat, open the channel information",
+      "type": "tap",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "content_desc": "Information"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "In the 'composers' chat, open the channel information",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Information"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 2,
+   "snapshot_ms": 2028.2598750000034,
+   "screen_nodes": 12,
+   "attempts": [
+    {
+     "call": {
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"The dialog says 'Functionality not available 🙈'.\", \"type\": \"assert_visible\", \"target\": {\"text\": \"Functionality not available 🙈\"}}}",
+      "seconds": 2.7193648339999754,
+      "usage": {
+       "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 3657,
+        "cache_read_input_tokens": 649,
+        "output_tokens": 63,
+        "output_tokens_details": {
+         "thinking_tokens": 0
+        },
+        "server_tool_use": {
+         "web_search_requests": 0,
+         "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+         "ephemeral_1h_input_tokens": 3657,
+         "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+         {
+          "input_tokens": 2,
+          "output_tokens": 63,
+          "cache_read_input_tokens": 649,
+          "cache_creation_input_tokens": 3657,
+          "cache_creation": {
+           "ephemeral_5m_input_tokens": 0,
+           "ephemeral_1h_input_tokens": 3657
+          },
+          "type": "message"
+         }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+       },
+       "modelUsage": {
+        "claude-haiku-5-5": {
+         "inputTokens": 2035,
+         "outputTokens": 159,
+         "cacheReadInputTokens": 0,
+         "cacheCreationInputTokens": 0,
+         "webSearchRequests": 0,
+         "costUSD": 0.000283,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 141,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 0,
+         "canonicalModel": "claude-haiku-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        },
+        "claude-opus-5-5": {
+         "inputTokens": 2,
+         "outputTokens": 63,
+         "cacheReadInputTokens": 649,
+         "cacheCreationInputTokens": 3657,
+         "webSearchRequests": 0,
+         "costUSD": 0.030653800000000002,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 0,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 3657,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "num_turns": 1,
+       "total_cost_usd": 0.0309368
+      },
+      "error": "success",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "The dialog says 'Functionality not available 🙈'.",
+      "type": "assert_visible",
+      "target": {
+       "text": "Functionality not available 🙈"
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "The dialog says 'Functionality not available 🙈'.",
+    "type": "assert_visible",
+    "target": {
+     "text": "Functionality not available 🙈"
+    }
+   }
+  },
+  {
+   "step_no": 3,
+   "snapshot_ms": 2009.4428340000263,
+   "screen_nodes": 12,
+   "attempts": [
+    {
+     "call": {
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"close the dialog that appears\", \"type\": \"tap\", \"target\": {\"clickable\": true, \"has_descendant\": {\"text\": \"CLOSE\"}}}}",
+      "seconds": 2.8909206249999784,
+      "usage": {
+       "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 3707,
+        "cache_read_input_tokens": 649,
+        "output_tokens": 60,
+        "output_tokens_details": {
+         "thinking_tokens": 0
+        },
+        "server_tool_use": {
+         "web_search_requests": 0,
+         "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+         "ephemeral_1h_input_tokens": 3707,
+         "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+         {
+          "input_tokens": 2,
+          "output_tokens": 60,
+          "cache_read_input_tokens": 649,
+          "cache_creation_input_tokens": 3707,
+          "cache_creation": {
+           "ephemeral_5m_input_tokens": 0,
+           "ephemeral_1h_input_tokens": 3707
+          },
+          "type": "message"
+         }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+       },
+       "modelUsage": {
+        "claude-opus-5-5": {
+         "inputTokens": 2,
+         "outputTokens": 60,
+         "cacheReadInputTokens": 649,
+         "cacheCreationInputTokens": 3707,
+         "webSearchRequests": 0,
+         "costUSD": 0.0309938,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 0,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 3707,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "num_turns": 1,
+       "total_cost_usd": 0.0309938
+      },
+      "error": "success",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "close the dialog that appears",
+      "type": "tap",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "text": "CLOSE"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "close the dialog that appears",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "text": "CLOSE"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 4,
+   "snapshot_ms": 1999.3877500000394,
+   "screen_nodes": 75,
+   "attempts": [
+    {
+     "call": {
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"After closing, the dialog is no longer shown and the chat 'composers' is visible.\", \"type\": \"assert_visible\", \"target\": {\"text\": \"composers\"}}}",
+      "seconds": 3.998467625000046,
+      "usage": {
+       "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 4649,
+        "cache_read_input_tokens": 649,
+        "output_tokens": 180,
+        "output_tokens_details": {
+         "thinking_tokens": 117
+        },
+        "server_tool_use": {
+         "web_search_requests": 0,
+         "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+         "ephemeral_1h_input_tokens": 4649,
+         "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+         {
+          "input_tokens": 2,
+          "output_tokens": 180,
+          "cache_read_input_tokens": 649,
+          "cache_creation_input_tokens": 4649,
+          "cache_creation": {
+           "ephemeral_5m_input_tokens": 0,
+           "ephemeral_1h_input_tokens": 4649
+          },
+          "type": "message"
+         }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+       },
+       "modelUsage": {
+        "claude-haiku-5-5": {
+         "inputTokens": 3035,
+         "outputTokens": 20,
+         "cacheReadInputTokens": 0,
+         "cacheCreationInputTokens": 0,
+         "webSearchRequests": 0,
+         "costUSD": 0.00031350000000000003,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 0,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 0,
+         "canonicalModel": "claude-haiku-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        },
+        "claude-opus-5-5": {
+         "inputTokens": 2,
+         "outputTokens": 180,
+         "cacheReadInputTokens": 649,
+         "cacheCreationInputTokens": 4649,
+         "webSearchRequests": 0,
+         "costUSD": 0.0409298,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 117,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 4649,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "num_turns": 1,
+       "total_cost_usd": 0.041243300000000004
+      },
+      "error": "success",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "After closing, the dialog is no longer shown and the chat 'composers' is visible.",
+      "type": "assert_visible",
+      "target": {
+       "text": "composers"
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "After closing, the dialog is no longer shown and the chat 'composers' is visible.",
+    "type": "assert_visible",
+    "target": {
+     "text": "composers"
+    }
+   }
+  },
+  {
+   "step_no": 5,
+   "snapshot_ms": 2081.967167000016,
+   "screen_nodes": 75,
+   "attempts": [
+    {
+     "call": {
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "ok": true,
+      "text": "{\"done\": true}",
+      "seconds": 3.6803125829999885,
+      "usage": {
+       "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 4712,
+        "cache_read_input_tokens": 649,
+        "output_tokens": 148,
+        "output_tokens_details": {
+         "thinking_tokens": 140
+        },
+        "server_tool_use": {
+         "web_search_requests": 0,
+         "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+         "ephemeral_1h_input_tokens": 4712,
+         "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+         {
+          "input_tokens": 2,
+          "output_tokens": 148,
+          "cache_read_input_tokens": 649,
+          "cache_creation_input_tokens": 4712,
+          "cache_creation": {
+           "ephemeral_5m_input_tokens": 0,
+           "ephemeral_1h_input_tokens": 4712
+          },
+          "type": "message"
+         }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+       },
+       "modelUsage": {
+        "claude-haiku-5-5": {
+         "inputTokens": 3095,
+         "outputTokens": 22,
+         "cacheReadInputTokens": 0,
+         "cacheCreationInputTokens": 0,
+         "webSearchRequests": 0,
+         "costUSD": 0.00032050000000000004,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 0,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 0,
+         "canonicalModel": "claude-haiku-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        },
+        "claude-opus-5-5": {
+         "inputTokens": 2,
+         "outputTokens": 148,
+         "cacheReadInputTokens": 649,
+         "cacheCreationInputTokens": 4712,
+         "webSearchRequests": 0,
+         "costUSD": 0.0407938,
+         "contextWindow": 1000000,
+         "maxOutputTokens": 128000,
+         "thinkingTokens": 140,
+         "cacheCreationEphemeral5mInputTokens": 0,
+         "cacheCreationEphemeral1hInputTokens": 4712,
+         "canonicalModel": "claude-opus-5-5",
+         "provider": "firstParty",
+         "costBasis": "list"
+        }
+       },
+       "num_turns": 1,
+       "total_cost_usd": 0.0411143
+      },
+      "error": "success",
+      "raw_tail": ""
+     },
+     "step": null,
+     "verdict": "done",
+     "diagnostic": null
+    }
+   ],
+   "accepted": null
+  }
+ ],
+ "seconds": 35.47913725000001,
+ "llm_calls": 5,
+ "repairs": 0
+}

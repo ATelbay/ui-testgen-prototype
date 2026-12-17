@@ -1,0 +1,22 @@
+{
+  "scenario_id": "reply_open_back",
+  "app": "Reply (android/compose-samples)",
+  "package": "com.example.reply",
+  "scenario": "Open the email 'High school reunion?' from the inbox and go back to the inbox.",
+  "expected_results": [
+    "The opened email thread has the title 'High school reunion?'.",
+    "After going back, the inbox with the search field 'Search emails' is shown and the thread is no longer shown."
+  ],
+  "checkpoints": [
+    {"id": "CP1", "expected": "Thread title 'High school reunion?'", "screen": "thread of the opened email",
+     "evidence": "assertion that the thread screen shows the title 'High school reunion?' in its header (not the inbox list item and not only a message subject)"},
+    {"id": "CP2", "expected": "Inbox shown, thread gone", "screen": "inbox after going back",
+     "evidence": "assertion on the inbox (e.g. the search field) after going back, together with an assertion that the thread header is gone"}
+  ],
+  "forbidden": [
+    "asserting 'High school reunion?' only on the inbox screen for CP1",
+    "tapping by screen coordinates"
+  ],
+  "notes": "Reply shuffles the messages of every thread at launch; the subject may also appear as a message subject inside the thread.",
+  "held_out": true
+}

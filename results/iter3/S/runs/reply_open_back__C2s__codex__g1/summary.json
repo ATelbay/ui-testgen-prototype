@@ -1,0 +1,174 @@
+{
+ "run_id": "reply_open_back__C2s__codex__g1",
+ "scenario_id": "reply_open_back",
+ "package": "com.example.reply",
+ "method": "C2s",
+ "provider": "codex",
+ "model": "gpt-6.2-sol",
+ "generation_status": "completed",
+ "generation": {
+  "seconds": 100.16707637500002,
+  "llm_calls": 7,
+  "repairs": 1,
+  "usage": [
+   {
+    "usage": {
+     "input_tokens": 22978,
+     "cached_input_tokens": 13952,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 60,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1,
+    "cumulative": {
+     "input_tokens": 22978,
+     "cached_input_tokens": 13952,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 60,
+     "reasoning_output_tokens": 0
+    },
+    "session_turn": 0
+   },
+   {
+    "usage": {
+     "input_tokens": 24047,
+     "cached_input_tokens": 22975,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 83,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1,
+    "cumulative": {
+     "input_tokens": 47025,
+     "cached_input_tokens": 36927,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 143,
+     "reasoning_output_tokens": 0
+    },
+    "session_turn": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 25239,
+     "cached_input_tokens": 24044,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 128,
+     "reasoning_output_tokens": 70
+    },
+    "turns": 1,
+    "cumulative": {
+     "input_tokens": 72264,
+     "cached_input_tokens": 60971,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 271,
+     "reasoning_output_tokens": 70
+    },
+    "session_turn": 2
+   },
+   {
+    "usage": {
+     "input_tokens": 26547,
+     "cached_input_tokens": 25236,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 168,
+     "reasoning_output_tokens": 103
+    },
+    "turns": 1,
+    "cumulative": {
+     "input_tokens": 98811,
+     "cached_input_tokens": 86207,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 439,
+     "reasoning_output_tokens": 173
+    },
+    "session_turn": 3
+   },
+   {
+    "usage": {
+     "input_tokens": 27971,
+     "cached_input_tokens": 26544,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 929,
+     "reasoning_output_tokens": 801
+    },
+    "turns": 1,
+    "cumulative": {
+     "input_tokens": 126782,
+     "cached_input_tokens": 112751,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 1368,
+     "reasoning_output_tokens": 974
+    },
+    "session_turn": 4
+   },
+   {
+    "usage": {
+     "input_tokens": 28992,
+     "cached_input_tokens": 27968,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 550,
+     "reasoning_output_tokens": 464
+    },
+    "turns": 1,
+    "cumulative": {
+     "input_tokens": 155774,
+     "cached_input_tokens": 140719,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 1918,
+     "reasoning_output_tokens": 1438
+    },
+    "session_turn": 5
+   },
+   {
+    "usage": {
+     "input_tokens": 30899,
+     "cached_input_tokens": 28989,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 9,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1,
+    "cumulative": {
+     "input_tokens": 186673,
+     "cached_input_tokens": 169708,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 1927,
+     "reasoning_output_tokens": 1438
+    },
+    "session_turn": 6
+   }
+  ],
+  "error": "",
+  "rejected": {
+   "invalid": 0,
+   "non_discriminating": 0,
+   "done_rejected": 0,
+   "parse_error": 1,
+   "value_changed": 0
+  }
+ },
+ "build_ok": true,
+ "build_seconds": 0.8342005000000654,
+ "runs": [
+  {
+   "outcome": "pass",
+   "seconds": 4.009820582999964,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 3.805423625000003,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 3.861209916000007,
+   "message": ""
+  }
+ ],
+ "repeats_planned": 3,
+ "started_utc": "2026-12-16T17:00:14+00:00",
+ "finished_utc": "2026-12-16T17:02:07+00:00",
+ "code_commit": "03abd8b",
+ "screen_format": null
+}

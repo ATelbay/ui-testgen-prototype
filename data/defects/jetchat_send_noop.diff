@@ -1,0 +1,15 @@
+diff --git a/Jetchat/app/src/main/java/com/example/compose/jetchat/conversation/UserInput.kt b/Jetchat/app/src/main/java/com/example/compose/jetchat/conversation/UserInput.kt
+index 7e52cdc..9cf5298 100644
+--- a/Jetchat/app/src/main/java/com/example/compose/jetchat/conversation/UserInput.kt
++++ b/Jetchat/app/src/main/java/com/example/compose/jetchat/conversation/UserInput.kt
+@@ -187,9 +187,8 @@ fun UserInput(
+             onVideoMessageSent(currentVideoUri, content.trimWhitespace())
+             attachedVideoUri = null
+         } else if (content.isNotBlank()) {
+-            onMessageSent(content)
++            // seeded defect: message is not sent
+         }
+-        formattedTextState.clear()
+         isRecordingActive = false
+         resetScroll()
+         dismissKeyboard()

@@ -1,0 +1,73 @@
+run  jetchat_info__C2r__claude__g1
+  -> completed build ['pass', 'pass', 'pass'] 35.8 s
+run  jetchat_profile__C2s__claude__g1
+  -> completed build ['pass', 'pass', 'pass'] 30.7 s
+run  jetchat_emoji__C2r__agy__g1
+  -> unresolved no-build [] 125.2 s
+run  reply_open_back__C2r__claude__g1
+  -> completed build ['pass', 'pass', 'pass'] 42.4 s
+run  reply_search__C2s__agy__g1
+  -> completed build ['pass', 'pass', 'pass'] 71.8 s
+run  jetchat_send__C2s__codex__g1
+  -> completed build ['pass', 'pass', 'pass'] 51.0 s
+run  reply_search__C2s__claude__g1
+  -> completed build ['pass', 'pass', 'pass'] 34.2 s
+run  reply_open_back__C2s__codex__g1
+  -> completed build ['pass', 'pass', 'pass'] 100.2 s
+run  jetchat_send__C2r__codex__g1
+  -> completed build ['pass', 'pass', 'pass'] 53.7 s
+run  reply_open_back__C2s__agy__g1
+  -> completed build ['pass', 'pass', 'pass'] 66.8 s
+run  reply_search__C2s__codex__g1
+  -> completed build ['pass', 'pass', 'pass'] 59.9 s
+run  jetchat_info__C2r__codex__g1
+  -> completed build ['pass', 'pass', 'pass'] 64.8 s
+run  jetchat_info__C2r__agy__g1
+  -> completed build ['pass', 'pass', 'pass'] 80.5 s
+run  reply_open_back__C2r__codex__g1
+  -> completed build ['pass', 'pass', 'pass'] 79.1 s
+run  jetchat_info__C2s__agy__g1
+  -> completed build ['pass', 'pass', 'pass'] 60.2 s
+run  jetchat_send__C2s__agy__g1
+  -> completed build ['pass', 'pass', 'pass'] 59.1 s
+run  jetchat_profile__C2r__codex__g1
+  -> completed build ['pass', 'pass', 'pass'] 59.4 s
+run  reply_search__C2r__agy__g1
+  -> completed build ['pass', 'pass', 'pass'] 81.0 s
+run  jetchat_info__C2s__claude__g1
+  -> completed build ['pass', 'pass', 'pass'] 31.2 s
+run  reply_open_back__C2s__claude__g1
+  -> completed build ['pass', 'pass', 'pass'] 31.7 s
+run  jetchat_emoji__C2s__claude__g1
+  -> completed build ['pass', 'pass', 'pass'] 64.5 s
+run  reply_search__C2r__codex__g1
+  -> completed build ['pass', 'pass', 'pass'] 61.1 s
+run  jetchat_profile__C2s__codex__g1
+  -> completed build ['pass', 'pass', 'pass'] 60.0 s
+run  jetchat_send__C2s__claude__g1
+  -> completed build ['pass', 'pass', 'pass'] 26.8 s
+run  jetchat_emoji__C2s__agy__g1
+  -> completed build ['pass', 'pass', 'pass'] 98.3 s
+run  reply_search__C2r__claude__g1
+  -> completed build ['pass', 'pass', 'pass'] 34.5 s
+run  reply_open_back__C2r__agy__g1
+  -> completed build ['pass', 'pass', 'pass'] 78.8 s
+run  jetchat_send__C2r__claude__g1
+  -> completed build ['pass', 'pass', 'pass'] 29.2 s
+run  jetchat_emoji__C2r__claude__g1
+  -> completed build ['pass', 'pass', 'pass'] 41.0 s
+run  jetchat_send__C2r__agy__g1
+  -> completed build ['pass', 'pass', 'pass'] 61.7 s
+run  jetchat_emoji__C2r__codex__g1
+  -> unresolved no-build [] 72.3 s
+run  jetchat_profile__C2s__agy__g1
+  -> completed build ['pass', 'pass', 'pass'] 75.5 s
+run  jetchat_profile__C2r__claude__g1
+  -> completed build ['pass', 'pass', 'pass'] 32.6 s
+run  jetchat_profile__C2r__agy__g1
+  -> completed build ['pass', 'pass', 'pass'] 66.6 s
+run  jetchat_emoji__C2s__codex__g1
+  -> completed build ['pass', 'pass', 'pass'] 69.0 s
+run  jetchat_info__C2s__codex__g1
+  -> completed build ['pass', 'pass', 'pass'] 56.8 s
+ITER3_S_DONE

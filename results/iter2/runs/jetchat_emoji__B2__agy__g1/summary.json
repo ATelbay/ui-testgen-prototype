@@ -1,0 +1,108 @@
+{
+ "run_id": "jetchat_emoji__B2__agy__g1",
+ "scenario_id": "jetchat_emoji",
+ "package": "com.example.compose.jetchat",
+ "method": "B2",
+ "provider": "agy",
+ "model": "gemini-4-neon-medium",
+ "generation_status": "completed",
+ "generation": {
+  "seconds": 82.38185937499986,
+  "llm_calls": 6,
+  "repairs": 0,
+  "usage": [
+   {
+    "usage": {
+     "input_tokens": 10853,
+     "output_tokens": 828,
+     "thinking_tokens": 784,
+     "cache_read_tokens": 0,
+     "total_tokens": 11681
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 11870,
+     "output_tokens": 609,
+     "thinking_tokens": 562,
+     "cache_read_tokens": 0,
+     "total_tokens": 12479
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 11922,
+     "output_tokens": 422,
+     "thinking_tokens": 389,
+     "cache_read_tokens": 0,
+     "total_tokens": 12344
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 11938,
+     "output_tokens": 590,
+     "thinking_tokens": 549,
+     "cache_read_tokens": 0,
+     "total_tokens": 12528
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 10991,
+     "output_tokens": 1860,
+     "thinking_tokens": 1780,
+     "cache_read_tokens": 0,
+     "total_tokens": 12851
+    },
+    "num_turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 11073,
+     "output_tokens": 467,
+     "thinking_tokens": 461,
+     "cache_read_tokens": 0,
+     "total_tokens": 11540
+    },
+    "num_turns": 1
+   }
+  ],
+  "error": "",
+  "rejected": {
+   "invalid": 0,
+   "non_discriminating": 0,
+   "done_rejected": 0,
+   "parse_error": 0,
+   "value_changed": 0
+  }
+ },
+ "build_ok": true,
+ "build_seconds": 0.8154947499999707,
+ "runs": [
+  {
+   "outcome": "fail",
+   "seconds": 10.276262041999871,
+   "message": "java.lang.AssertionError: expected exactly one match for BySelector [CLASS='\\Qandroid.widget.TextView\\E', PKG='\\Qcom.example.compose.jetchat\\E', TEXT='\\Q😀\\E', ANCESTOR='[CHILD='[TEXT='\\QCheck it out!\\E']']'] expected:<1> but was:<0>\n\tat org.junit.Assert.fail(Assert.java:89)\n\tat org.junit.Assert.failNotEquals(Assert.java:835)\n\tat org.junit.Assert.assertEquals(Assert.java:120)\n\tat org.uitestgen.harness.UiChecks.oneStable(UiChecks.kt:45)\n\tat org.uitestgen.harness.UiChecks.assertVisible$lambda$1(UiChecks.kt:63)\n\tat org.uitestgen.harness.UiChecks$$ExternalSyntheticLambda1.invoke(D8$$SyntheticClass:0)\n\tat org.uitestgen.harness.UiChecks.staleSafe(UiChecks.kt:53)\n\tat org.uitestgen.harness.UiChecks.assertVisible(UiChecks.kt:63)\n\tat org.uitestgen.harness.UiChecks.assertVisible$default(UiChecks.kt:62)\n\tat org.uitestgen.harness.generated.Jetchat_emoji_B2_agy_g1.scenario(Jetchat_emoji_B2_agy_g1.kt:32)"
+  },
+  {
+   "outcome": "fail",
+   "seconds": 10.168656583000029,
+   "message": "java.lang.AssertionError: expected exactly one match for BySelector [CLASS='\\Qandroid.widget.TextView\\E', PKG='\\Qcom.example.compose.jetchat\\E', TEXT='\\Q😀\\E', ANCESTOR='[CHILD='[TEXT='\\QCheck it out!\\E']']'] expected:<1> but was:<0>\n\tat org.junit.Assert.fail(Assert.java:89)\n\tat org.junit.Assert.failNotEquals(Assert.java:835)\n\tat org.junit.Assert.assertEquals(Assert.java:120)\n\tat org.uitestgen.harness.UiChecks.oneStable(UiChecks.kt:45)\n\tat org.uitestgen.harness.UiChecks.assertVisible$lambda$1(UiChecks.kt:63)\n\tat org.uitestgen.harness.UiChecks$$ExternalSyntheticLambda1.invoke(D8$$SyntheticClass:0)\n\tat org.uitestgen.harness.UiChecks.staleSafe(UiChecks.kt:53)\n\tat org.uitestgen.harness.UiChecks.assertVisible(UiChecks.kt:63)\n\tat org.uitestgen.harness.UiChecks.assertVisible$default(UiChecks.kt:62)\n\tat org.uitestgen.harness.generated.Jetchat_emoji_B2_agy_g1.scenario(Jetchat_emoji_B2_agy_g1.kt:32)"
+  },
+  {
+   "outcome": "fail",
+   "seconds": 10.600596458000155,
+   "message": "java.lang.AssertionError: expected exactly one match for BySelector [CLASS='\\Qandroid.widget.TextView\\E', PKG='\\Qcom.example.compose.jetchat\\E', TEXT='\\Q😀\\E', ANCESTOR='[CHILD='[TEXT='\\QCheck it out!\\E']']'] expected:<1> but was:<0>\n\tat org.junit.Assert.fail(Assert.java:89)\n\tat org.junit.Assert.failNotEquals(Assert.java:835)\n\tat org.junit.Assert.assertEquals(Assert.java:120)\n\tat org.uitestgen.harness.UiChecks.oneStable(UiChecks.kt:45)\n\tat org.uitestgen.harness.UiChecks.assertVisible$lambda$1(UiChecks.kt:63)\n\tat org.uitestgen.harness.UiChecks$$ExternalSyntheticLambda1.invoke(D8$$SyntheticClass:0)\n\tat org.uitestgen.harness.UiChecks.staleSafe(UiChecks.kt:53)\n\tat org.uitestgen.harness.UiChecks.assertVisible(UiChecks.kt:63)\n\tat org.uitestgen.harness.UiChecks.assertVisible$default(UiChecks.kt:62)\n\tat org.uitestgen.harness.generated.Jetchat_emoji_B2_agy_g1.scenario(Jetchat_emoji_B2_agy_g1.kt:32)"
+  }
+ ],
+ "repeats_planned": 3,
+ "started_utc": "2026-12-16T10:35:10+00:00",
+ "finished_utc": "2026-12-16T10:37:05+00:00",
+ "code_commit": "25ac6c5",
+ "screen_format": null
+}

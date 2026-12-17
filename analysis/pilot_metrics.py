@@ -8,7 +8,9 @@ Definitions (data/pilot/protocol.json):
          SPR_raw counts JUnit passes; SPR_audited additionally requires the audit verdict
          "all checkpoints asserted on the intended element, no forbidden simplification".
 * CVR  = generations with a compiling test / all generations.
-* Cost = wall time and tokens per generation (counted once, not per run); LLM calls and
+* Cost = wall time and tokens per generation (counted once, not per run); output tokens include
+         reasoning/thinking tokens, which the CLIs already count inside output_tokens (fixed
+         16.12.2026: they were added a second time for codex and agy); LLM calls and
          repair iterations for B/C.
 Repeated runs of one test are not independent observations; values are reported per
 scenario and pooled per method/provider descriptively (no significance test).
@@ -41,12 +43,12 @@ def tokens(provider: str, usage_list: List[dict]) -> Dict[str, int]:
             u = entry.get("usage") or {}
             total["input"] += u.get("input_tokens", 0)
             total["cached"] += u.get("cached_input_tokens", 0)
-            total["output"] += u.get("output_tokens", 0) + u.get("reasoning_output_tokens", 0)
+            total["output"] += u.get("output_tokens", 0)  # reasoning_output_tokens is part of it
         elif provider == "agy":
             u = entry.get("usage") or {}
             total["input"] += u.get("input_tokens", 0) + u.get("cache_read_tokens", 0)
             total["cached"] += u.get("cache_read_tokens", 0)
-            total["output"] += u.get("output_tokens", 0) + u.get("thinking_tokens", 0)
+            total["output"] += u.get("output_tokens", 0)  # thinking_tokens is part of it (total = input + output)
     return total
 
 

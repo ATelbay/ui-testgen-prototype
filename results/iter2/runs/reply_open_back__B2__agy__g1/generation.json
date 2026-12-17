@@ -1,0 +1,398 @@
+{
+ "method": "B2",
+ "provider": "agy",
+ "scenario_id": "reply_open_back",
+ "status": "completed",
+ "ir": {
+  "ir_version": 2,
+  "scenario_id": "reply_open_back",
+  "app": "com.example.reply",
+  "checkpoints": [
+   {
+    "id": "E1",
+    "expected": "The opened email thread has the title 'High school reunion?'."
+   },
+   {
+    "id": "E2",
+    "expected": "After going back, the inbox with the search field 'Search emails' is shown and the thread is no longer shown."
+   }
+  ],
+  "steps": [
+   {
+    "say": "Open the email 'High school reunion?' from the inbox.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "text": "High school reunion?"
+     }
+    }
+   },
+   {
+    "say": "Verify that the opened email thread has the title 'High school reunion?'.",
+    "type": "assert_visible",
+    "target": {
+     "text": "High school reunion?",
+     "has_parent": {
+      "has_descendant": {
+       "text": "7 Messages"
+      }
+     }
+    },
+    "checkpoint": "E1",
+    "kind": "result"
+   },
+   {
+    "say": "Go back to the inbox.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Back"
+     }
+    }
+   },
+   {
+    "say": "Verify that the inbox with the search field 'Search emails' is shown.",
+    "type": "assert_visible",
+    "target": {
+     "text": "Search emails"
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   },
+   {
+    "say": "Verify that the opened email thread is no longer shown.",
+    "type": "assert_absent",
+    "target": {
+     "text": "High school reunion?",
+     "has_parent": {
+      "has_descendant": {
+       "text": "7 Messages"
+      }
+     }
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "step_no": 1,
+   "snapshot_ms": 917.7460420000898,
+   "screen_nodes": 112,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Open the email 'High school reunion?' from the inbox.\", \"type\": \"tap\", \"target\": {\"clickable\": true, \"has_descendant\": {\"text\": \"High school reunion?\"}}}}\n",
+      "seconds": 7.720947499999966,
+      "usage": {
+       "usage": {
+        "input_tokens": 11047,
+        "output_tokens": 437,
+        "thinking_tokens": 388,
+        "cache_read_tokens": 0,
+        "total_tokens": 11484
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Open the email 'High school reunion?' from the inbox.",
+      "type": "tap",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "text": "High school reunion?"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Open the email 'High school reunion?' from the inbox.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "text": "High school reunion?"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 2,
+   "snapshot_ms": 880.387083999949,
+   "screen_nodes": 99,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Verify that the opened email thread has the title 'High school reunion?'.\", \"type\": \"assert_visible\", \"target\": {\"text\": \"High school reunion?\", \"has_parent\": {\"has_descendant\": {\"text\": \"7 Messages\"}}}, \"checkpoint\": \"E1\", \"kind\": \"result\"}}\n",
+      "seconds": 17.442900957999882,
+      "usage": {
+       "usage": {
+        "input_tokens": 10835,
+        "output_tokens": 1939,
+        "thinking_tokens": 1864,
+        "cache_read_tokens": 0,
+        "total_tokens": 12774
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify that the opened email thread has the title 'High school reunion?'.",
+      "type": "assert_visible",
+      "target": {
+       "text": "High school reunion?",
+       "has_parent": {
+        "has_descendant": {
+         "text": "7 Messages"
+        }
+       }
+      },
+      "checkpoint": "E1",
+      "kind": "result"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Verify that the opened email thread has the title 'High school reunion?'.",
+    "type": "assert_visible",
+    "target": {
+     "text": "High school reunion?",
+     "has_parent": {
+      "has_descendant": {
+       "text": "7 Messages"
+      }
+     }
+    },
+    "checkpoint": "E1",
+    "kind": "result"
+   }
+  },
+  {
+   "step_no": 3,
+   "snapshot_ms": 866.1299589998634,
+   "screen_nodes": 99,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Go back to the inbox.\", \"type\": \"tap\", \"target\": {\"clickable\": true, \"has_descendant\": {\"content_desc\": \"Back\"}}}}\n",
+      "seconds": 13.691857458000186,
+      "usage": {
+       "usage": {
+        "input_tokens": 10905,
+        "output_tokens": 673,
+        "thinking_tokens": 630,
+        "cache_read_tokens": 0,
+        "total_tokens": 11578
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Go back to the inbox.",
+      "type": "tap",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "content_desc": "Back"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Go back to the inbox.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Back"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 4,
+   "snapshot_ms": 876.2158749998434,
+   "screen_nodes": 112,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Verify that the inbox with the search field 'Search emails' is shown.\", \"type\": \"assert_visible\", \"target\": {\"text\": \"Search emails\"}, \"checkpoint\": \"E2\", \"kind\": \"result\"}}\n",
+      "seconds": 10.002491958999826,
+      "usage": {
+       "usage": {
+        "input_tokens": 11195,
+        "output_tokens": 831,
+        "thinking_tokens": 777,
+        "cache_read_tokens": 0,
+        "total_tokens": 12026
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify that the inbox with the search field 'Search emails' is shown.",
+      "type": "assert_visible",
+      "target": {
+       "text": "Search emails"
+      },
+      "checkpoint": "E2",
+      "kind": "result"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Verify that the inbox with the search field 'Search emails' is shown.",
+    "type": "assert_visible",
+    "target": {
+     "text": "Search emails"
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   }
+  },
+  {
+   "step_no": 5,
+   "snapshot_ms": 869.6718339999734,
+   "screen_nodes": 112,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Verify that the opened email thread is no longer shown.\", \"type\": \"assert_absent\", \"target\": {\"text\": \"High school reunion?\", \"has_parent\": {\"has_descendant\": {\"text\": \"7 Messages\"}}}, \"checkpoint\": \"E2\", \"kind\": \"result\"}}\n",
+      "seconds": 13.77302895899993,
+      "usage": {
+       "usage": {
+        "input_tokens": 11258,
+        "output_tokens": 1392,
+        "thinking_tokens": 1322,
+        "cache_read_tokens": 0,
+        "total_tokens": 12650
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify that the opened email thread is no longer shown.",
+      "type": "assert_absent",
+      "target": {
+       "text": "High school reunion?",
+       "has_parent": {
+        "has_descendant": {
+         "text": "7 Messages"
+        }
+       }
+      },
+      "checkpoint": "E2",
+      "kind": "result"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "absent"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Verify that the opened email thread is no longer shown.",
+    "type": "assert_absent",
+    "target": {
+     "text": "High school reunion?",
+     "has_parent": {
+      "has_descendant": {
+       "text": "7 Messages"
+      }
+     }
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   }
+  },
+  {
+   "step_no": 6,
+   "snapshot_ms": 885.8030419999068,
+   "screen_nodes": 112,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"done\": true}\n",
+      "seconds": 6.237840290999884,
+      "usage": {
+       "usage": {
+        "input_tokens": 11333,
+        "output_tokens": 320,
+        "thinking_tokens": 314,
+        "cache_read_tokens": 0,
+        "total_tokens": 11653
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": null,
+     "verdict": "done",
+     "diagnostic": null
+    }
+   ],
+   "accepted": null
+  }
+ ],
+ "seconds": 84.17297816600012,
+ "llm_calls": 6,
+ "repairs": 0,
+ "rejected": {
+  "invalid": 0,
+  "non_discriminating": 0,
+  "done_rejected": 0,
+  "parse_error": 0,
+  "value_changed": 0
+ }
+}

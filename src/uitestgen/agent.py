@@ -71,7 +71,7 @@ def prepare_workspace(root: Path) -> Path:
     for old in generated.glob("*.kt"):
         old.unlink()
     # Hand-written checks of the harness are not shown to the agent.
-    for name in ("SmokeReplyTest.kt", "ProbeTest.kt"):
+    for name in ("SmokeReplyTest.kt", "ProbeTest.kt", "DumpTest.kt"):
         path = root / "app/src/androidTest/java/org/uitestgen/harness" / name
         if path.exists():
             path.unlink()

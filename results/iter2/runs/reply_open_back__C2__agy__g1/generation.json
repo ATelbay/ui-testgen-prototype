@@ -1,0 +1,418 @@
+{
+ "method": "C2",
+ "provider": "agy",
+ "scenario_id": "reply_open_back",
+ "status": "completed",
+ "ir": {
+  "ir_version": 2,
+  "scenario_id": "reply_open_back",
+  "app": "com.example.reply",
+  "checkpoints": [
+   {
+    "id": "E1",
+    "expected": "The opened email thread has the title 'High school reunion?'."
+   },
+   {
+    "id": "E2",
+    "expected": "After going back, the inbox with the search field 'Search emails' is shown and the thread is no longer shown."
+   }
+  ],
+  "steps": [
+   {
+    "say": "Open the email 'High school reunion?' from the inbox",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "text": "High school reunion?"
+     }
+    }
+   },
+   {
+    "say": "Verify the opened email thread has the title 'High school reunion?'",
+    "type": "assert_visible",
+    "target": {
+     "text": "High school reunion?",
+     "has_parent": {
+      "has_descendant": {
+       "text": "7 Messages"
+      }
+     }
+    },
+    "checkpoint": "E1",
+    "kind": "result"
+   },
+   {
+    "say": "Go back to the inbox",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Back"
+     }
+    }
+   },
+   {
+    "say": "Verify the inbox with the search field 'Search emails' is shown",
+    "type": "assert_visible",
+    "target": {
+     "class_name": "android.widget.EditText",
+     "has_descendant": {
+      "text": "Search emails"
+     }
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   },
+   {
+    "say": "Verify the email thread is no longer shown",
+    "type": "assert_absent",
+    "target": {
+     "text": "7 Messages"
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "step_no": 1,
+   "snapshot_ms": 911.145667000028,
+   "screen_nodes": 112,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Open the email 'High school reunion?' from the inbox\", \"type\": \"tap\", \"target\": {\"clickable\": true, \"has_descendant\": {\"text\": \"High school reunion?\"}}}}\n",
+      "seconds": 11.050728625000147,
+      "usage": {
+       "usage": {
+        "input_tokens": 11045,
+        "output_tokens": 419,
+        "thinking_tokens": 370,
+        "cache_read_tokens": 0,
+        "total_tokens": 11464
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Open the email 'High school reunion?' from the inbox",
+      "type": "tap",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "text": "High school reunion?"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Open the email 'High school reunion?' from the inbox",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "text": "High school reunion?"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 2,
+   "snapshot_ms": 1234.761540999898,
+   "screen_nodes": 120,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"The opened email thread has the title 'High school reunion?'\", \"type\": \"assert_visible\", \"target\": {\"text\": \"High school reunion?\", \"has_parent\": {\"has_parent\": {\"has_descendant\": {\"content_desc\": \"Back\"}}}}, \"checkpoint\": \"E1\", \"kind\": \"result\"}}\n",
+      "seconds": 18.435959958000012,
+      "usage": {
+       "usage": {
+        "input_tokens": 11146,
+        "output_tokens": 2068,
+        "thinking_tokens": 1990,
+        "cache_read_tokens": 0,
+        "total_tokens": 13214
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": null,
+     "verdict": "parse_error",
+     "diagnostic": {
+      "error": "invalid target: relational constraints may be nested at most 2 levels"
+     }
+    },
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Verify the opened email thread has the title 'High school reunion?'\", \"type\": \"assert_visible\", \"target\": {\"text\": \"High school reunion?\", \"has_parent\": {\"has_descendant\": {\"text\": \"7 Messages\"}}}, \"checkpoint\": \"E1\", \"kind\": \"result\"}}\n",
+      "seconds": 16.78816704199994,
+      "usage": {
+       "usage": {
+        "input_tokens": 11195,
+        "output_tokens": 1830,
+        "thinking_tokens": 1757,
+        "cache_read_tokens": 0,
+        "total_tokens": 13025
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify the opened email thread has the title 'High school reunion?'",
+      "type": "assert_visible",
+      "target": {
+       "text": "High school reunion?",
+       "has_parent": {
+        "has_descendant": {
+         "text": "7 Messages"
+        }
+       }
+      },
+      "checkpoint": "E1",
+      "kind": "result"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Verify the opened email thread has the title 'High school reunion?'",
+    "type": "assert_visible",
+    "target": {
+     "text": "High school reunion?",
+     "has_parent": {
+      "has_descendant": {
+       "text": "7 Messages"
+      }
+     }
+    },
+    "checkpoint": "E1",
+    "kind": "result"
+   }
+  },
+  {
+   "step_no": 3,
+   "snapshot_ms": 905.3125830000681,
+   "screen_nodes": 120,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Go back to the inbox\", \"type\": \"tap\", \"target\": {\"clickable\": true, \"has_descendant\": {\"content_desc\": \"Back\"}}}}\n",
+      "seconds": 9.42403841600003,
+      "usage": {
+       "usage": {
+        "input_tokens": 11226,
+        "output_tokens": 665,
+        "thinking_tokens": 622,
+        "cache_read_tokens": 0,
+        "total_tokens": 11891
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Go back to the inbox",
+      "type": "tap",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "content_desc": "Back"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Go back to the inbox",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Back"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 4,
+   "snapshot_ms": 903.6391249999269,
+   "screen_nodes": 112,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Verify the inbox with the search field 'Search emails' is shown\", \"type\": \"assert_visible\", \"target\": {\"class_name\": \"android.widget.EditText\", \"has_descendant\": {\"text\": \"Search emails\"}}, \"checkpoint\": \"E2\", \"kind\": \"result\"}}\n",
+      "seconds": 9.485326249999844,
+      "usage": {
+       "usage": {
+        "input_tokens": 11210,
+        "output_tokens": 818,
+        "thinking_tokens": 746,
+        "cache_read_tokens": 0,
+        "total_tokens": 12028
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify the inbox with the search field 'Search emails' is shown",
+      "type": "assert_visible",
+      "target": {
+       "class_name": "android.widget.EditText",
+       "has_descendant": {
+        "text": "Search emails"
+       }
+      },
+      "checkpoint": "E2",
+      "kind": "result"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Verify the inbox with the search field 'Search emails' is shown",
+    "type": "assert_visible",
+    "target": {
+     "class_name": "android.widget.EditText",
+     "has_descendant": {
+      "text": "Search emails"
+     }
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   }
+  },
+  {
+   "step_no": 5,
+   "snapshot_ms": 886.4587079999637,
+   "screen_nodes": 112,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Verify the email thread is no longer shown\", \"type\": \"assert_absent\", \"target\": {\"text\": \"7 Messages\"}, \"checkpoint\": \"E2\", \"kind\": \"result\"}}\n",
+      "seconds": 13.326833082999883,
+      "usage": {
+       "usage": {
+        "input_tokens": 11277,
+        "output_tokens": 1354,
+        "thinking_tokens": 1306,
+        "cache_read_tokens": 0,
+        "total_tokens": 12631
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify the email thread is no longer shown",
+      "type": "assert_absent",
+      "target": {
+       "text": "7 Messages"
+      },
+      "checkpoint": "E2",
+      "kind": "result"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "absent"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Verify the email thread is no longer shown",
+    "type": "assert_absent",
+    "target": {
+     "text": "7 Messages"
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   }
+  },
+  {
+   "step_no": 6,
+   "snapshot_ms": 869.0538329999526,
+   "screen_nodes": 112,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"done\": true}\n",
+      "seconds": 6.733014916999991,
+      "usage": {
+       "usage": {
+        "input_tokens": 11328,
+        "output_tokens": 249,
+        "thinking_tokens": 243,
+        "cache_read_tokens": 0,
+        "total_tokens": 11577
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": null,
+     "verdict": "done",
+     "diagnostic": null
+    }
+   ],
+   "accepted": null
+  }
+ ],
+ "seconds": 100.95238308300009,
+ "llm_calls": 7,
+ "repairs": 1,
+ "rejected": {
+  "invalid": 0,
+  "non_discriminating": 0,
+  "done_rejected": 0,
+  "parse_error": 1,
+  "value_changed": 0
+ }
+}

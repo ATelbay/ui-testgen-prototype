@@ -19,10 +19,12 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
 from uitestgen import agent, llm, runner  # noqa: E402
+from uitestgen import planner as planner_v1  # noqa: E402
 from uitestgen.device import Device  # noqa: E402
 from uitestgen.emit_uiautomator import class_name_for, emit  # noqa: E402
 from uitestgen.ir import TestIR  # noqa: E402
 from uitestgen.planner import Scenario, generate  # noqa: E402
+from uitestgen.planner2 import Scenario2, generate2  # noqa: E402
 
 SCENARIOS = ROOT / "data" / "pilot" / "scenarios"
 OUT = ROOT / "results" / "pilot"
@@ -41,7 +43,9 @@ def load_scenarios(names, directory=SCENARIOS):
         data = json.loads(path.read_text(encoding="utf-8"))
         if "scenario" not in data:  # e.g. a hand-written IR stored next to the scenarios
             continue
-        found[data["scenario_id"]] = Scenario.from_dict(data)
+        scenario = Scenario.from_dict(data)
+        scenario.raw = data  # for IR v2 methods (checkpoints)
+        found[data["scenario_id"]] = scenario
     return [found[n] for n in names] if names else list(found.values())
 
 
@@ -56,6 +60,15 @@ def run_cell(device: Device, scenario: Scenario, method: str, provider: str, run
         source, gen_status = gen.test_source, gen.status
         gen_info = {"seconds": gen.seconds, "llm_calls": 1, "repairs": None,
                     "usage": [gen.call.get("usage", {})], "error": gen.call.get("error", "")}
+        (cell_dir / "generation.json").write_text(json.dumps(gen.to_dict(), ensure_ascii=False, indent=1))
+    elif method in ("B2", "C2", "C2s", "C2r"):
+        # C2r: a fresh C2 generation run interleaved with C2s (iteration 3 control)
+        gen = generate2(device, Scenario2.from_dict(scenario.raw), provider, "C2" if method == "C2r" else method)
+        gen_status = gen.status
+        source = emit(TestIR.from_dict(gen.ir), class_name) if gen.status == "completed" else None
+        usage = [a.call.get("usage", {}) for s in gen.steps for a in s.attempts]
+        gen_info = {"seconds": gen.seconds, "llm_calls": gen.llm_calls, "repairs": gen.repairs,
+                    "usage": usage, "error": "", "rejected": gen.rejected}
         (cell_dir / "generation.json").write_text(json.dumps(gen.to_dict(), ensure_ascii=False, indent=1))
     else:
         gen = generate(device, scenario, provider, method)
@@ -82,6 +95,7 @@ def run_cell(device: Device, scenario: Scenario, method: str, provider: str, run
         "runs": runs, "repeats_planned": repeats, "started_utc": started,
         "finished_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         "code_commit": git_commit(),
+        "screen_format": planner_v1.SCREEN_FORMAT if method in ("B", "C") else None,
     }
     (cell_dir / "summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=1))
     with (out_dir / "runs.jsonl").open("a", encoding="utf-8") as stream:
@@ -119,6 +133,13 @@ def main(argv=None):
         done = {json.loads(l)["run_id"] for l in (args.out / "runs.jsonl").read_text().splitlines() if l.strip()}
     device = Device(serial=args.serial)
     device.disable_animations()
+    if any(m in ("B2", "C2", "C2s", "C2r") for m in args.methods.split(",")):
+        # IR v2 methods snapshot all windows through the harness (DumpTest), so install it first.
+        build = runner.build()
+        if not build.ok:
+            raise SystemExit("harness build failed:\n" + build.log_tail)
+        runner.install(device)
+        device.snapshot_mode = "instrumentation"
     for scenario, method, provider, g in cells:
         run_id = "{}__{}__{}__g{}".format(scenario.scenario_id, method, provider, g)
         if run_id in done:

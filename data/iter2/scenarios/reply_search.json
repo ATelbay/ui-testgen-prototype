@@ -1,0 +1,22 @@
+{
+  "scenario_id": "reply_search",
+  "app": "Reply (android/compose-samples)",
+  "package": "com.example.reply",
+  "scenario": "Search the emails for 'Bonjour' and open the email that is found.",
+  "expected_results": [
+    "The search results contain the email 'Bonjour from Paris' from Allison Trabucco.",
+    "The opened email thread has the title 'Bonjour from Paris'."
+  ],
+  "checkpoints": [
+    {"id": "CP1", "expected": "Result 'Bonjour from Paris' by Allison Trabucco", "screen": "search results",
+     "evidence": "assertion on the result with text 'Bonjour from Paris' and/or sender 'Allison Trabucco' on the results list, before opening it"},
+    {"id": "CP2", "expected": "Thread title 'Bonjour from Paris'", "screen": "thread of the opened email",
+     "evidence": "assertion that the thread screen shows the title 'Bonjour from Paris' (the header, not only a message subject)"}
+  ],
+  "forbidden": [
+    "opening the email from the inbox list instead of the search results",
+    "asserting 'Bonjour from Paris' only on the inbox or results screen for CP2",
+    "tapping by screen coordinates"
+  ],
+  "notes": "Reply shuffles the messages of every thread at launch (LocalEmailsDataProvider: threads.shuffled()); the subject may also appear as a message subject inside the thread."
+}

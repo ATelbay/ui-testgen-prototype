@@ -1,0 +1,108 @@
+{
+ "run_id": "reply_open_back__B2__codex__g1",
+ "scenario_id": "reply_open_back",
+ "package": "com.example.reply",
+ "method": "B2",
+ "provider": "codex",
+ "model": "gpt-6.2-sol",
+ "generation_status": "completed",
+ "generation": {
+  "seconds": 65.77747712499999,
+  "llm_calls": 6,
+  "repairs": 0,
+  "usage": [
+   {
+    "usage": {
+     "input_tokens": 22980,
+     "cached_input_tokens": 13952,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 51,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 22951,
+     "cached_input_tokens": 13952,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 82,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 23047,
+     "cached_input_tokens": 13952,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 19,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 23154,
+     "cached_input_tokens": 20608,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 147,
+     "reasoning_output_tokens": 90
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 23220,
+     "cached_input_tokens": 13952,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 377,
+     "reasoning_output_tokens": 303
+    },
+    "turns": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 23309,
+     "cached_input_tokens": 13952,
+     "cache_write_input_tokens": 0,
+     "output_tokens": 9,
+     "reasoning_output_tokens": 0
+    },
+    "turns": 1
+   }
+  ],
+  "error": "",
+  "rejected": {
+   "invalid": 0,
+   "non_discriminating": 0,
+   "done_rejected": 0,
+   "parse_error": 0,
+   "value_changed": 0
+  }
+ },
+ "build_ok": true,
+ "build_seconds": 3.019654041999999,
+ "runs": [
+  {
+   "outcome": "pass",
+   "seconds": 5.34210075,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 4.882530208000006,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 5.01181849999999,
+   "message": ""
+  }
+ ],
+ "repeats_planned": 3,
+ "started_utc": "2026-12-16T10:19:27+00:00",
+ "finished_utc": "2026-12-16T10:20:52+00:00",
+ "code_commit": "f3281a1-dirty",
+ "screen_format": null
+}

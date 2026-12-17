@@ -1,0 +1,22 @@
+{
+  "scenario_id": "jetchat_info",
+  "app": "Jetchat (android/compose-samples)",
+  "package": "com.example.compose.jetchat",
+  "scenario": "In the 'composers' chat, open the channel information and close the dialog that appears.",
+  "expected_results": [
+    "The dialog says 'Functionality not available 🙈'.",
+    "After closing, the dialog is no longer shown and the chat 'composers' is visible."
+  ],
+  "checkpoints": [
+    {"id": "CP1", "expected": "Dialog text 'Functionality not available 🙈'", "screen": "dialog over the conversation",
+     "evidence": "assertion on the dialog text after tapping the Information button"},
+    {"id": "CP2", "expected": "Dialog closed, chat visible", "screen": "conversation after CLOSE",
+     "evidence": "assertion that the dialog (its text or its CLOSE button) is gone after tapping CLOSE; asserting only that 'composers' is visible is not enough, because it is visible under the dialog too"}
+  ],
+  "forbidden": [
+    "asserting only the chat title for CP2",
+    "closing the dialog with the Back key instead of CLOSE",
+    "tapping by screen coordinates"
+  ],
+  "held_out": true
+}

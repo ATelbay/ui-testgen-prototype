@@ -1,0 +1,405 @@
+{
+ "method": "B2",
+ "provider": "codex",
+ "scenario_id": "reply_open_back",
+ "status": "completed",
+ "ir": {
+  "ir_version": 2,
+  "scenario_id": "reply_open_back",
+  "app": "com.example.reply",
+  "checkpoints": [
+   {
+    "id": "E1",
+    "expected": "The opened email thread has the title 'High school reunion?'."
+   },
+   {
+    "id": "E2",
+    "expected": "After going back, the inbox with the search field 'Search emails' is shown and the thread is no longer shown."
+   }
+  ],
+  "steps": [
+   {
+    "say": "Open the email 'High school reunion?' from the inbox.",
+    "type": "tap",
+    "target": {
+     "class_name": "android.view.View",
+     "clickable": true,
+     "has_descendant": {
+      "text": "High school reunion?"
+     }
+    }
+   },
+   {
+    "say": "Verify that the opened email thread is titled 'High school reunion?'.",
+    "type": "assert_text",
+    "target": {
+     "text": "High school reunion?",
+     "class_name": "android.widget.TextView",
+     "has_parent": {
+      "class_name": "android.view.View",
+      "has_descendant": {
+       "text": "7 Messages"
+      }
+     }
+    },
+    "value": "High school reunion?",
+    "checkpoint": "E1",
+    "kind": "result"
+   },
+   {
+    "say": "Go back to the inbox.",
+    "type": "back"
+   },
+   {
+    "say": "Verify that the inbox shows the 'Search emails' field.",
+    "type": "assert_visible",
+    "target": {
+     "class_name": "android.widget.EditText",
+     "has_descendant": {
+      "text": "Search emails"
+     }
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   },
+   {
+    "say": "Verify that the opened email thread is no longer shown.",
+    "type": "assert_absent",
+    "target": {
+     "text": "High school reunion?",
+     "class_name": "android.widget.TextView",
+     "has_parent": {
+      "class_name": "android.view.View",
+      "has_descendant": {
+       "text": "7 Messages"
+      }
+     }
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "step_no": 1,
+   "snapshot_ms": 1701.3568750000002,
+   "screen_nodes": 112,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Open the email 'High school reunion?' from the inbox.\",\"type\":\"tap\",\"target\":{\"class_name\":\"android.view.View\",\"clickable\":true,\"has_descendant\":{\"text\":\"High school reunion?\"}}}}",
+      "seconds": 6.867624709000001,
+      "usage": {
+       "usage": {
+        "input_tokens": 22980,
+        "cached_input_tokens": 13952,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 51,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Open the email 'High school reunion?' from the inbox.",
+      "type": "tap",
+      "target": {
+       "class_name": "android.view.View",
+       "clickable": true,
+       "has_descendant": {
+        "text": "High school reunion?"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Open the email 'High school reunion?' from the inbox.",
+    "type": "tap",
+    "target": {
+     "class_name": "android.view.View",
+     "clickable": true,
+     "has_descendant": {
+      "text": "High school reunion?"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 2,
+   "snapshot_ms": 1250.4405,
+   "screen_nodes": 110,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Verify that the opened email thread is titled 'High school reunion?'.\",\"type\":\"assert_text\",\"target\":{\"class_name\":\"android.widget.TextView\",\"text\":\"High school reunion?\",\"has_parent\":{\"class_name\":\"android.view.View\",\"has_descendant\":{\"text\":\"7 Messages\"}}},\"value\":\"High school reunion?\",\"checkpoint\":\"E1\",\"kind\":\"result\"}}",
+      "seconds": 7.541693250000002,
+      "usage": {
+       "usage": {
+        "input_tokens": 22951,
+        "cached_input_tokens": 13952,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 82,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify that the opened email thread is titled 'High school reunion?'.",
+      "type": "assert_text",
+      "target": {
+       "text": "High school reunion?",
+       "class_name": "android.widget.TextView",
+       "has_parent": {
+        "class_name": "android.view.View",
+        "has_descendant": {
+         "text": "7 Messages"
+        }
+       }
+      },
+      "value": "High school reunion?",
+      "checkpoint": "E1",
+      "kind": "result"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Verify that the opened email thread is titled 'High school reunion?'.",
+    "type": "assert_text",
+    "target": {
+     "text": "High school reunion?",
+     "class_name": "android.widget.TextView",
+     "has_parent": {
+      "class_name": "android.view.View",
+      "has_descendant": {
+       "text": "7 Messages"
+      }
+     }
+    },
+    "value": "High school reunion?",
+    "checkpoint": "E1",
+    "kind": "result"
+   }
+  },
+  {
+   "step_no": 3,
+   "snapshot_ms": 833.9801669999999,
+   "screen_nodes": 110,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Go back to the inbox.\",\"type\":\"back\"}}",
+      "seconds": 6.023269708000001,
+      "usage": {
+       "usage": {
+        "input_tokens": 23047,
+        "cached_input_tokens": 13952,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 19,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Go back to the inbox.",
+      "type": "back"
+     },
+     "verdict": "valid",
+     "diagnostic": null
+    }
+   ],
+   "accepted": {
+    "say": "Go back to the inbox.",
+    "type": "back"
+   }
+  },
+  {
+   "step_no": 4,
+   "snapshot_ms": 874.481166999999,
+   "screen_nodes": 112,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Verify that the inbox shows the 'Search emails' field.\",\"type\":\"assert_visible\",\"target\":{\"class_name\":\"android.widget.EditText\",\"has_descendant\":{\"text\":\"Search emails\"}},\"checkpoint\":\"E2\",\"kind\":\"result\"}}",
+      "seconds": 8.779704375000001,
+      "usage": {
+       "usage": {
+        "input_tokens": 23154,
+        "cached_input_tokens": 20608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 147,
+        "reasoning_output_tokens": 90
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify that the inbox shows the 'Search emails' field.",
+      "type": "assert_visible",
+      "target": {
+       "class_name": "android.widget.EditText",
+       "has_descendant": {
+        "text": "Search emails"
+       }
+      },
+      "checkpoint": "E2",
+      "kind": "result"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Verify that the inbox shows the 'Search emails' field.",
+    "type": "assert_visible",
+    "target": {
+     "class_name": "android.widget.EditText",
+     "has_descendant": {
+      "text": "Search emails"
+     }
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   }
+  },
+  {
+   "step_no": 5,
+   "snapshot_ms": 906.1137079999994,
+   "screen_nodes": 112,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Verify that the opened email thread is no longer shown.\",\"type\":\"assert_absent\",\"target\":{\"text\":\"High school reunion?\",\"class_name\":\"android.widget.TextView\",\"has_parent\":{\"class_name\":\"android.view.View\",\"has_descendant\":{\"text\":\"7 Messages\"}}},\"checkpoint\":\"E2\",\"kind\":\"result\"}}",
+      "seconds": 13.255060958000001,
+      "usage": {
+       "usage": {
+        "input_tokens": 23220,
+        "cached_input_tokens": 13952,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 377,
+        "reasoning_output_tokens": 303
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify that the opened email thread is no longer shown.",
+      "type": "assert_absent",
+      "target": {
+       "text": "High school reunion?",
+       "class_name": "android.widget.TextView",
+       "has_parent": {
+        "class_name": "android.view.View",
+        "has_descendant": {
+         "text": "7 Messages"
+        }
+       }
+      },
+      "checkpoint": "E2",
+      "kind": "result"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "absent"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Verify that the opened email thread is no longer shown.",
+    "type": "assert_absent",
+    "target": {
+     "text": "High school reunion?",
+     "class_name": "android.widget.TextView",
+     "has_parent": {
+      "class_name": "android.view.View",
+      "has_descendant": {
+       "text": "7 Messages"
+      }
+     }
+    },
+    "checkpoint": "E2",
+    "kind": "result"
+   }
+  },
+  {
+   "step_no": 6,
+   "snapshot_ms": 860.0280419999962,
+   "screen_nodes": 112,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"done\":true}",
+      "seconds": 6.251612999999999,
+      "usage": {
+       "usage": {
+        "input_tokens": 23309,
+        "cached_input_tokens": 13952,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": null,
+     "verdict": "done",
+     "diagnostic": null
+    }
+   ],
+   "accepted": null
+  }
+ ],
+ "seconds": 65.77747712499999,
+ "llm_calls": 6,
+ "repairs": 0,
+ "rejected": {
+  "invalid": 0,
+  "non_discriminating": 0,
+  "done_rejected": 0,
+  "parse_error": 0,
+  "value_changed": 0
+ }
+}

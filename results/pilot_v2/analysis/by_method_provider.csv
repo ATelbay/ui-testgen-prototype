@@ -1,7 +1,7 @@
 method,provider,generations,spr_raw_pct,spr_audited_pct,cvr_pct,median_gen_seconds,median_tokens_input,median_tokens_output
-B,agy,3,77.8,33.3,100.0,69.9,61560,5338
+B,agy,3,77.8,33.3,100.0,69.9,61560,2770
 B,claude,3,88.9,33.3,100.0,40.1,43344,839
 B,codex,3,66.7,66.7,66.7,80.2,127267,253
-C,agy,3,77.8,66.7,100.0,67.1,61621,5548
+C,agy,3,77.8,66.7,100.0,67.1,61621,2888
 C,claude,3,88.9,66.7,100.0,38.1,38315,896
 C,codex,3,88.9,66.7,100.0,71.6,128763,211

@@ -1,0 +1,189 @@
+{
+ "status": "repaired",
+ "ir": {
+  "ir_version": 2,
+  "scenario_id": "reply_search",
+  "app": "com.example.reply",
+  "checkpoints": [
+   {
+    "id": "E1",
+    "expected": "The search results contain the email 'Bonjour from Paris' from Allison Trabucco."
+   },
+   {
+    "id": "E2",
+    "expected": "The opened email thread has the title 'Bonjour from Paris'."
+   }
+  ],
+  "steps": [
+   {
+    "say": "Tap the Search emails field.",
+    "type": "tap",
+    "target": {
+     "class_name": "android.widget.EditText",
+     "clickable": true,
+     "has_descendant": {
+      "text": "Search emails"
+     }
+    }
+   },
+   {
+    "say": "Enter 'Bonjour' in the Search emails field.",
+    "type": "replace_text",
+    "target": {
+     "class_name": "android.widget.EditText",
+     "clickable": true,
+     "has_descendant": {
+      "text": "Search emails"
+     }
+    },
+    "value": "Bonjour"
+   },
+   {
+    "say": "Verify the search results contain 'Bonjour from Paris' from Allison Trabucco.",
+    "type": "assert_visible",
+    "target": {
+     "class_name": "android.view.View",
+     "clickable": true,
+     "has_descendants": [
+      {
+       "text": "Bonjour from Paris"
+      },
+      {
+       "text": "Allison Trabucco"
+      }
+     ]
+    },
+    "checkpoint": "E1",
+    "kind": "result"
+   },
+   {
+    "say": "Open the email 'Bonjour from Paris' from Allison Trabucco.",
+    "type": "tap",
+    "target": {
+     "class_name": "android.view.View",
+     "clickable": true,
+     "has_descendants": [
+      {
+       "text": "Bonjour from Paris"
+      },
+      {
+       "text": "Allison Trabucco"
+      }
+     ]
+    }
+   },
+   {
+    "say": "Verify the opened email thread is titled 'Bonjour from Paris'.",
+    "type": "assert_text",
+    "target": {
+     "text": "Bonjour from Paris",
+     "class_name": "android.widget.TextView",
+     "has_parent": {
+      "class_name": "android.view.View",
+      "has_descendant": {
+       "text": "7 messages"
+      }
+     }
+    },
+    "value": "Bonjour from Paris",
+    "checkpoint": "E2",
+    "kind": "result"
+   }
+  ]
+ },
+ "steps": [
+  {
+   "index": 1,
+   "type": "tap",
+   "trigger": null,
+   "method": null,
+   "old_target": null,
+   "new_target": null,
+   "rename_map": {},
+   "paired": null,
+   "llm_calls": 0,
+   "usage": [],
+   "attempts": []
+  },
+  {
+   "index": 2,
+   "type": "replace_text",
+   "trigger": null,
+   "method": null,
+   "old_target": null,
+   "new_target": null,
+   "rename_map": {},
+   "paired": null,
+   "llm_calls": 0,
+   "usage": [],
+   "attempts": []
+  },
+  {
+   "index": 3,
+   "type": "assert_visible",
+   "trigger": null,
+   "method": null,
+   "old_target": null,
+   "new_target": null,
+   "rename_map": {},
+   "paired": null,
+   "llm_calls": 0,
+   "usage": [],
+   "attempts": []
+  },
+  {
+   "index": 4,
+   "type": "tap",
+   "trigger": null,
+   "method": null,
+   "old_target": null,
+   "new_target": null,
+   "rename_map": {},
+   "paired": null,
+   "llm_calls": 0,
+   "usage": [],
+   "attempts": []
+  },
+  {
+   "index": 5,
+   "type": "assert_text",
+   "trigger": "absent",
+   "method": "det",
+   "old_target": {
+    "text": "Bonjour from Paris",
+    "class_name": "android.widget.TextView",
+    "has_parent": {
+     "class_name": "android.view.View",
+     "has_descendant": {
+      "text": "7 Messages"
+     }
+    }
+   },
+   "new_target": {
+    "text": "Bonjour from Paris",
+    "class_name": "android.widget.TextView",
+    "has_parent": {
+     "class_name": "android.view.View",
+     "has_descendant": {
+      "text": "7 messages"
+     }
+    }
+   },
+   "rename_map": {
+    "7 Messages": "7 messages",
+    "Google Express": "Ali Connors",
+    "Google": "Ali",
+    "Frank": "Reply",
+    "Delivered": "Brunch this weekend?",
+    "Your update on Google Play Store is live!": "20 mins ago"
+   },
+   "paired": true,
+   "llm_calls": 0,
+   "usage": [],
+   "attempts": []
+  }
+ ],
+ "seconds": 16.775669417000017,
+ "llm_calls": 0,
+ "error": ""
+}

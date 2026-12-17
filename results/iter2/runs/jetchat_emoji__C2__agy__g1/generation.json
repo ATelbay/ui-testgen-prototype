@@ -1,0 +1,498 @@
+{
+ "method": "C2",
+ "provider": "agy",
+ "scenario_id": "jetchat_emoji",
+ "status": "unresolved",
+ "ir": {
+  "ir_version": 2,
+  "scenario_id": "jetchat_emoji",
+  "app": "com.example.compose.jetchat",
+  "checkpoints": [
+   {
+    "id": "E1",
+    "expected": "After opening it, the emoji selector is shown."
+   },
+   {
+    "id": "E2",
+    "expected": "After sending, the conversation shows a new message '😀'."
+   }
+  ],
+  "steps": [
+   {
+    "say": "Open the emoji selector",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Show Emoji selector"
+     }
+    }
+   },
+   {
+    "say": "Verify the emoji selector is shown",
+    "type": "assert_visible",
+    "target": {
+     "content_desc": "Emoji selector"
+    },
+    "checkpoint": "E1",
+    "kind": "result"
+   },
+   {
+    "say": "Choose the emoji 😀",
+    "type": "tap",
+    "target": {
+     "text": "😀",
+     "clickable": true
+    }
+   },
+   {
+    "say": "Send the message",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Send"
+     }
+    }
+   }
+  ]
+ },
+ "steps": [
+  {
+   "step_no": 1,
+   "snapshot_ms": 905.5693749999705,
+   "screen_nodes": 106,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Open the emoji selector\", \"type\": \"tap\", \"target\": {\"clickable\": true, \"has_descendant\": {\"content_desc\": \"Show Emoji selector\"}}}}\n",
+      "seconds": 8.766532874999996,
+      "usage": {
+       "usage": {
+        "input_tokens": 10858,
+        "output_tokens": 664,
+        "thinking_tokens": 620,
+        "cache_read_tokens": 0,
+        "total_tokens": 11522
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Open the emoji selector",
+      "type": "tap",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "content_desc": "Show Emoji selector"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Open the emoji selector",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Show Emoji selector"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 2,
+   "snapshot_ms": 867.7095829999644,
+   "screen_nodes": 152,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Verify the emoji selector is shown\", \"type\": \"assert_visible\", \"target\": {\"content_desc\": \"Emoji selector\"}, \"checkpoint\": \"E1\", \"kind\": \"result\"}}\n",
+      "seconds": 12.451909083000032,
+      "usage": {
+       "usage": {
+        "input_tokens": 11879,
+        "output_tokens": 479,
+        "thinking_tokens": 431,
+        "cache_read_tokens": 0,
+        "total_tokens": 12358
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify the emoji selector is shown",
+      "type": "assert_visible",
+      "target": {
+       "content_desc": "Emoji selector"
+      },
+      "checkpoint": "E1",
+      "kind": "result"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Verify the emoji selector is shown",
+    "type": "assert_visible",
+    "target": {
+     "content_desc": "Emoji selector"
+    },
+    "checkpoint": "E1",
+    "kind": "result"
+   }
+  },
+  {
+   "step_no": 3,
+   "snapshot_ms": 929.1457499999751,
+   "screen_nodes": 152,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Choose the emoji 😀\", \"type\": \"tap\", \"target\": {\"text\": \"😀\", \"clickable\": true}}}\n",
+      "seconds": 7.768831541999987,
+      "usage": {
+       "usage": {
+        "input_tokens": 11919,
+        "output_tokens": 476,
+        "thinking_tokens": 443,
+        "cache_read_tokens": 0,
+        "total_tokens": 12395
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Choose the emoji 😀",
+      "type": "tap",
+      "target": {
+       "text": "😀",
+       "clickable": true
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Choose the emoji 😀",
+    "type": "tap",
+    "target": {
+     "text": "😀",
+     "clickable": true
+    }
+   }
+  },
+  {
+   "step_no": 4,
+   "snapshot_ms": 917.3764579999784,
+   "screen_nodes": 151,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Send the message\", \"type\": \"tap\", \"target\": {\"clickable\": true, \"has_descendant\": {\"content_desc\": \"Send\"}}}}\n",
+      "seconds": 8.092014541999959,
+      "usage": {
+       "usage": {
+        "input_tokens": 11924,
+        "output_tokens": 506,
+        "thinking_tokens": 465,
+        "cache_read_tokens": 0,
+        "total_tokens": 12430
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Send the message",
+      "type": "tap",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "content_desc": "Send"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Send the message",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Send"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 5,
+   "snapshot_ms": 871.0037499999999,
+   "screen_nodes": 105,
+   "attempts": [
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Verify the conversation shows the new message '😀'\", \"type\": \"assert_visible\", \"target\": {\"class_name\": \"android.widget.TextView\", \"text\": \"😀\", \"has_parent\": {\"has_descendant\": {\"text\": \"Check it out!\"}}}, \"checkpoint\": \"E2\", \"kind\": \"result\"}}\n",
+      "seconds": 18.875009457999965,
+      "usage": {
+       "usage": {
+        "input_tokens": 10997,
+        "output_tokens": 2147,
+        "thinking_tokens": 2066,
+        "cache_read_tokens": 0,
+        "total_tokens": 13144
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify the conversation shows the new message '😀'",
+      "type": "assert_visible",
+      "target": {
+       "text": "😀",
+       "class_name": "android.widget.TextView",
+       "has_parent": {
+        "has_descendant": {
+         "text": "Check it out!"
+        }
+       }
+      },
+      "checkpoint": "E2",
+      "kind": "result"
+     },
+     "verdict": "invalid",
+     "diagnostic": {
+      "status": "absent",
+      "locator": {
+       "text": "😀",
+       "class_name": "android.widget.TextView",
+       "has_parent": {
+        "has_descendant": {
+         "text": "Check it out!"
+        }
+       }
+      },
+      "closest": [
+       {
+        "index": 10,
+        "class_name": "android.widget.TextView",
+        "text": "😀",
+        "clickable": false,
+        "labels_inside": [
+         "😀"
+        ]
+       },
+       {
+        "index": 12,
+        "class_name": "android.widget.TextView",
+        "text": "Check it out!",
+        "clickable": false,
+        "labels_inside": [
+         "Check it out!"
+        ]
+       },
+       {
+        "index": 2,
+        "class_name": "android.widget.FrameLayout",
+        "resource_id": "android:id/content",
+        "clickable": false,
+        "labels_inside": [
+         "😀",
+         "Check it out!",
+         "Today",
+         "Taylor Brooks"
+        ]
+       }
+      ],
+      "hint": "No element matches. Use only attribute values that occur on the current screen."
+     }
+    },
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Verify the conversation shows the new message '😀'\", \"type\": \"assert_visible\", \"target\": {\"text\": \"😀\", \"class_name\": \"android.widget.TextView\", \"has_parent\": {\"has_parent\": {\"has_descendant\": {\"text\": \"Check it out!\"}}}}, \"checkpoint\": \"E2\", \"kind\": \"result\"}}\n",
+      "seconds": 25.71719658400002,
+      "usage": {
+       "usage": {
+        "input_tokens": 11302,
+        "output_tokens": 3113,
+        "thinking_tokens": 3026,
+        "cache_read_tokens": 0,
+        "total_tokens": 14415
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": null,
+     "verdict": "parse_error",
+     "diagnostic": {
+      "error": "invalid target: relational constraints may be nested at most 2 levels"
+     }
+    },
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Verify the conversation shows the new message '😀'\", \"type\": \"assert_visible\", \"target\": {\"text\": \"😀\", \"class_name\": \"android.widget.TextView\", \"has_parent\": {\"has_descendant\": {\"text\": \"Today\"}}}, \"checkpoint\": \"E2\", \"kind\": \"result\"}}\n",
+      "seconds": 13.999166166999998,
+      "usage": {
+       "usage": {
+        "input_tokens": 11043,
+        "output_tokens": 1463,
+        "thinking_tokens": 1384,
+        "cache_read_tokens": 0,
+        "total_tokens": 12506
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify the conversation shows the new message '😀'",
+      "type": "assert_visible",
+      "target": {
+       "text": "😀",
+       "class_name": "android.widget.TextView",
+       "has_parent": {
+        "has_descendant": {
+         "text": "Today"
+        }
+       }
+      },
+      "checkpoint": "E2",
+      "kind": "result"
+     },
+     "verdict": "invalid",
+     "diagnostic": {
+      "status": "absent",
+      "locator": {
+       "text": "😀",
+       "class_name": "android.widget.TextView",
+       "has_parent": {
+        "has_descendant": {
+         "text": "Today"
+        }
+       }
+      },
+      "closest": [
+       {
+        "index": 10,
+        "class_name": "android.widget.TextView",
+        "text": "😀",
+        "clickable": false,
+        "labels_inside": [
+         "😀"
+        ]
+       },
+       {
+        "index": 14,
+        "class_name": "android.widget.TextView",
+        "text": "Today",
+        "clickable": false,
+        "labels_inside": [
+         "Today"
+        ]
+       },
+       {
+        "index": 2,
+        "class_name": "android.widget.FrameLayout",
+        "resource_id": "android:id/content",
+        "clickable": false,
+        "labels_inside": [
+         "😀",
+         "Check it out!",
+         "Today",
+         "Taylor Brooks"
+        ]
+       }
+      ],
+      "hint": "No element matches. Use only attribute values that occur on the current screen."
+     }
+    },
+    {
+     "call": {
+      "provider": "agy",
+      "model": "gemini-4-neon-medium",
+      "ok": true,
+      "text": "{\"step\": {\"say\": \"Verify the conversation shows the new message '😀'\", \"type\": \"assert_visible\", \"target\": {\"text\": \"😀\", \"class_name\": \"android.widget.TextView\", \"has_parent\": {\"has_parent\": {\"has_descendant\": {\"text\": \"Today\"}}}}, \"checkpoint\": \"E2\", \"kind\": \"result\"}}\n",
+      "seconds": 25.375253625000028,
+      "usage": {
+       "usage": {
+        "input_tokens": 11288,
+        "output_tokens": 3100,
+        "thinking_tokens": 3016,
+        "cache_read_tokens": 0,
+        "total_tokens": 14388
+       },
+       "num_turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": null,
+     "verdict": "parse_error",
+     "diagnostic": {
+      "error": "invalid target: relational constraints may be nested at most 2 levels"
+     }
+    }
+   ],
+   "accepted": null
+  }
+ ],
+ "seconds": 135.70723775,
+ "llm_calls": 8,
+ "repairs": 3,
+ "rejected": {
+  "invalid": 2,
+  "non_discriminating": 0,
+  "done_rejected": 0,
+  "parse_error": 2,
+  "value_changed": 0
+ }
+}

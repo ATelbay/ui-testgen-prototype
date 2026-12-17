@@ -1,0 +1,28 @@
+{
+ "provider": "agy",
+ "scenario_id": "jetchat_emoji",
+ "class_name": "Jetchat_emoji_A_agy_g1",
+ "status": "completed",
+ "test_source": "package org.uitestgen.harness.generated\n\nimport androidx.test.ext.junit.runners.AndroidJUnit4\nimport androidx.test.uiautomator.By\nimport org.junit.Test\nimport org.junit.runner.RunWith\nimport org.uitestgen.harness.AppLauncher\nimport org.uitestgen.harness.UiChecks\n\n@RunWith(AndroidJUnit4::class)\nclass Jetchat_emoji_A_agy_g1 {\n\n    @Test\n    fun sendEmojiInComposersChat() {\n        val device = AppLauncher.launch(PACKAGE_NAME)\n\n        // Confirm we are in the 'composers' chat and no grinning face message is shown yet.\n        UiChecks.assertVisible(device, By.text(\"composers\"))\n        UiChecks.assertAbsent(device, By.text(GRINNING_FACE))\n\n        // Open the emoji selector.\n        UiChecks.click(\n            device,\n            By.clickable(true).hasDescendant(By.desc(\"Show Emoji selector\")),\n        )\n\n        // Expected result 1: after opening it, the emoji selector is shown.\n        UiChecks.assertVisible(device, By.desc(\"Emoji selector\"))\n\n        // Choose the 😀 emoji from the emoji selector.\n        UiChecks.click(\n            device,\n            By.clazz(\"android.widget.TextView\").text(GRINNING_FACE).clickable(true),\n        )\n\n        // Send the message once the Send button is enabled.\n        UiChecks.click(\n            device,\n            By.clickable(true).enabled(true).hasDescendant(By.desc(\"Send\")),\n        )\n\n        // Expected result 2: after sending, the conversation shows a new message '😀'.\n        UiChecks.assertAbsent(device, By.desc(\"Emoji selector\"))\n        UiChecks.assertVisible(\n            device,\n            By.clazz(\"android.widget.TextView\").text(GRINNING_FACE).clickable(false),\n        )\n        UiChecks.assertVisible(\n            device,\n            By.scrollable(true).hasDescendant(By.text(GRINNING_FACE)),\n        )\n    }\n\n    companion object {\n        private const val PACKAGE_NAME = \"com.example.compose.jetchat\"\n        private const val GRINNING_FACE = \"\\uD83D\\uDE00\" // 😀\n    }\n}\n",
+ "call": {
+  "provider": "agy",
+  "model": "gemini-4-neon-medium",
+  "ok": true,
+  "text": "I've implemented the test and Run 1 passed; waiting for Runs 2 and 3 to finish.\nImplemented [Jetchat_emoji_A_agy_g1.kt](file:///Users/arystantelbay/Documents/maga/3semester/research_project/ui-testgen-prototype/results/iter2/runs/jetchat_emoji__A__agy__g1/workspace/app/src/androidTest/java/org/uitestgen/harness/generated/Jetchat_emoji_A_agy_g1.kt) to open the emoji selector in the `composers` chat, verify it is shown, select and send `😀`, and assert the new `😀` message appears in the conversation (verified with 3/3 passing runs after `pm clear`).\n",
+  "seconds": 120.31176400000004,
+  "usage": {
+   "usage": {
+    "input_tokens": 47780,
+    "output_tokens": 5502,
+    "thinking_tokens": 2381,
+    "cache_read_tokens": 282098,
+    "total_tokens": 53282
+   },
+   "num_turns": 1
+  },
+  "error": "",
+  "raw_tail": ""
+ },
+ "seconds": 120.31243425000002,
+ "workspace": "/Users/arystantelbay/Documents/maga/3semester/research_project/ui-testgen-prototype/results/iter2/runs/jetchat_emoji__A__agy__g1/workspace"
+}

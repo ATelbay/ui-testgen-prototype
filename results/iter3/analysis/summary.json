@@ -1,0 +1,178 @@
+{
+ "S": {
+  "summary": [
+   {
+    "method": "C2r",
+    "provider": "all",
+    "generations": 18,
+    "tests": 16,
+    "spr_raw_pct": 88.9,
+    "audit_ok": 16,
+    "fd_detected_assertion": 16,
+    "good": 16,
+    "median_seconds": 61.4,
+    "median_llm_calls": 6.0,
+    "median_uncached": 51795,
+    "median_input": 64250,
+    "llm_calls_total": 111,
+    "median_output": 1357
+   },
+   {
+    "method": "C2s",
+    "provider": "all",
+    "generations": 18,
+    "tests": 18,
+    "spr_raw_pct": 100.0,
+    "audit_ok": 18,
+    "fd_detected_assertion": 18,
+    "good": 18,
+    "median_seconds": 60.0,
+    "median_llm_calls": 6.0,
+    "median_uncached": 15621,
+    "median_input": 95857,
+    "llm_calls_total": 112,
+    "median_output": 768
+   },
+   {
+    "method": "C2r",
+    "provider": "agy",
+    "generations": 6,
+    "tests": 5,
+    "spr_raw_pct": 83.3,
+    "audit_ok": 5,
+    "fd_detected_assertion": 5,
+    "good": 5,
+    "median_seconds": 79.7,
+    "median_llm_calls": 6.0,
+    "median_uncached": 64250,
+    "median_input": 64250,
+    "llm_calls_total": 37,
+    "median_output": 5201
+   },
+   {
+    "method": "C2r",
+    "provider": "claude",
+    "generations": 6,
+    "tests": 6,
+    "spr_raw_pct": 100.0,
+    "audit_ok": 6,
+    "fd_detected_assertion": 6,
+    "good": 6,
+    "median_seconds": 35.1,
+    "median_llm_calls": 6.0,
+    "median_uncached": 39742,
+    "median_input": 43636,
+    "llm_calls_total": 37,
+    "median_output": 1357
+   },
+   {
+    "method": "C2r",
+    "provider": "codex",
+    "generations": 6,
+    "tests": 5,
+    "spr_raw_pct": 83.3,
+    "audit_ok": 5,
+    "fd_detected_assertion": 5,
+    "good": 5,
+    "median_seconds": 63.0,
+    "median_llm_calls": 6.0,
+    "median_uncached": 49720,
+    "median_input": 136490,
+    "llm_calls_total": 37,
+    "median_output": 426
+   },
+   {
+    "method": "C2s",
+    "provider": "agy",
+    "generations": 6,
+    "tests": 6,
+    "spr_raw_pct": 100.0,
+    "audit_ok": 6,
+    "fd_detected_assertion": 6,
+    "good": 6,
+    "median_seconds": 69.3,
+    "median_llm_calls": 6.0,
+    "median_uncached": 25850,
+    "median_input": 89819,
+    "llm_calls_total": 37,
+    "median_output": 3329
+   },
+   {
+    "method": "C2s",
+    "provider": "claude",
+    "generations": 6,
+    "tests": 6,
+    "spr_raw_pct": 100.0,
+    "audit_ok": 6,
+    "fd_detected_assertion": 6,
+    "good": 6,
+    "median_seconds": 31.4,
+    "median_llm_calls": 6.0,
+    "median_uncached": 14000,
+    "median_input": 46414,
+    "llm_calls_total": 38,
+    "median_output": 557
+   },
+   {
+    "method": "C2s",
+    "provider": "codex",
+    "generations": 6,
+    "tests": 6,
+    "spr_raw_pct": 100.0,
+    "audit_ok": 6,
+    "fd_detected_assertion": 6,
+    "good": 6,
+    "median_seconds": 60.0,
+    "median_llm_calls": 6.0,
+    "median_uncached": 12593,
+    "median_input": 145567,
+    "llm_calls_total": 37,
+    "median_output": 331
+   }
+  ],
+  "criteria": {
+   "HS1_uncached_C2s_le_half_C2r": true,
+   "HS2_uncached_C2s_le_A": true,
+   "HS3_good_C2s_ge_C2r_minus_1": true,
+   "values": {
+    "C2s_uncached": 15621,
+    "C2r_uncached": 51795,
+    "A_uncached": 24007,
+    "C2s_good": 18,
+    "C2r_good": 16
+   }
+  }
+ },
+ "R": {
+  "trigger": {
+   "A": {
+    "tests": 17,
+    "passes_3": 1,
+    "passes_1_2": 0,
+    "passes_0": 16
+   },
+   "C2": {
+    "tests": 15,
+    "passes_3": 0,
+    "passes_1_2": 0,
+    "passes_0": 15
+   }
+  },
+  "repair_ir": {
+   "tests": 15,
+   "repaired_or_unchanged": 15,
+   "without_model": 15,
+   "success": 15,
+   "median_llm_calls": 0
+  },
+  "repair_agent": {
+   "sessions": 9,
+   "success": 9
+  },
+  "paired_core": {
+   "ir_success": 9,
+   "agent_success": 9,
+   "tests": 9
+  }
+ }
+}

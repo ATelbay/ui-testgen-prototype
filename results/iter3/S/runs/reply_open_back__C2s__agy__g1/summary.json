@@ -1,0 +1,156 @@
+{
+ "run_id": "reply_open_back__C2s__agy__g1",
+ "scenario_id": "reply_open_back",
+ "package": "com.example.reply",
+ "method": "C2s",
+ "provider": "agy",
+ "model": "gemini-4-neon-medium",
+ "generation_status": "completed",
+ "generation": {
+  "seconds": 66.84259870799997,
+  "llm_calls": 6,
+  "repairs": 0,
+  "usage": [
+   {
+    "usage": {
+     "input_tokens": 11047,
+     "output_tokens": 601,
+     "thinking_tokens": 552,
+     "cache_read_tokens": 0,
+     "total_tokens": 11648
+    },
+    "num_turns": 1,
+    "cumulative": {
+     "input_tokens": 11047,
+     "output_tokens": 601,
+     "thinking_tokens": 552,
+     "cache_read_tokens": 0,
+     "total_tokens": 11648
+    },
+    "session_turn": 0
+   },
+   {
+    "usage": {
+     "input_tokens": 3905,
+     "output_tokens": 1152,
+     "thinking_tokens": 1065,
+     "cache_read_tokens": 9128,
+     "total_tokens": 5057
+    },
+    "num_turns": 2,
+    "cumulative": {
+     "input_tokens": 14952,
+     "output_tokens": 1753,
+     "thinking_tokens": 1617,
+     "cache_read_tokens": 9128,
+     "total_tokens": 16705
+    },
+    "session_turn": 1
+   },
+   {
+    "usage": {
+     "input_tokens": 2583,
+     "output_tokens": 401,
+     "thinking_tokens": 346,
+     "cache_read_tokens": 13034,
+     "total_tokens": 2984
+    },
+    "num_turns": 3,
+    "cumulative": {
+     "input_tokens": 17535,
+     "output_tokens": 2154,
+     "thinking_tokens": 1963,
+     "cache_read_tokens": 22162,
+     "total_tokens": 19689
+    },
+    "session_turn": 2
+   },
+   {
+    "usage": {
+     "input_tokens": 3390,
+     "output_tokens": 572,
+     "thinking_tokens": 486,
+     "cache_read_tokens": 14166,
+     "total_tokens": 3962
+    },
+    "num_turns": 4,
+    "cumulative": {
+     "input_tokens": 20925,
+     "output_tokens": 2726,
+     "thinking_tokens": 2449,
+     "cache_read_tokens": 36328,
+     "total_tokens": 23651
+    },
+    "session_turn": 3
+   },
+   {
+    "usage": {
+     "input_tokens": 2167,
+     "output_tokens": 454,
+     "thinking_tokens": 379,
+     "cache_read_tokens": 17557,
+     "total_tokens": 2621
+    },
+    "num_turns": 5,
+    "cumulative": {
+     "input_tokens": 23092,
+     "output_tokens": 3180,
+     "thinking_tokens": 2828,
+     "cache_read_tokens": 53885,
+     "total_tokens": 26272
+    },
+    "session_turn": 4
+   },
+   {
+    "usage": {
+     "input_tokens": 2120,
+     "output_tokens": 35,
+     "thinking_tokens": 29,
+     "cache_read_tokens": 19725,
+     "total_tokens": 2155
+    },
+    "num_turns": 6,
+    "cumulative": {
+     "input_tokens": 25212,
+     "output_tokens": 3215,
+     "thinking_tokens": 2857,
+     "cache_read_tokens": 73610,
+     "total_tokens": 28427
+    },
+    "session_turn": 5
+   }
+  ],
+  "error": "",
+  "rejected": {
+   "invalid": 0,
+   "non_discriminating": 0,
+   "done_rejected": 0,
+   "parse_error": 0,
+   "value_changed": 0
+  }
+ },
+ "build_ok": true,
+ "build_seconds": 0.8924533329999349,
+ "runs": [
+  {
+   "outcome": "pass",
+   "seconds": 3.9074339159999454,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 3.8647513340000614,
+   "message": ""
+  },
+  {
+   "outcome": "pass",
+   "seconds": 3.8952070419999245,
+   "message": ""
+  }
+ ],
+ "repeats_planned": 3,
+ "started_utc": "2026-12-16T17:03:18+00:00",
+ "finished_utc": "2026-12-16T17:04:37+00:00",
+ "code_commit": "03abd8b",
+ "screen_format": null
+}

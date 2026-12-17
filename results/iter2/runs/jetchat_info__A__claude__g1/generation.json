@@ -1,0 +1,90 @@
+{
+ "provider": "claude",
+ "scenario_id": "jetchat_info",
+ "class_name": "Jetchat_info_A_claude_g1",
+ "status": "completed",
+ "test_source": "package org.uitestgen.harness.generated\n\nimport androidx.test.ext.junit.runners.AndroidJUnit4\nimport androidx.test.uiautomator.By\nimport androidx.test.uiautomator.Until\nimport java.util.regex.Pattern\nimport org.junit.Assert.assertNotNull\nimport org.junit.Assert.assertTrue\nimport org.junit.Test\nimport org.junit.runner.RunWith\nimport org.uitestgen.harness.AppLauncher\n\n@RunWith(AndroidJUnit4::class)\nclass Jetchat_info_A_claude_g1 {\n    private val pkg = \"com.example.compose.jetchat\"\n    private val timeout = 10_000L\n    private val dialogText = \"Functionality not available 🙈\"\n\n    @Test\n    fun openChannelInfoAndCloseDialog() {\n        val device = AppLauncher.launch(pkg)\n\n        // We are in the 'composers' chat\n        assertNotNull(\"composers chat not shown\", device.wait(Until.findObject(By.text(\"composers\")), timeout))\n\n        val info = device.wait(Until.findObject(By.desc(\"Information\")), timeout)\n        assertNotNull(\"Information button not found\", info)\n        info.click()\n\n        val dialog = device.wait(Until.findObject(By.text(dialogText)), timeout)\n        assertNotNull(\"Dialog with '$dialogText' not shown\", dialog)\n\n        val close = device.wait(Until.findObject(By.text(Pattern.compile(\"(?i)close\"))), timeout)\n        assertNotNull(\"Close button not found\", close)\n        close.click()\n\n        assertTrue(\"Dialog still shown after closing\", device.wait(Until.gone(By.text(dialogText)), timeout))\n        assertNotNull(\"composers chat not visible after closing\",\n            device.wait(Until.findObject(By.text(\"composers\")), timeout))\n        assertNotNull(\"Information button not visible after closing\",\n            device.wait(Until.findObject(By.desc(\"Information\")), timeout))\n    }\n}\n",
+ "call": {
+  "provider": "claude",
+  "model": "claude-opus-5-5",
+  "ok": true,
+  "text": "`Jetchat_info_A_claude_g1` passes: it opens Information in the 'composers' chat, checks the dialog says 'Functionality not available 🙈', taps Close, then checks the dialog is gone and 'composers' is showing. It ran 4 times after clearing app data each time; the last run printed \"OK (1 test)\" and the first three ended with the normal success code (-1).",
+  "seconds": 51.24428499999999,
+  "usage": {
+   "usage": {
+    "input_tokens": 10,
+    "cache_creation_input_tokens": 11968,
+    "cache_read_input_tokens": 163483,
+    "output_tokens": 2090,
+    "output_tokens_details": {
+     "thinking_tokens": 84
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 11968,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+     {
+      "input_tokens": 2,
+      "output_tokens": 128,
+      "cache_read_input_tokens": 36316,
+      "cache_creation_input_tokens": 184,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 184
+      },
+      "type": "message"
+     }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+   },
+   "modelUsage": {
+    "claude-haiku-5-5": {
+     "inputTokens": 1868,
+     "outputTokens": 32,
+     "cacheReadInputTokens": 0,
+     "cacheCreationInputTokens": 0,
+     "webSearchRequests": 0,
+     "costUSD": 0.00020280000000000002,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 0,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 0,
+     "canonicalModel": "claude-haiku-5-5",
+     "provider": "firstParty",
+     "costBasis": "list"
+    },
+    "claude-opus-5-5": {
+     "inputTokens": 10,
+     "outputTokens": 2090,
+     "cacheReadInputTokens": 163483,
+     "cacheCreationInputTokens": 11968,
+     "webSearchRequests": 0,
+     "costUSD": 0.1702806,
+     "contextWindow": 1000000,
+     "maxOutputTokens": 128000,
+     "thinkingTokens": 84,
+     "cacheCreationEphemeral5mInputTokens": 0,
+     "cacheCreationEphemeral1hInputTokens": 11968,
+     "canonicalModel": "claude-opus-5-5",
+     "provider": "firstParty",
+     "costBasis": "list"
+    }
+   },
+   "num_turns": 5,
+   "total_cost_usd": 0.1704834
+  },
+  "error": "success",
+  "raw_tail": ""
+ },
+ "seconds": 51.245782167000016,
+ "workspace": "/Users/arystantelbay/Documents/maga/3semester/research_project/ui-testgen-prototype/results/iter2/runs/jetchat_info__A__claude__g1/workspace"
+}

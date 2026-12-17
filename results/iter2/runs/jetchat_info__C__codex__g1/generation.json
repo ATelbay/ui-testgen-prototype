@@ -1,0 +1,315 @@
+{
+ "method": "C",
+ "provider": "codex",
+ "scenario_id": "jetchat_info",
+ "status": "completed",
+ "ir": {
+  "ir_version": 1,
+  "scenario_id": "jetchat_info",
+  "app": "com.example.compose.jetchat",
+  "steps": [
+   {
+    "say": "Open the channel information in the 'composers' chat.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Information"
+     }
+    }
+   },
+   {
+    "say": "Verify that the dialog says 'Functionality not available 🙈'.",
+    "type": "assert_text",
+    "target": {
+     "text": "Functionality not available 🙈",
+     "class_name": "android.widget.TextView"
+    },
+    "value": "Functionality not available 🙈"
+   },
+   {
+    "say": "Close the channel information dialog.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "text": "CLOSE"
+     }
+    }
+   },
+   {
+    "say": "Verify that the 'composers' chat is visible after the dialog closes.",
+    "type": "assert_visible",
+    "target": {
+     "text": "composers",
+     "class_name": "android.widget.TextView"
+    }
+   }
+  ]
+ },
+ "steps": [
+  {
+   "step_no": 1,
+   "snapshot_ms": 2107.533332999992,
+   "screen_nodes": 75,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Open the channel information in the 'composers' chat.\",\"type\":\"tap\",\"target\":{\"clickable\":true,\"has_descendant\":{\"content_desc\":\"Information\"}}}}",
+      "seconds": 7.084823042000039,
+      "usage": {
+       "usage": {
+        "input_tokens": 22659,
+        "cached_input_tokens": 13952,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 43,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Open the channel information in the 'composers' chat.",
+      "type": "tap",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "content_desc": "Information"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Open the channel information in the 'composers' chat.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "content_desc": "Information"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 2,
+   "snapshot_ms": 2040.890582999964,
+   "screen_nodes": 12,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Verify that the dialog says 'Functionality not available 🙈'.\",\"type\":\"assert_text\",\"target\":{\"class_name\":\"android.widget.TextView\",\"text\":\"Functionality not available 🙈\"},\"value\":\"Functionality not available 🙈\"}}",
+      "seconds": 6.85338866699999,
+      "usage": {
+       "usage": {
+        "input_tokens": 22098,
+        "cached_input_tokens": 13952,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 57,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify that the dialog says 'Functionality not available 🙈'.",
+      "type": "assert_text",
+      "target": {
+       "text": "Functionality not available 🙈",
+       "class_name": "android.widget.TextView"
+      },
+      "value": "Functionality not available 🙈"
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Verify that the dialog says 'Functionality not available 🙈'.",
+    "type": "assert_text",
+    "target": {
+     "text": "Functionality not available 🙈",
+     "class_name": "android.widget.TextView"
+    },
+    "value": "Functionality not available 🙈"
+   }
+  },
+  {
+   "step_no": 3,
+   "snapshot_ms": 2034.081958999991,
+   "screen_nodes": 12,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\n  \"step\": {\n    \"say\": \"Close the channel information dialog.\",\n    \"type\": \"tap\",\n    \"target\": {\n      \"clickable\": true,\n      \"has_descendant\": {\"text\": \"CLOSE\"}\n    }\n  }\n}",
+      "seconds": 6.92006200000003,
+      "usage": {
+       "usage": {
+        "input_tokens": 22158,
+        "cached_input_tokens": 13952,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 58,
+        "reasoning_output_tokens": 0
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Close the channel information dialog.",
+      "type": "tap",
+      "target": {
+       "clickable": true,
+       "has_descendant": {
+        "text": "CLOSE"
+       }
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Close the channel information dialog.",
+    "type": "tap",
+    "target": {
+     "clickable": true,
+     "has_descendant": {
+      "text": "CLOSE"
+     }
+    }
+   }
+  },
+  {
+   "step_no": 4,
+   "snapshot_ms": 2074.840207999955,
+   "screen_nodes": 75,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"step\":{\"say\":\"Verify that the 'composers' chat is visible after the dialog closes.\",\"type\":\"assert_visible\",\"target\":{\"text\":\"composers\",\"class_name\":\"android.widget.TextView\"}}}",
+      "seconds": 10.093800500000043,
+      "usage": {
+       "usage": {
+        "input_tokens": 19816,
+        "cached_input_tokens": 13952,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 118,
+        "reasoning_output_tokens": 69
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": {
+      "say": "Verify that the 'composers' chat is visible after the dialog closes.",
+      "type": "assert_visible",
+      "target": {
+       "text": "composers",
+       "class_name": "android.widget.TextView"
+      }
+     },
+     "verdict": "valid",
+     "diagnostic": {
+      "status": "found"
+     }
+    }
+   ],
+   "accepted": {
+    "say": "Verify that the 'composers' chat is visible after the dialog closes.",
+    "type": "assert_visible",
+    "target": {
+     "text": "composers",
+     "class_name": "android.widget.TextView"
+    }
+   }
+  },
+  {
+   "step_no": 5,
+   "snapshot_ms": 2070.286249999981,
+   "screen_nodes": 75,
+   "attempts": [
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"error\":\"The dialog text and the chat's visibility have been asserted. The remaining check, that the dialog is no longer shown, requires an absence assertion, which this IR does not support.\"}",
+      "seconds": 11.315326249999998,
+      "usage": {
+       "usage": {
+        "input_tokens": 22862,
+        "cached_input_tokens": 13952,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 259,
+        "reasoning_output_tokens": 213
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": null,
+     "verdict": "parse_error",
+     "diagnostic": {
+      "error": "step must be a JSON object"
+     }
+    },
+    {
+     "call": {
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "ok": true,
+      "text": "{\"done\":true}",
+      "seconds": 11.960226333000037,
+      "usage": {
+       "usage": {
+        "input_tokens": 19895,
+        "cached_input_tokens": 7296,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 315,
+        "reasoning_output_tokens": 304
+       },
+       "turns": 1
+      },
+      "error": "",
+      "raw_tail": ""
+     },
+     "step": null,
+     "verdict": "done",
+     "diagnostic": null
+    }
+   ],
+   "accepted": null
+  }
+ ],
+ "seconds": 73.69883158300001,
+ "llm_calls": 6,
+ "repairs": 1
+}

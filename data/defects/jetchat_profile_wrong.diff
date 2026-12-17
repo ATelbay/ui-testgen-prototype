@@ -1,0 +1,13 @@
+diff --git a/Jetchat/app/src/main/java/com/example/compose/jetchat/components/JetchatDrawer.kt b/Jetchat/app/src/main/java/com/example/compose/jetchat/components/JetchatDrawer.kt
+index 404d66f..2324f28 100644
+--- a/Jetchat/app/src/main/java/com/example/compose/jetchat/components/JetchatDrawer.kt
++++ b/Jetchat/app/src/main/java/com/example/compose/jetchat/components/JetchatDrawer.kt
+@@ -84,7 +84,7 @@ fun JetchatDrawerContent(selectedKey: NavKey, onNavigate: (NavKey) -> Unit) {
+         DividerItem(modifier = Modifier.padding(horizontal = 28.dp))
+         DrawerItemHeader("Recent Profiles")
+         ProfileItem("Ali Conors (you)", meProfile.photo, Profile(meProfile.userId), selectedKey, onNavigate)
+-        ProfileItem("Taylor Brooks", colleagueProfile.photo, Profile(colleagueProfile.userId), selectedKey, onNavigate)
++        ProfileItem("Taylor Brooks", colleagueProfile.photo, Profile(meProfile.userId), selectedKey, onNavigate)
+         if (widgetAddingIsSupported(LocalContext.current)) {
+             DividerItem(modifier = Modifier.padding(horizontal = 28.dp))
+             DrawerItemHeader("Settings")
